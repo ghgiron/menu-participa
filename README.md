@@ -1,6 +1,6 @@
 # Menú Participa del ICBF
 
-El proyecto organiza el portal público de participación ciudadana y su gestor offline. La fase 0 prepara el repositorio y verifica qué elementos conserva y ejecuta Drupal con el formato de texto **Full HTML**. El desarrollo del portal queda pendiente hasta recibir los resultados de esa prueba.
+El proyecto organiza el portal público de participación ciudadana y su gestor offline. La prueba de **Full HTML** superó la validación institucional. El diseño de «Espacios de participación» y su esquema JSON requieren aprobación antes de desarrollar Participa Manager.
 
 ## Estructura
 
@@ -25,6 +25,8 @@ Git conserva las carpetas vacías mediante archivos `.gitkeep`. El contenido de 
 Las versiones siguen SemVer (`MAYOR.MENOR.PARCHE`). Incrementa MAYOR ante cambios incompatibles, MENOR al agregar funcionalidad compatible y PARCHE al corregir errores de forma compatible. Registra los cambios pendientes en [CHANGELOG.md](CHANGELOG.md) y asígnales versión y fecha al aprobar una publicación estable.
 
 ## Prueba de compatibilidad con Drupal
+
+La [validación técnica institucional](docs/validacion-tecnica-drupal.md) registra las capacidades confirmadas y el comportamiento de CKEditor. Estos pasos permiten repetir las comprobaciones del fragmento local.
 
 1. Abre [test-compatibilidad-drupal.html](02-portal-publico/test-compatibilidad-drupal.html) en el navegador para observar el resultado esperado. Usa el código fuente del archivo para el siguiente paso.
 2. En un borrador de Drupal, selecciona **Full HTML**. Si el editor ofrece un modo **Código fuente**, ábrelo y pega solo el fragmento comprendido entre `INICIO DEL FRAGMENTO PARA DRUPAL` y `FIN DEL FRAGMENTO PARA DRUPAL`. Guarda el borrador y abre la página renderizada.
