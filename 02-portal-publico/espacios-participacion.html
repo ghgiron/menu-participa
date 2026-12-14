@@ -46,17 +46,13 @@
 .icbf-espacios-participacion-wrapper :is(button,.mp-cta):hover { background: #003366; color: white; text-decoration: underline; }
 .icbf-espacios-participacion-wrapper .mp-panel {
   display: grid;
-  gap: 1rem;
-  padding: clamp(1rem, 3cqi, 2rem);
+  gap: .85rem;
+  padding: 1.15rem;
   background: #f4f7f9;
   border: 1px solid #dce4ec;
-  border-radius: 20px;
+  border-radius: 14px;
   box-shadow: 0 3px 10px #0033660d;
 }
-.icbf-espacios-participacion-wrapper .mp-heading { text-align: center; margin: 1rem auto 1.75rem; max-width: 48rem; }
-.icbf-espacios-participacion-wrapper h1 { font-size: clamp(1.85rem, 4.5cqi, 2.8rem); letter-spacing: -.035em; }
-.icbf-espacios-participacion-wrapper h1::after { content: ""; display: block; width: 4rem; height: 4px; background: #266b1f; margin: .85rem auto; border-radius: 8px; }
-.icbf-espacios-participacion-wrapper .mp-heading p { color: #334155; font-size: 1.06rem; }
 .icbf-espacios-participacion-wrapper .mp-fields { display: grid; gap: .9rem; grid-template-columns: minmax(0,1fr); }
 .icbf-espacios-participacion-wrapper label { display: grid; gap: .3rem; margin: 0; min-width: 0; color: #003366; font-weight: 700; }
 .icbf-espacios-participacion-wrapper :is(input,select) { width: 100%; min-width: 0; margin: 0; padding: .55rem; background: white; color: #1a202c; border: 1px solid #65798b; border-radius: 8px; font-weight: 400 !important; }
@@ -86,7 +82,6 @@
 .icbf-espacios-participacion-wrapper [data-view="lista"] { --mp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01'/%3E%3C/svg%3E"); }
 @container espacios (min-width: 38rem) {
   .icbf-espacios-participacion-wrapper .mp-fields { grid-template-columns: repeat(2,minmax(0,1fr)); }
-  .icbf-espacios-participacion-wrapper .mp-search { grid-column: 1 / -1; }
 }
 @container espacios (min-width: 60rem) {
   .icbf-espacios-participacion-wrapper .mp-fields { grid-template-columns: repeat(5,minmax(0,1fr)); }
@@ -99,31 +94,81 @@
 @media (pointer: coarse) {
   .icbf-espacios-participacion-wrapper :is(button,a,input,select,summary) { min-height: 48px; }
 }
+.icbf-espacios-participacion-wrapper .mp-heading { margin-bottom: 1.3rem; color: #334155; }
+.icbf-espacios-participacion-wrapper .mp-context { font-weight: 700; color: #266b1f; margin-top: .6rem; }
+.icbf-espacios-participacion-wrapper .mp-tabs { display: flex; flex-wrap: wrap; border-bottom: 1px solid #c3d2de; margin-bottom: 1rem; }
+.icbf-espacios-participacion-wrapper .mp-tabs button { flex: 1 1 48%; padding: .65rem .25rem; border: 0; border-bottom: 4px solid transparent; border-radius: 0; color: #42566a; }
+.icbf-espacios-participacion-wrapper .mp-tabs button[aria-selected=true] { color: #004884; border-bottom-color: #266b1f; background: #f1f7fc; }
+.icbf-espacios-participacion-wrapper .mp-tabs button:hover { background: #e8f1f8; color: #003366; }
+.icbf-espacios-participacion-wrapper .mp-searchbar { display: flex; flex-wrap: wrap; align-items: end; gap: .65rem; }
+.icbf-espacios-participacion-wrapper .mp-searchbar label { flex: 1 1 100%; }
+.icbf-espacios-participacion-wrapper .mp-panel .mp-scopes { gap: .35rem; }
+.icbf-espacios-participacion-wrapper .mp-scopes button { padding: .4rem .45rem; font-size: .9rem !important; border-color: transparent; }
+.icbf-espacios-participacion-wrapper .mp-scopes button[aria-pressed=false] { background: transparent; color: #004884; }
+.icbf-espacios-participacion-wrapper .mp-scopes button:hover { text-decoration: underline; }
+.icbf-espacios-participacion-wrapper .mp-panel .mp-clear { color: #004884; background: transparent; border: none; text-decoration: underline; padding: .35rem; }
+.icbf-espacios-participacion-wrapper .mp-tools { margin: 1.1rem 0; }
+.icbf-espacios-participacion-wrapper .mp-tools button { font-size: .94rem !important; padding: .5rem .8rem; }
+.icbf-espacios-participacion-wrapper .mp-items { align-items: start; }
+.icbf-espacios-participacion-wrapper .mp-month, .icbf-espacios-participacion-wrapper .mp-empty { grid-column: 1 / -1; }
+.icbf-espacios-participacion-wrapper .mp-items article { padding: clamp(1rem,2cqi,1.55rem); gap: .65rem; border-color: #ccdbe6; box-shadow: 0 3px 12px #0033660d; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-state { font-size: .86rem; border-radius: 2rem; padding: .25rem .75rem; }
+.icbf-espacios-participacion-wrapper .mp-state::before { content: ""; display: inline-block; width: .48rem; height: .48rem; border-radius: 50%; background: currentColor; margin-right: .45rem; vertical-align: .1rem; }
+.icbf-espacios-participacion-wrapper [data-status=proximo] { background: #fff1d1; color: #794800; }
+.icbf-espacios-participacion-wrapper [data-status=finalizado] { background: #e6ebf2; color: #394e66; }
+.icbf-espacios-participacion-wrapper [data-status=sin-fecha] { background: #f2eafb; color: #633786; }
+.icbf-espacios-participacion-wrapper .mp-meta { color: #42566a; font-size: .92rem; }
+.icbf-espacios-participacion-wrapper .mp-cardtop { justify-content: space-between; }
+.icbf-espacios-participacion-wrapper .mp-date { font-size: .93rem; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-section { color: #266b1f; font-size: .91rem; font-weight: 700; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-cta { justify-self: start; margin: .35rem 0; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-cta::after { content: "↗"; }
+.icbf-espacios-participacion-wrapper .mp-items summary { padding: .7rem 0; }
+.icbf-espacios-participacion-wrapper .mp-items details { font-size: .95rem; }
+.icbf-espacios-participacion-wrapper .mp-items details[open] { padding-bottom: .6rem; }
+.icbf-espacios-participacion-wrapper .mp-items details[open] summary { color: #266b1f; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-event { padding: .7rem; background: #f4f7f9; border-radius: 8px; margin-top: .45rem; }
+@container espacios (min-width: 40rem) {
+  .icbf-espacios-participacion-wrapper .mp-tabs button { flex: 0 1 auto; padding-inline: 1.5rem; }
+  .icbf-espacios-participacion-wrapper .mp-searchbar label { flex: 1 1 15rem; }
+}
+@container espacios (min-width: 52rem) {
+  .icbf-espacios-participacion-wrapper .mp-items { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .icbf-espacios-participacion-wrapper .mp-searchbar label { flex-basis: 18rem; }
+}
 </style>
-<section class="icbf-espacios-participacion-wrapper" lang="es" aria-labelledby="mp-espacios-title">
+<section class="icbf-espacios-participacion-wrapper" lang="es" aria-label="Consulta de espacios de participación">
   <div class="mp-heading">
-    <h1 id="mp-espacios-title">Espacios de participación</h1>
-    <p>Encuentra actividades del ICBF para aportar ideas sobre la niñez y adolescencia. Consulta cómo participar y conoce los resultados.</p>
+    <p>Explora las actividades del ICBF, aporta ideas para la niñez y adolescencia y consulta los resultados.</p>
+    <p class="mp-context" hidden></p>
   </div>
+  <div class="mp-tabs" role="tablist" aria-label="Contenido" hidden>
+    <button type="button" id="mp-tab-0" role="tab" aria-controls="mp-consulta" data-tab="todos">Todos</button>
+    <button type="button" id="mp-tab-1" role="tab" aria-controls="mp-consulta" data-tab="eventos">Eventos</button>
+    <button type="button" id="mp-tab-2" role="tab" aria-controls="mp-consulta" data-tab="publicaciones">Publicaciones</button>
+    <button type="button" id="mp-tab-3" role="tab" aria-controls="mp-consulta" data-tab="resultados">Resultados</button>
+  </div>
+  <div id="mp-consulta" role="tabpanel">
   <div class="mp-panel" role="search" aria-label="Buscar espacios" hidden>
-    <div class="mp-actions" role="group" aria-label="Ámbito">
+    <div class="mp-searchbar">
+      <label>Buscar por palabra clave
+        <input type="search" data-key="q" maxlength="150" placeholder="Título, tema o lugar">
+      </label>
+      <button type="button" class="mp-primary" data-action="search">Buscar</button>
+      <button type="button" data-action="filters" aria-expanded="false" aria-controls="mp-filtros">Filtros</button>
+      <button type="button" class="mp-clear" data-action="clear">Limpiar filtros</button>
+    </div>
+    <div class="mp-actions mp-scopes" role="group" aria-label="Ámbito">
       <button type="button" data-scope="">Todos</button>
       <button type="button" data-scope="misional">Áreas misionales</button>
       <button type="button" data-scope="regional">Regionales</button>
     </div>
-    <div class="mp-fields">
-      <label class="mp-search">Buscar por palabra clave
-        <input type="search" data-key="q" maxlength="150" placeholder="Título, descripción o lugar">
-      </label>
+    <div class="mp-fields" id="mp-filtros" hidden>
       <label>Sección<select data-key="seccion"></select></label>
       <label>Dependencia<select data-key="area"></select></label>
       <label>Vigencia<select data-key="vigencia"></select></label>
       <label>Tipo de contenido<select data-key="tipo"></select></label>
       <label>Estado<select data-key="estado"></select></label>
-    </div>
-    <div class="mp-actions">
-      <button type="button" class="mp-primary" data-action="search">Buscar</button>
-      <button type="button" data-action="clear">Limpiar filtros</button>
     </div>
   </div>
   <div class="mp-actions mp-tools">
@@ -136,10 +181,11 @@
   <div class="mp-items"></div>
   <button type="button" data-action="more" hidden>Mostrar más</button>
 
+  </div>
   <!-- PARTICIPA_DATA_START -->
   <script type="application/json" id="participa-data">
 {
-  "version": "0.1.0",
+  "version": "0.2.0",
   "secciones": [
     {
       "id": "6.2.1",
@@ -168,7 +214,8 @@
   ],
   "dependencias": [],
   "tipos": [],
-  "ejercicios": []
+  "ejercicios": [],
+  "centrosZonales": []
 }
   </script>
   <!-- PARTICIPA_DATA_END -->
@@ -185,8 +232,11 @@
     const fields = Array.from(root.querySelectorAll('[data-key]'));
     const search = find('[data-key="q"]');
     const pageSize = 8;
+    const filters = find('[data-action="filters"]');
+    const tabs = Array.from(root.querySelectorAll('[data-tab]'));
+    const feedback = { pendiente: 'Pendiente', 'en-analisis': 'En análisis', 'resultados-publicados': 'Resultados publicados' };
     const states = new Map([
-      ['vigente', 'Vigente'], ['proximo', 'Próximo'],
+      ['abierto', 'Abierto'], ['proximo', 'Próximo'],
       ['finalizado', 'Finalizado'], ['sin-fecha', 'Sin fecha']
     ]);
     const labels = { misional: 'Misional', regional: 'Regional' };
@@ -215,7 +265,7 @@
           markers[1].data.trim() !== 'PARTICIPA_DATA_END' ||
           adjacent('previousSibling') !== markers[0] || adjacent('nextSibling') !== markers[1]) throw Error();
       const data = JSON.parse(block.textContent);
-      if (data.version !== '0.1.0' || data.ejercicios.some(row => Object.hasOwn(row, 'estadoEditorial'))) throw Error();
+      if (data.version !== '0.2.0' || data.ejercicios.some(row => Object.hasOwn(row, 'estadoEditorial'))) throw Error();
       for (const rows of [data.secciones, data.dependencias, data.tipos, data.ejercicios]) {
         if (!Array.isArray(rows) || new Set(rows.map(row => row.id)).size !== rows.length) throw Error();
       }
@@ -225,7 +275,7 @@
     function status(item, now) {
       if (item.cierre && Date.parse(item.cierre) <= now) return 'finalizado';
       if (item.inicio && Date.parse(item.inicio) > now) return 'proximo';
-      return item.inicio || item.cierre ? 'vigente' : 'sin-fecha';
+      return item.inicio || item.cierre ? 'abierto' : 'sin-fecha';
     }
 
     function node(tag, text, className) {
@@ -235,46 +285,91 @@
       return result;
     }
 
-    function addLink(parent, title, value) {
+    function addLink(parent, title, value, className) {
       if (typeof value !== 'string' || !/^https:\/\//i.test(value) || /[\s\\]/.test(value)) return;
       let url;
       try { url = new URL(value); } catch { return; }
       if (url.protocol !== 'https:' || url.username || url.password) return;
-      const anchor = node('a', title);
+      const anchor = node('a', title, className);
       anchor.href = url.href;
       parent.append(anchor);
     }
 
-    function card(item, calendar) {
+    function accordion(label, rows, open = false) {
+      const details = document.createElement('details');
+      details.open = open;
+      details.append(node('summary', label));
+      for (const [name, value] of rows) {
+        if (!value) continue;
+        const line = document.createElement('p');
+        line.append(node('strong', name + ' · '), value);
+        details.append(line);
+      }
+      return details;
+    }
+
+    function card(item, calendar, tab, now) {
       const article = document.createElement('article');
       const title = node(calendar ? 'h3' : 'h2', item.titulo);
       title.tabIndex = -1;
-      article.append(node('span', states.get(item.temporal), 'mp-state'), title);
+      const top = node('div', '', 'mp-actions mp-cardtop');
+      const badge = node('span', states.get(item.temporal), 'mp-state');
+      badge.dataset.status = item.temporal;
+      top.append(badge, node('span', item.principal, 'mp-section'));
+      article.append(top, title, node('p', item.meta, 'mp-meta'), node('p', item.descripcion));
       const dates = [];
-      if (item.inicio) dates.push('Inicio · ' + format(item.inicio));
-      if (item.cierre) dates.push('Cierre · ' + format(item.cierre));
-      if (dates.length) article.append(node('p', dates.join(' / '), 'mp-date'));
-      if (item.meta) article.append(node('p', item.meta, 'mp-meta'));
-      if (item.descripcion) article.append(node('p', item.descripcion));
-      const details = document.createElement('details');
-      details.append(node('summary', 'Más información sobre ' + item.titulo));
-      const rows = [
-        ['Secciones', item.temas], ['Modalidad', item.modalidad], ['Lugar', item.lugar],
-        ['Cómo participar', item.instrucciones], ['Publicación', format(item.fechaPublicacion)],
-        ['Última actualización', format(item.actualizacion)]
-      ];
-      for (const [label, value] of rows) {
-        if (value) details.append(node('p', label + ' · ' + value));
+      if (item.temporal === 'abierto' && item.cierre) dates.push('Hasta el ' + format(item.cierre));
+      else if (item.inicio) dates.push('Inicio · ' + format(item.inicio));
+      else if (item.cierre) dates.push('Cierre · ' + format(item.cierre));
+      if (item.modalidad) dates.push(item.modalidad);
+      if (dates.length) article.append(node('p', dates.join(' · '), 'mp-date'));
+      if (item.temporal === 'abierto' && tab === 'todos') {
+        addLink(article, 'Participar', item.enlaceParticipacion, 'mp-cta');
       }
-      if (item.temporal !== 'finalizado') addLink(details, 'Acceder a la participación', item.enlaceParticipacion);
-      for (const [key, label] of [['documentos','Documento'], ['publicaciones','Publicación'], ['resultados','Resultado']]) {
+      const info = node('div', '');
+      info.append(accordion('Objetivo y alcance', [
+        ['Objetivo', item.objetivo], ['Alcance', item.alcance], ['Dirigido a', item.gruposValor.join(', ')],
+        ['Secciones', item.temas], ['Etiquetas', item.etiquetas?.join(', ')],
+        ['Publicación', format(item.fechaPublicacion)], ['Actualización', format(item.actualizacion)]
+      ]));
+      const exercise = item.ejercicio || item;
+      const channels = accordion('Participación y accesibilidad', [
+        ['Inicio', format(exercise.inicio)], ['Cierre', format(exercise.cierre)], ['Lugar', exercise.lugar],
+        ['Canales', item.canales?.join(', ')], ['Indicaciones', item.instrucciones],
+        ['Contacto', item.contactoPublico], ['Accesibilidad', item.accesibilidad]
+      ]);
+      if (channels.childElementCount > 1) info.append(channels);
+      if (item.eventos?.length) {
+        const events = accordion('Eventos', [], tab === 'eventos');
+        for (const event of item.eventos) {
+          const state = status(event, now);
+          const box = node('div', '', 'mp-event');
+          box.append(node('strong', event.titulo + ' · ' + states.get(state)),
+            node('p', format(event.inicio) + ' – ' + format(event.cierre)),
+            node('p', [event.modalidad, event.lugar].filter(Boolean).join(' · ')));
+          if (state === 'abierto' && status(exercise, now) === 'abierto') {
+            addLink(box, 'Entrar al evento', event.enlaceParticipacion);
+          }
+          events.append(box);
+        }
+        if (tab === 'eventos') info.prepend(events);
+        else info.append(events);
+      }
+      for (const [key, label] of [['documentos','Documentos'], ['publicaciones','Publicaciones'], ['resultados','Resultados y compromisos']]) {
+        const results = key === 'resultados';
+        if (!results && !item[key]?.length) continue;
+        const details = accordion(label, results ? [['Retroalimentación', feedback[item.retroalimentacion]]] : [], tab === key);
         for (const resource of item[key] || []) {
           const date = resource.fecha ? ' · ' + format(resource.fecha) : '';
-          addLink(details, label + ' · ' + resource.titulo + date, resource.url);
+          addLink(details, resource.titulo + date, resource.url);
         }
+        if (results) {
+          for (const text of item.compromisos || []) details.append(node('p', 'Compromiso · ' + text));
+        }
+        if (tab === key) info.prepend(details);
+        else info.append(details);
       }
-      for (const text of item.compromisos || []) details.append(node('p', 'Compromiso · ' + text));
-      if (details.childElementCount > 1) article.append(details);
+      article.append(info);
       return article;
     }
 
@@ -283,21 +378,48 @@
       const areas = options(data.dependencias);
       const sections = options(data.secciones);
       const types = options(data.tipos);
+      const centers = options(data.centrosZonales);
+      const initial = new URLSearchParams(location.search);
+      const originId = initial.get('origen') || initial.get('seccion');
+      const origin = sections.get(originId);
+      if (origin) {
+        find('.mp-context').textContent = 'Sección de origen · ' + origin;
+        find('.mp-context').hidden = false;
+      }
       const years = [...new Set(data.ejercicios.map(item => item.vigencia).filter(Boolean))].sort().reverse();
       const catalogs = { seccion: sections, tipo: types, estado: states,
         vigencia: new Map(years.map(year => [String(year), String(year)])) };
       const items = data.ejercicios.map(item => {
-        const temas = (item.secciones || []).map(id => sections.get(id)).join(', ');
-        const meta = [labels[item.ambito], areas.get(item.dependencia), types.get(item.tipo), item.vigencia]
+        const secciones = [item.seccionPrincipal, ...(item.seccionesRelacionadas || [])];
+        const principal = sections.get(item.seccionPrincipal);
+        const temas = secciones.map(id => sections.get(id)).join(', ');
+        const meta = [labels[item.ambito], areas.get(item.dependencia), centers.get(item.centroZonal), types.get(item.tipo), item.vigencia]
           .filter(Boolean).join(' · ');
-        const index = normalize([item.titulo, item.descripcion, item.lugar, temas, meta].join(' '));
-        return { ...item, temas, meta, index };
+        const resources = ['eventos', 'documentos', 'publicaciones', 'resultados']
+          .flatMap(key => (item[key] || []).map(entry => entry.titulo));
+        const index = normalize([item.titulo, item.descripcion, item.lugar, item.objetivo, item.etiquetas, ...resources, temas, meta].join(' '));
+        return { ...item, principal, secciones, temas, meta, index };
       });
+      const sessions = items.flatMap(item => (item.eventos || []).map(event => ({
+        ...item, inicio: event.inicio, cierre: event.cierre, modalidad: event.modalidad,
+        titulo: event.titulo + ' · ' + item.titulo, eventos: [event], ejercicio: item
+      })));
       let params;
       let timer;
+      let transition;
+      const boundaries = items.flatMap(item => [item, ...(item.eventos || [])])
+        .flatMap(entry => [entry.inicio, entry.cierre]).filter(Boolean).map(Date.parse).sort((a,b) => a - b);
       function render(added = false) {
         clearTimeout(timer);
         params = new URLSearchParams(location.search);
+        if (params.get('estado') === 'vigente') params.set('estado', 'abierto');
+        const tab = tabs.find(button => button.dataset.tab === params.get('consulta'))?.dataset.tab || 'todos';
+        for (const button of tabs) {
+          const active = button.dataset.tab === tab;
+          button.tabIndex = active ? 0 : -1;
+          button.setAttribute('aria-selected', String(active));
+          if (active) find('#mp-consulta').setAttribute('aria-labelledby', button.id);
+        }
         const scope = params.get('ambito');
         if (!Object.hasOwn(labels, scope)) params.delete('ambito');
         catalogs.area = options(data.dependencias.filter(row => !params.has('ambito') || row.ambito === scope));
@@ -313,6 +435,8 @@
           for (const [id, name] of choices) field.add(new Option(name, id));
           field.value = params.get(key) || '';
         }
+        const applied = Object.keys(catalogs).filter(key => params.has(key)).length;
+        filters.textContent = applied ? 'Filtros (' + applied + ')' : 'Filtros';
         const calendar = params.get('vista') === 'calendario';
         for (const button of root.querySelectorAll('[data-scope], [data-view]')) {
           const active = button.hasAttribute('data-scope')
@@ -321,10 +445,14 @@
           button.setAttribute('aria-pressed', String(active));
         }
         const now = Date.now();
+        clearTimeout(transition);
+        const nextBoundary = boundaries.find(time => time > now);
+        if (nextBoundary) transition = setTimeout(() => render(), Math.min(nextBoundary - now + 10, 2147483647));
         const query = normalize(search.value.trim());
-        const matches = items.filter(item => {
+        const byEvent = tab === 'eventos' && calendar;
+        const matches = (byEvent ? sessions : items).filter(item => {
           item.temporal = status(item, now);
-          return item.index.includes(query) &&
+          return (tab === 'todos' || item[tab]?.length) && item.index.includes(query) &&
             (!calendar || item.inicio || item.cierre) &&
             (!params.has('seccion') || item.secciones?.includes(params.get('seccion'))) &&
             (!params.has('area') || item.dependencia === params.get('area')) &&
@@ -333,7 +461,7 @@
             (!params.has('estado') || item.temporal === params.get('estado')) &&
             (!params.has('vigencia') || String(item.vigencia) === params.get('vigencia'));
         });
-        const rank = { vigente: 0, proximo: 1, 'sin-fecha': 2, finalizado: 3 };
+        const rank = { abierto: 0, proximo: 1, 'sin-fecha': 2, finalizado: 3 };
         const activity = item => item.inicio || item.cierre;
         matches.sort((a, b) => {
           if (calendar) return Date.parse(activity(a)) - Date.parse(activity(b));
@@ -346,7 +474,8 @@
         const page = Number(params.get('pagina'));
         const limit = Number.isSafeInteger(page) && page > 0 ? page * pageSize : pageSize;
         const visible = matches.slice(0, limit);
-        count.textContent = matches.length === 1 ? '1 espacio' : matches.length + ' espacios';
+        const unit = byEvent ? 'evento' : 'espacio';
+        count.textContent = matches.length + ' ' + unit + (matches.length === 1 ? '' : 's');
         if (visible.length < matches.length) count.textContent += ' · ' + visible.length + ' visibles';
         const offset = added && list.querySelectorAll('article').length < visible.length
           ? list.querySelectorAll('article').length : 0;
@@ -358,7 +487,7 @@
             if (previous !== group) list.append(node('h2', group, 'mp-month'));
             previous = group;
           }
-          list.append(card(item, calendar));
+          list.append(card(item, calendar, tab, now));
         }
         if (!matches.length) {
           let message = 'Prueba con otros filtros o limpia la búsqueda.';
@@ -373,6 +502,7 @@
       function change(key, value) {
         const url = new URL(location.href);
         const next = url.searchParams;
+        if (origin && (key === 'seccion' || key === 'clear')) next.set('origen', originId);
         const set = (name, text) => text ? next.set(name, text) : next.delete(name);
         if (key === 'clear') {
           for (const name of ['ambito', 'q', ...Object.keys(catalogs)]) next.delete(name);
@@ -389,6 +519,23 @@
 
       render();
       find('.mp-panel').hidden = false;
+      find('.mp-tabs').hidden = false;
+      filters.addEventListener('click', () => {
+        const panel = find('#mp-filtros');
+        panel.hidden = !panel.hidden;
+        filters.setAttribute('aria-expanded', String(!panel.hidden));
+      });
+      tabs.forEach((button, index) => {
+        button.addEventListener('click', () => change('consulta', button.dataset.tab === 'todos' ? '' : button.dataset.tab));
+        button.addEventListener('keydown', event => {
+          const targets = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: tabs.length - 1 };
+          if (!Object.hasOwn(targets, event.key)) return;
+          event.preventDefault();
+          const target = tabs[(targets[event.key] + tabs.length) % tabs.length];
+          target.focus();
+          target.click();
+        });
+      });
       find('.mp-tools [role="group"]').hidden = false;
       for (const field of fields) {
         if (field !== search) field.addEventListener('change', () => change(field.dataset.key, field.value));
