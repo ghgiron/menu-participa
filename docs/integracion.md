@@ -1,21 +1,33 @@
 # Integración de Espacios de participación y Participa Manager
 
-## Contrato propuesto 0.1.0
+## Contrato propuesto 0.2.0
 
 El [esquema JSON](../04-datos/schema.json) distingue el registro de edición local, definido en `$defs.edicion`, de la raíz pública de [contenidos.json](../04-datos/contenidos.json). El gestor queda pendiente de la aprobación del diseño y del esquema. Las fichas técnicas orientan la clasificación, los canales, los tiempos, el título web, el resumen, las instrucciones, los anexos y la devolución. La presentación del procedimiento contempla actividades presenciales y virtuales.
 
-| Grupo | Tratamiento |
+### Reglas de publicación propuestas
+
+La ficha de identificación y clasificación sustenta la dependencia y la sección principal. Los apartados sobre incidencia, metodología, accesibilidad, contenidos y devolución orientan los siguientes requisitos de publicación. Los anexos de análisis y tratamiento de aportes sirven para identificar los resultados y compromisos que se pueden divulgar. Estas reglas de producto quedan sujetas a aprobación.
+
+| Condición | Campos y reglas |
 | --- | --- |
-| Identidad | Generar el `id` una sola vez, conservarlo en cada edición y comprobar unicidad frente al historial local. El título web puede cambiar. El contrato público exige únicamente `id` y `titulo` por ejercicio. |
-| Clasificación | Usar los identificadores de los catálogos. Una dependencia requiere su ámbito compatible. La primera sección es la principal y las restantes permiten encontrar el mismo ejercicio desde otros contextos. |
-| Contenido | Descripción, instrucciones, lugar, modalidad, tipo y vigencia son opcionales. Los textos son planos. |
-| Adjuntos y seguimiento | Asociar documentos, publicaciones y resultados al ejercicio mediante listas de recursos con título, URL HTTPS y fecha opcional. Registrar compromisos como textos públicos. El enlace de participación puede dirigir a un formulario o evento. |
-| Edición local | Propuesta de estados `borrador`, `publicado` y `retirado`. Exportar solo el objeto `ejercicio` de cada edición publicada y revisada. Retirar datos reservados, metadatos y recursos pendientes antes de generar cualquier archivo público. |
-| Fechas | Usar fecha y hora ISO 8601 con desplazamiento `-05:00`, con segundos. Mostrar en America/Bogota. La vigencia es un año independiente. |
+| Obligatorios para publicar | `id` único e inmutable, `titulo`, `descripcion`, `ambito`, `dependencia`, `seccionPrincipal`, `tipo`, `vigencia`, `objetivo`, `alcance`, `gruposValor` y `retroalimentacion`. Conservar el identificador al editar. El alcance explica qué se puede modificar. |
+| Clasificación opcional | `seccionesRelacionadas` admite otras secciones del catálogo sin repetir la principal. `centroZonal` debe pertenecer a la regional seleccionada. Las etiquetas ayudan a buscar. |
+| Actividad | Inicio y cierre son opcionales. Con enlace de participación se exigen ambos y al menos un canal. Una modalidad presencial o híbrida requiere lugar. |
+| Eventos | Cada evento anidado necesita identificador único, título, inicio, cierre y modalidad. Lugar según modalidad y enlace HTTPS opcional. El calendario de Eventos agrupa cada sesión por su propio mes. |
+| Información de apoyo | Instrucciones, canales, contacto público institucional, ajustes de accesibilidad, fecha de publicación y actualización son opcionales. Usar solo texto apto para divulgación. |
+| Documentos, publicaciones y resultados | Cada recurso anidado tiene título y URL HTTPS. La fecha es opcional. Los resultados publicados requieren al menos un recurso y viceversa. Los compromisos se registran como textos públicos. |
 
-El inicio es inclusivo y el cierre exclusivo. Un ejercicio con inicio futuro es próximo. Al llegar el cierre pasa a finalizado. Con solo inicio se mantiene vigente desde ese instante y con solo cierre se considera vigente hasta el cierre. Sin fechas de actividad figura como «Sin fecha». Se calcula al cargar y al cambiar la selección. La fecha de publicación y la última actualización son informativas.
+### Tres estados independientes
 
-El listado prioriza los vigentes y próximos, luego los registros sin fecha y finalmente el histórico por cierre descendente. La agenda ordena por inicio ascendente y agrupa por mes. En ausencia de inicio utiliza el cierre. Cada ejercicio aparece una vez y muestra ambos extremos disponibles.
+- **Editorial**. El sobre de edición local usa `borrador`, `publicado` o `retirado`. La función `project` recibe catálogos públicos y ediciones, selecciona únicamente el objeto `ejercicio` publicado y valida una lista cerrada de campos. Los metadatos del sobre quedan fuera del fragmento. Un campo administrativo dentro de la ficha provoca un error de validación.
+- **Retroalimentación**. La ficha pública indica `pendiente`, `en-analisis` o `resultados-publicados`. El cierre por fecha no implica que existan resultados.
+- **Temporal**. Calcular `proximo`, `abierto`, `finalizado` o `sin-fecha` con fechas ISO 8601 con segundos y desplazamiento `-05:00`. Mostrar en America/Bogota. La vigencia es el año de clasificación.
+
+El inicio es inclusivo y el cierre exclusivo. Un ejercicio con inicio futuro es próximo. Al llegar el cierre pasa a finalizado. Con solo inicio se mantiene abierto desde ese instante y con solo cierre se considera abierto hasta el cierre. Sin fechas de actividad figura como «Sin fecha». Se calcula al cargar y al cambiar la selección y al pasar un límite horario. El botón de participación exige un ejercicio abierto y un enlace válido. Para entrar a un evento también debe estar abierta la sesión. La fecha de publicación y la última actualización son informativas.
+
+El listado prioriza los abiertos y próximos, luego los registros sin fecha y finalmente el histórico por cierre descendente. La agenda ordena por inicio ascendente y agrupa por mes. En ausencia de inicio utiliza el cierre. El listado agrupa los recursos en el ejercicio maestro. La pestaña activa abre su acordeón en primer lugar.
+
+Para migrar la propuesta 0.1.0, separar la primera entrada de `secciones` en `seccionPrincipal` y el resto en `seccionesRelacionadas`. Incorporar el catálogo `centrosZonales`, completar los campos requeridos con la ficha autorizada y validar antes de cambiar la versión. El archivo público inicial estaba vacío. Las URL antiguas con `estado=vigente` seleccionan Abierto.
 
 ## Generación y lectura
 
@@ -27,7 +39,7 @@ El listado prioriza los vigentes y próximos, luego los registros sin fecha y fi
 
 ## Parámetros admitidos
 
-Los filtros son `q`, `ambito` (misional o regional), `seccion`, `area` (identificador de dependencia), `tipo`, `vigencia` y `estado` (vigente, proximo, finalizado o sin-fecha). La vista utiliza `vista=lista` o `vista=calendario`. `pagina` representa bloques acumulados de ocho resultados. Los valores desconocidos de catálogo se ignoran. El ejemplo con `area=nutricion` requiere su inclusión en un catálogo autorizado.
+El parámetro `consulta` permite elegir todos, eventos, publicaciones o resultados. El parámetro `origen` conserva la sección inicial al limpiar o cambiar la selección. Los filtros son `q`, `ambito` (misional o regional), `seccion`, `area` (identificador de dependencia), `tipo`, `vigencia` y `estado` (abierto, proximo, finalizado o sin-fecha). La vista utiliza `vista=lista` o `vista=calendario`. `pagina` representa bloques acumulados de ocho resultados. Los valores desconocidos de catálogo se ignoran. El ejemplo con `area=nutricion` requiere su inclusión en un catálogo autorizado.
 
 ## Alcance de las pruebas
 

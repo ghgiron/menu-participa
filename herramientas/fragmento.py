@@ -69,24 +69,51 @@ class Block(HTMLParser):
         return self.source[:self.start] + "\n" + payload + "\n  " + self.source[self.end:]
 
 
+def project(catalogs, editions):
+    """Exporta solo la ficha pública de cada edición autorizada."""
+    rows = [entry["ejercicio"] for entry in editions if entry["estadoEditorial"] == "publicado"]
+    data = {**catalogs, "ejercicios": rows}
+    validate(data)
+    return data
+
+
+def validate_period(row):
+    if "inicio" in row and "cierre" in row:
+        if datetime.fromisoformat(row["inicio"]) >= datetime.fromisoformat(row["cierre"]):
+            raise ValueError("El cierre debe ser posterior al inicio")
+
+
 def validate(data):
     schema = json.loads(SCHEMA.read_text(encoding="utf-8"))
     Draft202012Validator.check_schema(schema)
     Draft202012Validator(schema, format_checker=FormatChecker()).validate(data)
-    for key in ("ejercicios", "dependencias", "tipos"):
+    for key in ("ejercicios", "dependencias", "tipos", "centrosZonales"):
         if len({row["id"] for row in data[key]}) != len(data[key]):
             raise ValueError("Identificadores duplicados en " + key)
     areas = {row["id"]: row["ambito"] for row in data["dependencias"]}
+    centers = {row["id"]: row["dependencia"] for row in data["centrosZonales"]}
+    if any(areas.get(area) != "regional" for area in centers.values()):
+        raise ValueError("El centro zonal requiere una regional válida")
+    ids = {row["id"] for row in data["ejercicios"]}
     types = {row["id"] for row in data["tipos"]}
     for row in data["ejercicios"]:
         if "dependencia" in row and areas.get(row["dependencia"]) != row.get("ambito", ""):
             raise ValueError("Dependencia desconocida o ámbito incompatible")
         if "tipo" in row and row["tipo"] not in types:
             raise ValueError("Tipo desconocido")
-        if "inicio" in row and "cierre" in row:
-            if datetime.fromisoformat(row["inicio"]) > datetime.fromisoformat(row["cierre"]):
-                raise ValueError("Intervalo invertido")
+        if "centroZonal" in row and centers.get(row["centroZonal"]) != row["dependencia"]:
+            raise ValueError("Centro zonal incompatible")
+        if row["seccionPrincipal"] in row.get("seccionesRelacionadas", []):
+            raise ValueError("Sección principal repetida")
+        validate_period(row)
         links = [row["enlaceParticipacion"]] if "enlaceParticipacion" in row else []
+        for event in row.get("eventos", []):
+            validate_period(event)
+            if event["id"] in ids:
+                raise ValueError("Identificador de evento duplicado")
+            ids.add(event["id"])
+            if "enlaceParticipacion" in event:
+                links.append(event["enlaceParticipacion"])
         for group in ("documentos", "publicaciones", "resultados"):
             links.extend(resource["url"] for resource in row.get(group, []))
         for link in links:

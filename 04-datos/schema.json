@@ -5,7 +5,7 @@
   "additionalProperties": false,
   "properties": {
     "version": {
-      "const": "0.1.0"
+      "const": "0.2.0"
     },
     "secciones": {
       "const": [
@@ -92,6 +92,32 @@
         "$ref": "#/$defs/ejercicio"
       },
       "uniqueItems": true
+    },
+    "centrosZonales": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "id",
+          "nombre",
+          "dependencia"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "nombre": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "dependencia": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          }
+        }
+      }
     }
   },
   "required": [
@@ -99,7 +125,8 @@
     "secciones",
     "dependencias",
     "tipos",
-    "ejercicios"
+    "ejercicios",
+    "centrosZonales"
   ],
   "$defs": {
     "recurso": {
@@ -152,20 +179,6 @@
           "type": "string",
           "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
         },
-        "secciones": {
-          "type": "array",
-          "items": {
-            "enum": [
-              "6.2.1",
-              "6.2.2",
-              "6.2.3",
-              "6.2.4",
-              "6.2.5",
-              "6.2.6"
-            ]
-          },
-          "uniqueItems": true
-        },
         "tipo": {
           "type": "string",
           "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
@@ -191,8 +204,11 @@
           "pattern": "-05:00$"
         },
         "modalidad": {
-          "type": "string",
-          "pattern": "\\S"
+          "enum": [
+            "Virtual",
+            "Presencial",
+            "Híbrida"
+          ]
         },
         "lugar": {
           "type": "string",
@@ -240,12 +256,196 @@
           "type": "string",
           "format": "date-time",
           "pattern": "-05:00$"
+        },
+        "seccionPrincipal": {
+          "enum": [
+            "6.2.1",
+            "6.2.2",
+            "6.2.3",
+            "6.2.4",
+            "6.2.5",
+            "6.2.6"
+          ]
+        },
+        "seccionesRelacionadas": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "6.2.1",
+              "6.2.2",
+              "6.2.3",
+              "6.2.4",
+              "6.2.5",
+              "6.2.6"
+            ]
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "objetivo": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "alcance": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "contactoPublico": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "accesibilidad": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "gruposValor": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "etiquetas": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "canales": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uniqueItems": true,
+          "minItems": 1
+        },
+        "centroZonal": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "retroalimentacion": {
+          "enum": [
+            "pendiente",
+            "en-analisis",
+            "resultados-publicados"
+          ]
+        },
+        "eventos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/evento"
+          },
+          "uniqueItems": true,
+          "minItems": 1
         }
       },
       "required": [
         "id",
-        "titulo"
-      ]
+        "titulo",
+        "descripcion",
+        "ambito",
+        "dependencia",
+        "seccionPrincipal",
+        "tipo",
+        "vigencia",
+        "objetivo",
+        "alcance",
+        "gruposValor",
+        "retroalimentacion"
+      ],
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "modalidad"
+            ],
+            "properties": {
+              "modalidad": {
+                "enum": [
+                  "Presencial",
+                  "Híbrida"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "lugar"
+            ]
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "retroalimentacion"
+            ],
+            "properties": {
+              "retroalimentacion": {
+                "const": "resultados-publicados"
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "resultados"
+            ],
+            "properties": {
+              "resultados": {
+                "minItems": 1
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "resultados"
+            ],
+            "properties": {
+              "resultados": {
+                "minItems": 1
+              }
+            }
+          },
+          "then": {
+            "properties": {
+              "retroalimentacion": {
+                "const": "resultados-publicados"
+              }
+            }
+          }
+        },
+        {
+          "if": {
+            "required": [
+              "centroZonal"
+            ],
+            "properties": {
+              "centroZonal": {}
+            }
+          },
+          "then": {
+            "properties": {
+              "ambito": {
+                "const": "regional"
+              }
+            }
+          }
+        }
+      ],
+      "dependentRequired": {
+        "enlaceParticipacion": [
+          "inicio",
+          "cierre",
+          "canales"
+        ]
+      }
     },
     "edicion": {
       "description": "Referencia exclusiva del gestor. Exportar solo el ejercicio autorizado con estado publicado.",
@@ -267,6 +467,75 @@
           "$ref": "#/$defs/ejercicio"
         }
       }
+    },
+    "evento": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "titulo",
+        "inicio",
+        "cierre",
+        "modalidad"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "titulo": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "inicio": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "-05:00$"
+        },
+        "cierre": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "-05:00$"
+        },
+        "modalidad": {
+          "enum": [
+            "Virtual",
+            "Presencial",
+            "Híbrida"
+          ]
+        },
+        "lugar": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "enlaceParticipacion": {
+          "type": "string",
+          "pattern": "^https://[^\\s\\\\]+$",
+          "format": "uri"
+        }
+      },
+      "allOf": [
+        {
+          "if": {
+            "required": [
+              "modalidad"
+            ],
+            "properties": {
+              "modalidad": {
+                "enum": [
+                  "Presencial",
+                  "Híbrida"
+                ]
+              }
+            }
+          },
+          "then": {
+            "required": [
+              "lugar"
+            ]
+          }
+        }
+      ]
     }
   }
 }
