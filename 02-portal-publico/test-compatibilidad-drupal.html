@@ -81,6 +81,11 @@
   </button>
   <p id="mp-drupal-estado-inline" role="status">Pendiente de pulsar el botón.</p>
 
+  <h3>Datos y contexto</h3>
+  <p id="mp-drupal-datos" data-prueba="ok">Pendiente de ejecución automática.</p>
+  <!-- PARTICIPA_DATA_START -->
+  <script type="application/json" id="participa-data">{"prueba":"ok"}</script>
+  <!-- PARTICIPA_DATA_END -->
   <h3 id="mp-drupal-destino">Destino del enlace interno</h3>
 </section>
 
@@ -94,6 +99,20 @@
     boton.addEventListener('click', () => {
       estado.textContent = 'El botón ejecutó el controlador.';
     });
+    const panel = document.getElementById('mp-drupal-prueba');
+    const salida = panel.querySelector('#mp-drupal-datos');
+    const datos = panel.querySelectorAll('script#participa-data[type="application/json"]');
+    try {
+      const valido = datos.length === 1 && JSON.parse(datos[0].textContent).prueba === 'ok';
+      const parametro = new URLSearchParams(location.search).get('prueba');
+      salida.textContent = [
+        valido ? 'JSON correcto' : 'Revisar JSON',
+        salida.dataset.prueba === 'ok' ? 'data-* correcto' : 'Revisar data-*',
+        parametro === 'ok' ? 'URL correcta' : 'Abrir con ?prueba=ok'
+      ].join(' · ');
+    } catch {
+      salida.textContent = 'Revisar el bloque JSON guardado.';
+    }
   })();
 </script>
 <!-- FIN DEL FRAGMENTO PARA DRUPAL -->
