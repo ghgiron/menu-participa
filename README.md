@@ -15,6 +15,12 @@ El proyecto organiza el portal público de participación ciudadana y su gestor 
 
 Git conserva las carpetas vacías mediante archivos `.gitkeep`. El contenido de referencias, datos, respaldos y publicaciones se excluye por defecto. Para versionar material autorizado, revisa su contenido y agrega una excepción específica en `.gitignore`. El archivo preexistente `consulta-ciudadana.html` permanece en la copia de trabajo local.
 
+## Vista previa 0.2
+
+Abre la [demostración local](02-portal-publico/demo-espacios-participacion.html) en un navegador. Incluye 24 ejemplos ficticios. Los enlaces de ejemplo apuntan a example.org. La demostración añade un título para simular el encabezado proporcionado por Drupal. [Escritorio](docs/capturas/escritorio.png) · [Móvil](docs/capturas/movil.png)
+
+Prueba las pestañas con las flechas, Inicio y Fin. Abre Filtros para combinar sección, dependencia, vigencia, tipo y estado. Prueba `?seccion=6.2.3&ambito=regional&consulta=eventos`. En Eventos, cambia a Calendario para ver las sesiones por fecha. La pestaña Resultados abre la devolución y los compromisos.
+
 ## Espacios de participación
 
 Al comenzar una sesión, consulta los [requerimientos completos y decisiones aprobadas](docs/requerimientos.md), la [validación institucional](docs/validacion-tecnica-drupal.md) y el [contrato de integración propuesto](docs/integracion.md). Registra en los requerimientos las nuevas decisiones cuando se aprueben.
@@ -33,10 +39,11 @@ Solo las herramientas de desarrollo requieren Python 3.11 o posterior con `jsons
 ```sh
 python3 -m pip install 'jsonschema[format-nongpl]>=4.20,<5'
 python3 herramientas/fragmento.py
+python3 -m herramientas.demo
 python3 -m unittest pruebas.portal -v
 ```
 
-Tras actualizar los datos públicos, ejecuta `python3 herramientas/fragmento.py --actualizar` para sustituir el JSON del fragmento. Revisa los cambios y repite las comprobaciones. El navegador abre el HTML directamente. Para evaluar reflujo y zoom locales usa una página de prueba con viewport móvil o la vista previa de Drupal.
+Tras actualizar los datos públicos, ejecuta `python3 herramientas/fragmento.py --actualizar` para sustituir el JSON del fragmento. Regenera la demo con `python3 -m herramientas.demo` antes de ejecutar las pruebas. El generador usa la fecha de Bogotá del día de ejecución y sustituye los registros y catálogos de ejemplo solo en la demo. Revisa los cambios y repite las comprobaciones. El navegador abre el HTML directamente. Para evaluar reflujo y zoom locales usa una página de prueba con viewport móvil o la vista previa de Drupal.
 
 ## Flujo de trabajo
 

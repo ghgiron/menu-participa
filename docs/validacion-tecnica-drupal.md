@@ -28,3 +28,9 @@ La persistencia del futuro gestor requiere una prueba independiente bajo `file:/
 El fragmento de publicación incluirá solo contenido autorizado para difusión pública. Los borradores, el material reservado y los metadatos administrativos permanecerán en el flujo de trabajo interno.
 
 Los resultados anteriores corresponden a la prueba técnica. La página pública requiere sus propias comprobaciones de seguridad, accesibilidad, rendimiento y compatibilidad con el tema Drupal antes de publicarse.
+
+## Revisión local 0.2
+
+En Chrome se verificaron el árbol de accesibilidad de las cuatro pestañas, el cambio con teclado, el historial, los controles etiquetados y el reflujo a 320 píxeles. Las pruebas del bloque de datos toleran espacios y saltos de línea en los delimitadores y atributos adicionales. El fragmento de producción delega el título principal y la navegación al tema.
+
+Queda pendiente comprobar la versión 0.2 en un borrador institucional tras guardar con CKEditor. Verificar allí que se conserva un único título principal, que las pestañas y filtros responden con teclado y lector de pantalla, que el anuncio de resultados funciona y que los estilos del tema mantienen el contraste y el reflujo con zoom.

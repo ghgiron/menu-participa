@@ -260,3 +260,13 @@ Utiliza estos documentos como fuente de contexto para futuras sesiones de desarr
 ## Decisiones aprobadas
 
 La [validación de Drupal](validacion-tecnica-drupal.md) confirma la ejecución de JavaScript y la arquitectura dinámica. Participa Manager depende de la aprobación del diseño público y del esquema. Registrar aquí cada decisión aprobada posterior y conservar arriba la solicitud original.
+
+## Revisión funcional 0.2
+
+Se aprueba la arquitectura tecnológica inicial. El diseño y el [modelo de publicación](integracion.md) requieren aprobación explícita antes de desarrollar Participa Manager.
+
+- La demostración usa el mismo fragmento que producción con 24 ejercicios ficticios de ambos ámbitos, seis secciones y varias vigencias. Incluye actividades abiertas, futuras y finalizadas, documentos, publicaciones, resultados, compromisos y modalidades virtuales, presenciales e híbridas.
+- Las pestañas Todos, Eventos, Publicaciones y Resultados mantienen los filtros y la URL. La sección inicial sigue visible al cambiar filtros. Drupal aporta el título y las rutas de navegación.
+- Las tarjetas distinguen estados con texto y color, muestran acciones según disponibilidad y agrupan los detalles por tema. El calendario de Eventos permite consultar cada sesión vinculada al registro maestro.
+- La publicación distingue requisitos obligatorios, condicionales y opcionales. Se separan las dimensiones editorial, temporal y de retroalimentación. La proyección pública excluye borradores, retirados y campos administrativos.
+- Verificar sincronización del JSON, fechas, referencias, identificadores, seguridad de enlaces, accesibilidad, comportamiento en Drupal y capturas de escritorio y móvil. El repositorio público solo admite contenidos autorizados y ejemplos ficticios claramente identificados.

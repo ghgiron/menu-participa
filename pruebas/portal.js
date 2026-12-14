@@ -30,10 +30,16 @@ async function run() {
   check(get('[role=status]').textContent === '1 espacio', 'Anuncio de resultados');
   get('summary').click();
   check(get('details').open && get('details a').protocol === 'https:', 'Acordeón y enlace');
+  check(get('.mp-context').textContent.includes('Consulta ciudadana'), 'Sección de origen');
+  get('[data-tab=resultados]').click();
+  check(get('.mp-empty') && location.search.includes('consulta=resultados'), 'Pestaña con filtros');
+  get('[data-tab=todos]').click();
+  get('[data-action=filters]').click();
   get('[data-action=clear]').click();
-  check(location.search === '?otro=1', 'Conservación de parámetros ajenos');
+  check(location.search === '?otro=1&origen=6.2.3', 'Conservación del origen y parámetros ajenos');
   check(all('article').length === 8, 'Paginación inicial');
-  check(all('.mp-state').slice(0, 3).map(el => el.textContent).join() === 'Vigente,Próximo,Sin fecha', 'Orden');
+  check(all('.mp-state').slice(0, 3).map(el => el.textContent).join() === 'Abierto,Próximo,Sin fecha', 'Orden');
+  check(all('.mp-cta').length === 1 && get('article .mp-cta').closest('article') === get('article'), 'CTA solo abierto');
   get('[data-action=more]').click();
   check(all('article').length === 16 && document.activeElement === all('article')[8].querySelector('h2'), 'Foco y paginación');
   get('[data-view=calendario]').click();
@@ -46,7 +52,7 @@ async function run() {
   get('[data-key=q]').value = 'DIALOGO';
   get('[data-action=search]').click();
   check(all('article').length === 1, 'Filtros combinados');
-  select('estado', 'vigente');
+  select('estado', 'abierto');
   check(get('.mp-empty'), 'Vacío');
   await navigate('back');
   check(all('article').length === 1, 'Atrás');

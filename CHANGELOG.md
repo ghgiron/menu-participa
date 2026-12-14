@@ -2,6 +2,13 @@
 
 ## Sin publicar
 
+### Revisión funcional 0.2.0
+
+- Demostración de 24 ejercicios con capturas de escritorio y móvil.
+- Pestañas accesibles, sección de origen, filtros desplegables y acordeones temáticos.
+- Modelo de publicación con centros zonales, secciones relacionadas, sesiones, condiciones de acceso y retroalimentación independiente.
+- Validación de la proyección pública y pruebas de sincronización entre plantilla, demo y datos.
+
 ### Agregado
 
 - Estructura inicial del portal público, el gestor offline y las carpetas de trabajo.

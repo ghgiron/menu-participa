@@ -7,7 +7,8 @@ import tempfile
 import unittest
 
 from jsonschema.exceptions import ValidationError
-from herramientas.fragmento import Block, DATA, HTML, validate
+from herramientas.fragmento import Block, DATA, HTML, project, validate
+from herramientas.demo import DEMO
 
 
 class Portal(unittest.TestCase):
@@ -18,18 +19,40 @@ class Portal(unittest.TestCase):
         self.data["tipos"] = [{"id": "test", "nombre": "Prueba"}]
         self.data["ejercicios"] = [
             {"id": f"test-{i}", "titulo": f"Ejercicio ficticio {i}",
+             "ambito": "regional", "dependencia": "demo", "seccionPrincipal": "6.2.1",
+             "tipo": "test", "vigencia": 2000, "objetivo": "Prueba", "alcance": "Prueba",
+             "gruposValor": ["Prueba"], "retroalimentacion": "pendiente", "descripcion": "Prueba",
              "inicio": "2000-01-01T09:00:00-05:00", "cierre": "2001-01-01T09:00:00-05:00"}
             for i in range(500)
         ]
         self.row = self.data["ejercicios"][0]
         self.row.update(titulo="Diálogo ficticio", dependencia="demo", ambito="regional",
-                        secciones=["6.2.3", "6.2.6"], vigencia=2000, tipo="test",
+                        seccionPrincipal="6.2.3", seccionesRelacionadas=["6.2.6"], canales=["Web"],
                         descripcion="</script><img src=x onerror=alert(1)>",
                         documentos=[{"titulo": "Prueba", "url": "https://example.org/"}])
         self.data["ejercicios"][1]["cierre"] = "2099-01-01T10:00:00-05:00"
         self.data["ejercicios"][2].update(inicio="2098-01-01T10:00:00-05:00",
                                          cierre="2099-01-01T10:00:00-05:00")
-        self.data["ejercicios"][3] = {"id": "test-3", "titulo": "Prueba sin fecha"}
+        self.data["ejercicios"][1].update(canales=["Web"], enlaceParticipacion="https://example.org/")
+        self.data["ejercicios"][2].update(canales=["Web"], enlaceParticipacion="https://example.org/")
+        for key in ("inicio", "cierre"):
+            del self.data["ejercicios"][3][key]
+
+    def test_demo(self):
+        demo = DEMO.read_text(encoding="utf-8")
+        data = Block(demo).read()
+        self.assertIn(Block(self.source).replace(data), demo)
+        self.assertEqual(Block(self.source).read(), json.loads(DATA.read_text(encoding="utf-8")))
+        self.assertFalse(any(row["id"].startswith("demo-") for row in Block(self.source).read()["ejercicios"]))
+        self.assertGreaterEqual(len(data["ejercicios"]), 24)
+        self.assertEqual(len({row["seccionPrincipal"] for row in data["ejercicios"]}), 6)
+
+    def test_exportacion(self):
+        editions = [{"estadoEditorial": state, "interno": "Privado", "ejercicio": row}
+                    for state, row in zip(["borrador", "publicado", "retirado"], self.data["ejercicios"])]
+        public = project(self.data, editions)
+        self.assertEqual(public["ejercicios"], [self.data["ejercicios"][1]])
+        self.assertNotIn("Privado", json.dumps(public))
 
     def test_delimitadores(self):
         formatted = self.source.replace("<!-- PARTICIPA_DATA_START -->", "<!--\n PARTICIPA_DATA_START-->")
@@ -47,6 +70,8 @@ class Portal(unittest.TestCase):
 
     def test_seguridad(self):
         for extra in [{"estadoEditorial": "borrador"}, {"interno": True}, {"id": "test-1"},
+                      {"seccionPrincipal": "6.2.6"}, {"centroZonal": "otro"},
+                      {"retroalimentacion": "resultados-publicados"}, {"cierre": self.row["inicio"]},
                       {"enlaceParticipacion": "javascript:alert(1)"}, {"cierre": "fecha inválida"},
                       {"dependencia": "desconocida"}, {"enlaceParticipacion": "https://a@b.test"}]:
             with self.subTest(extra=extra), self.assertRaises((ValueError, ValidationError)):
