@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Prueba de compatibilidad con Drupal</title>
+</head>
+<body>
+<!-- INICIO DEL FRAGMENTO PARA DRUPAL -->
+<style>
+  #mp-drupal-prueba {
+    box-sizing: border-box;
+    max-width: 54rem;
+    margin: 1rem auto;
+    padding: 1rem;
+    color: #17271d;
+    background: #fff;
+    font: 1rem/1.5 system-ui, sans-serif;
+  }
+
+  #mp-drupal-prueba .mp-drupal-tarjetas {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: .75rem;
+  }
+
+  #mp-drupal-prueba .mp-drupal-tarjetas > p {
+    margin: 0;
+    padding: .75rem;
+    border: 1px solid #557663;
+    border-radius: .35rem;
+    background: #eff8f2;
+  }
+
+  @media (max-width: 40rem) {
+    #mp-drupal-prueba .mp-drupal-tarjetas {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>
+
+<section id="mp-drupal-prueba" aria-labelledby="mp-drupal-titulo">
+  <h2 id="mp-drupal-titulo">Prueba de compatibilidad con Drupal</h2>
+  <p>Comprueba el comportamiento de cada elemento después de guardar la prueba con el formato Full HTML.</p>
+  <p><a href="#mp-drupal-destino">Ir al destino del enlace interno</a></p>
+
+  <h3>HTML nativo</h3>
+  <table>
+    <caption>Datos ficticios de ejemplo</caption>
+    <thead>
+      <tr><th scope="col">Actividad</th><th scope="col">Estado</th></tr>
+    </thead>
+    <tbody>
+      <tr><td>Jornada de participación</td><td>Programada</td></tr>
+      <tr><td>Encuentro ciudadano</td><td>Finalizado</td></tr>
+    </tbody>
+  </table>
+  <details>
+    <summary>Abrir o cerrar el bloque desplegable</summary>
+    <p>Este texto aparece al abrir el bloque.</p>
+  </details>
+
+  <h3>Bloque de estilos</h3>
+  <div class="mp-drupal-tarjetas">
+    <p>Primera tarjeta</p>
+    <p>Segunda tarjeta</p>
+  </div>
+
+  <h3>Atributo de estilo</h3>
+  <p style="padding: .75rem; border: 3px solid #673ab7; background: #f3edfd;">
+    Este recuadro debe tener un borde morado y un fondo claro.
+  </p>
+
+  <h3>Bloque de JavaScript</h3>
+  <button id="mp-drupal-boton-script" type="button">Probar controlador del bloque</button>
+  <p id="mp-drupal-estado-script" role="status">Pendiente de ejecución del script.</p>
+
+  <h3>Atributo de evento</h3>
+  <button type="button" onclick="document.getElementById('mp-drupal-estado-inline').textContent = 'Controlador inline ejecutado.'">
+    Probar controlador inline
+  </button>
+  <p id="mp-drupal-estado-inline" role="status">Pendiente de pulsar el botón.</p>
+
+  <h3 id="mp-drupal-destino">Destino del enlace interno</h3>
+</section>
+
+<script>
+  (() => {
+    const boton = document.getElementById('mp-drupal-boton-script');
+    const estado = document.getElementById('mp-drupal-estado-script');
+    if (!boton || !estado) return;
+
+    estado.textContent = 'Script ejecutado. Pulsa el botón.';
+    boton.addEventListener('click', () => {
+      estado.textContent = 'El botón ejecutó el controlador.';
+    });
+  })();
+</script>
+<!-- FIN DEL FRAGMENTO PARA DRUPAL -->
+</body>
+</html>
