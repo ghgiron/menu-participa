@@ -1,0 +1,65 @@
+<style>
+.icbf-espacios-participacion-wrapper.mp-home {
+  box-sizing: border-box;
+  display: block;
+  container: espacios / inline-size;
+  max-width: 1200px;
+  margin: 0 auto !important;
+  padding: 16px 12px 36px;
+  color: #1a202c;
+  background: white;
+  font: 1rem/1.55 Montserrat, system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+.icbf-espacios-participacion-wrapper.mp-home *, .icbf-espacios-participacion-wrapper.mp-home *::before { box-sizing: border-box; }
+.icbf-espacios-participacion-wrapper.mp-home [hidden] { display: none !important; }
+.icbf-espacios-participacion-wrapper.mp-home :is(h1,h2,h3,p,ul) { margin: 0; font-family: inherit !important; color: inherit; }
+.icbf-espacios-participacion-wrapper.mp-home :is(h1,h2,h3) { color: #003366; font-weight: 750; line-height: 1.2; }
+.icbf-espacios-participacion-wrapper.mp-home h2 { font-size: 1.35rem; }
+.icbf-espacios-participacion-wrapper.mp-home :is(button,a,input,select,summary) {
+  min-height: 44px;
+  min-width: 44px;
+  max-width: 100%;
+  font: inherit !important;
+}
+.icbf-espacios-participacion-wrapper.mp-home :focus-visible { outline: 3px solid #003366 !important; outline-offset: 3px; box-shadow: 0 0 0 3px white; }
+.icbf-espacios-participacion-wrapper.mp-home a { display: inline-flex; align-items: center; gap: .55rem; color: #0056b3; text-decoration: underline; }
+.icbf-espacios-participacion-wrapper.mp-home .mp-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
+.icbf-espacios-participacion-wrapper.mp-home :is(button,.mp-cta) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: .55rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #004884;
+  background: white;
+  color: #004884;
+  text-decoration: none;
+  font-weight: 700 !important;
+  cursor: pointer;
+}
+.icbf-espacios-participacion-wrapper.mp-home :is(button[aria-pressed=true],.mp-cta) { color: white; background: #004884; }
+.icbf-espacios-participacion-wrapper.mp-home :is(.mp-primary,.mp-cta:first-of-type) { color: white; background: #1f6b24; border-color: #1f6b24; }
+.icbf-espacios-participacion-wrapper.mp-home :is(button,.mp-cta):hover { background: #003366; color: white; text-decoration: underline; }
+.icbf-espacios-participacion-wrapper.mp-home .mp-panel {
+  display: grid;
+  gap: 1rem;
+  padding: clamp(1rem, 3cqi, 2rem);
+  background: #f4f7f9;
+  border: 1px solid #dce4ec;
+  border-radius: 20px;
+  box-shadow: 0 3px 10px #0033660d;
+}
+</style>
+<!-- Home · Espacios de participación -->
+<section class="icbf-espacios-participacion-wrapper mp-home" lang="es">
+  <div class="mp-panel">
+    <h2>Espacios de participación</h2>
+    <div class="mp-actions">
+      <a class="mp-cta" href="/participa/espacios-de-participacion?ambito=misional">Áreas misionales</a>
+      <a class="mp-cta" href="/participa/espacios-de-participacion?ambito=regional">Regionales</a>
+      <a class="mp-cta" href="/participa/espacios-de-participacion">Todos los espacios de participación</a>
+    </div>
+  </div>
+</section>
