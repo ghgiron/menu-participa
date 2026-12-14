@@ -5,6 +5,7 @@ Thumbs.db
 .vscode/
 .cache/
 node_modules/
+__pycache__/
 tmp/
 temp/
 *.log
@@ -54,6 +55,8 @@ privado/
 !/01-referencias/.gitkeep
 /04-datos/*
 !/04-datos/.gitkeep
+!/04-datos/contenidos.json
+!/04-datos/schema.json
 /05-backups/*
 !/05-backups/.gitkeep
 /06-publicaciones/*

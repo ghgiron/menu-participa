@@ -1,0 +1,272 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Espacios de participación · proyección pública",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "version": {
+      "const": "0.1.0"
+    },
+    "secciones": {
+      "const": [
+        {
+          "id": "6.2.1",
+          "nombre": "Diagnóstico e identificación de problemas"
+        },
+        {
+          "id": "6.2.2",
+          "nombre": "Planeación y presupuesto participativo"
+        },
+        {
+          "id": "6.2.3",
+          "nombre": "Consulta ciudadana"
+        },
+        {
+          "id": "6.2.4",
+          "nombre": "Colaboración e innovación abierta"
+        },
+        {
+          "id": "6.2.5",
+          "nombre": "Rendición de cuentas"
+        },
+        {
+          "id": "6.2.6",
+          "nombre": "Control social"
+        }
+      ]
+    },
+    "dependencias": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "nombre": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "ambito": {
+            "enum": [
+              "misional",
+              "regional"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "nombre",
+          "ambito"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "tipos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "nombre": {
+            "type": "string",
+            "pattern": "\\S"
+          }
+        },
+        "required": [
+          "id",
+          "nombre"
+        ]
+      },
+      "uniqueItems": true
+    },
+    "ejercicios": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/ejercicio"
+      },
+      "uniqueItems": true
+    }
+  },
+  "required": [
+    "version",
+    "secciones",
+    "dependencias",
+    "tipos",
+    "ejercicios"
+  ],
+  "$defs": {
+    "recurso": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "titulo": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "url": {
+          "type": "string",
+          "pattern": "^https://[^\\s\\\\]+$",
+          "format": "uri"
+        },
+        "fecha": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "-05:00$"
+        }
+      },
+      "required": [
+        "titulo",
+        "url"
+      ]
+    },
+    "ejercicio": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "titulo": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "descripcion": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "ambito": {
+          "enum": [
+            "misional",
+            "regional"
+          ]
+        },
+        "dependencia": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "secciones": {
+          "type": "array",
+          "items": {
+            "enum": [
+              "6.2.1",
+              "6.2.2",
+              "6.2.3",
+              "6.2.4",
+              "6.2.5",
+              "6.2.6"
+            ]
+          },
+          "uniqueItems": true
+        },
+        "tipo": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+        },
+        "vigencia": {
+          "type": "integer",
+          "minimum": 1000,
+          "maximum": 9999
+        },
+        "fechaPublicacion": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "-05:00$"
+        },
+        "inicio": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "-05:00$"
+        },
+        "cierre": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "-05:00$"
+        },
+        "modalidad": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "lugar": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "instrucciones": {
+          "type": "string",
+          "pattern": "\\S"
+        },
+        "enlaceParticipacion": {
+          "type": "string",
+          "pattern": "^https://[^\\s\\\\]+$",
+          "format": "uri"
+        },
+        "documentos": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/recurso"
+          },
+          "uniqueItems": true
+        },
+        "publicaciones": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/recurso"
+          },
+          "uniqueItems": true
+        },
+        "resultados": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/recurso"
+          },
+          "uniqueItems": true
+        },
+        "compromisos": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "uniqueItems": true
+        },
+        "actualizacion": {
+          "type": "string",
+          "format": "date-time",
+          "pattern": "-05:00$"
+        }
+      },
+      "required": [
+        "id",
+        "titulo"
+      ]
+    },
+    "edicion": {
+      "description": "Referencia exclusiva del gestor. Exportar solo el ejercicio autorizado con estado publicado.",
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "estadoEditorial",
+        "ejercicio"
+      ],
+      "properties": {
+        "estadoEditorial": {
+          "enum": [
+            "borrador",
+            "publicado",
+            "retirado"
+          ]
+        },
+        "ejercicio": {
+          "$ref": "#/$defs/ejercicio"
+        }
+      }
+    }
+  }
+}

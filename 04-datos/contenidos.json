@@ -1,0 +1,32 @@
+{
+  "version": "0.1.0",
+  "secciones": [
+    {
+      "id": "6.2.1",
+      "nombre": "Diagnóstico e identificación de problemas"
+    },
+    {
+      "id": "6.2.2",
+      "nombre": "Planeación y presupuesto participativo"
+    },
+    {
+      "id": "6.2.3",
+      "nombre": "Consulta ciudadana"
+    },
+    {
+      "id": "6.2.4",
+      "nombre": "Colaboración e innovación abierta"
+    },
+    {
+      "id": "6.2.5",
+      "nombre": "Rendición de cuentas"
+    },
+    {
+      "id": "6.2.6",
+      "nombre": "Control social"
+    }
+  ],
+  "dependencias": [],
+  "tipos": [],
+  "ejercicios": []
+}
