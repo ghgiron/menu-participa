@@ -7,13 +7,36 @@ El proyecto organiza el portal público de participación ciudadana y su gestor 
 | Ruta | Propósito |
 | --- | --- |
 | `01-referencias/` | Lineamientos y materiales de consulta del proyecto. |
-| `02-portal-publico/` | Prueba de compatibilidad y futuro código del portal público. |
+| `02-portal-publico/` | Prueba de compatibilidad y fragmentos Full HTML listos para revisión. |
 | `03-gestor-offline/` | Futuro código del gestor offline. |
-| `04-datos/` | Insumos y datos de trabajo locales. |
+| `04-datos/` | Esquema y datos públicos versionados. Los demás insumos son locales. |
 | `05-backups/` | Copias de seguridad locales. |
 | `06-publicaciones/` | Artefactos preparados para publicación. |
 
 Git conserva las carpetas vacías mediante archivos `.gitkeep`. El contenido de referencias, datos, respaldos y publicaciones se excluye por defecto. Para versionar material autorizado, revisa su contenido y agrega una excepción específica en `.gitignore`. El archivo preexistente `consulta-ciudadana.html` permanece en la copia de trabajo local.
+
+## Espacios de participación
+
+Al comenzar una sesión, consulta los [requerimientos completos y decisiones aprobadas](docs/requerimientos.md), la [validación institucional](docs/validacion-tecnica-drupal.md) y el [contrato de integración propuesto](docs/integracion.md). Registra en los requerimientos las nuevas decisiones cuando se aprueben.
+
+1. Crea la página en la ruta provisional `/participa/espacios-de-participacion`. Copia todo el [fragmento central](02-portal-publico/espacios-participacion.html) en el modo fuente de Full HTML. Este fragmento funciona sin compilación, peticiones de datos ni almacenamiento local. Usa Montserrat si está disponible en el tema y una fuente del sistema como respaldo.
+2. Agrega el [componente de inicio](02-portal-publico/componente-home.html) en el home del Menú Participa. Conserva el Canal de Interacción Deliberatoria y la navegación del tema.
+3. En cada sección temática pega el bloque de estilos del [componente contextual](02-portal-publico/componente-acceso-contextual.html) y solo el elemento `section` correspondiente, identificado por su número y título. Si cambia la ruta, actualiza ambos componentes. Cada acceso conserva un único listado central.
+4. En un borrador, guarda y abre de nuevo el código fuente. Verifica los delimitadores, las etiquetas, la jerarquía de títulos frente al tema y el funcionamiento de los filtros. Prueba `?seccion=6.2.3&ambito=regional` y la navegación atrás y adelante. La barra de direcciones permite compartir la selección.
+
+La entrega inicial tiene cero ejercicios. Faltan los catálogos autorizados de dependencias y tipos, las capturas para contrastar el diseño y los contenidos públicos aprobados. Las seis secciones corresponden a la ficha técnica. Los datos sintéticos se generan temporalmente en las pruebas.
+
+## Validación local
+
+Solo las herramientas de desarrollo requieren Python 3.11 o posterior con `jsonschema[format-nongpl]` 4.x. Para las pruebas de navegador se usa Chrome. Fuera de macOS define `CHROME` con la ruta al ejecutable.
+
+```sh
+python3 -m pip install 'jsonschema[format-nongpl]>=4.20,<5'
+python3 herramientas/fragmento.py
+python3 -m unittest pruebas.portal -v
+```
+
+Tras actualizar los datos públicos, ejecuta `python3 herramientas/fragmento.py --actualizar` para sustituir el JSON del fragmento. Revisa los cambios y repite las comprobaciones. El navegador abre el HTML directamente. Para evaluar reflujo y zoom locales usa una página de prueba con viewport móvil o la vista previa de Drupal.
 
 ## Flujo de trabajo
 
@@ -42,5 +65,8 @@ La [validación técnica institucional](docs/validacion-tecnica-drupal.md) regis
 | Atributo `style` | El recuadro tiene un borde morado y fondo claro. |
 | Bloque `<script>` | El primer estado muestra «Script ejecutado. Pulsa el botón.» al cargar y «El botón ejecutó el controlador.» tras pulsarlo. |
 | Atributo `onclick` | El segundo estado cambia a «Controlador inline ejecutado.» al pulsar su botón. |
+| Datos y contexto | Abre con `?prueba=ok` y comprueba JSON, atributo personalizado y parámetro de la URL. |
+
+Revisa en la consola si la política CSP bloquea estilos o scripts. Comprueba después del guardado que siguen funcionando los controles del tema y que CKEditor conserva los dos comentarios del bloque de datos.
 
 La prueba usa texto ficticio, funciona sin dependencias externas y sus botones solo modifican el contenido visible de la página.

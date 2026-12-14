@@ -1,0 +1,64 @@
+const output = document.createElement('output');
+document.body.append(output);
+const root = document.querySelector('.icbf-espacios-participacion-wrapper');
+const get = selector => root.querySelector(selector);
+const all = selector => [...root.querySelectorAll(selector)];
+
+function check(condition, label) {
+  if (!condition) throw Error(label);
+}
+
+function select(key, value) {
+  const field = get('[data-key="' + key + '"]');
+  field.value = value;
+  field.dispatchEvent(new Event('change'));
+}
+
+function navigate(direction) {
+  return new Promise(resolve => {
+    window.addEventListener('popstate', resolve, { once: true });
+    history[direction]();
+  });
+}
+
+async function run() {
+  const elapsed = performance.now() - start;
+  check(elapsed < 1500, 'Tiempo de carga con 500 ejercicios');
+  check(all('article').length === 1 && get('article').innerText.includes('Diálogo'), 'Contexto inicial');
+  check(!get('img') && get('article').textContent.includes('<\/script>'), 'Texto escapado');
+  check(all('label').every(label => label.control), 'Controles etiquetados');
+  check(get('[role=status]').textContent === '1 espacio', 'Anuncio de resultados');
+  get('summary').click();
+  check(get('details').open && get('details a').protocol === 'https:', 'Acordeón y enlace');
+  get('[data-action=clear]').click();
+  check(location.search === '?otro=1', 'Conservación de parámetros ajenos');
+  check(all('article').length === 8, 'Paginación inicial');
+  check(all('.mp-state').slice(0, 3).map(el => el.textContent).join() === 'Vigente,Próximo,Sin fecha', 'Orden');
+  get('[data-action=more]').click();
+  check(all('article').length === 16 && document.activeElement === all('article')[8].querySelector('h2'), 'Foco y paginación');
+  get('[data-view=calendario]').click();
+  check(get('.mp-month') && get('[role=status]').textContent.includes('499'), 'Calendario');
+  select('seccion', '6.2.6');
+  select('area', 'demo');
+  select('tipo', 'test');
+  select('vigencia', '2000');
+  select('estado', 'finalizado');
+  get('[data-key=q]').value = 'DIALOGO';
+  get('[data-action=search]').click();
+  check(all('article').length === 1, 'Filtros combinados');
+  select('estado', 'vigente');
+  check(get('.mp-empty'), 'Vacío');
+  await navigate('back');
+  check(all('article').length === 1, 'Atrás');
+  await navigate('forward');
+  check(get('.mp-empty'), 'Adelante');
+  get('[data-action=clear]').click();
+  for (const width of [320, 640, 1024]) {
+    root.style.width = width + 'px';
+    check(root.scrollWidth <= root.clientWidth, 'Reflujo ' + width);
+    check(all('button,input,select,summary').every(el => el.offsetHeight >= 44), 'Tamaño de controles');
+  }
+  output.textContent = 'Carga y primera representación de 500 registros en ' + Math.round(elapsed) + ' ms';
+  document.body.dataset.test = 'ok';
+}
+run().catch(error => { output.textContent = error.stack; });
