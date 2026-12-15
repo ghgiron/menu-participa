@@ -2,6 +2,14 @@
 
 ## Sin publicar
 
+### Revisión funcional 0.3.0
+
+- Encabezado adaptado a Drupal, tarjetas compactas y transiciones compatibles con movimiento reducido.
+- Filtros visibles de vigencia y dependencia, centro zonal dependiente y eliminación individual de filtros.
+- Agenda por año, mes, intervalo y accesos rápidos.
+- Catálogos versionados y proyección pública sin peticiones externas.
+- Fragmento de demostración para Drupal, capturas, diccionario, informe y checklist institucional.
+
 ### Revisión funcional 0.2.0
 
 - Demostración de 24 ejercicios con capturas de escritorio y móvil.

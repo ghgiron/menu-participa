@@ -25,7 +25,7 @@ La ficha de identificación y clasificación sustenta la dependencia y la secci�
 
 El inicio es inclusivo y el cierre exclusivo. Un ejercicio con inicio futuro es próximo. Al llegar el cierre pasa a finalizado. Con solo inicio se mantiene abierto desde ese instante y con solo cierre se considera abierto hasta el cierre. Sin fechas de actividad figura como «Sin fecha». Se calcula al cargar y al cambiar la selección y al pasar un límite horario. El botón de participación exige un ejercicio abierto y un enlace válido. Para entrar a un evento también debe estar abierta la sesión. La fecha de publicación y la última actualización son informativas.
 
-El listado prioriza los abiertos y próximos, luego los registros sin fecha y finalmente el histórico por cierre descendente. La agenda ordena por inicio ascendente y agrupa por mes. En ausencia de inicio utiliza el cierre. El listado agrupa los recursos en el ejercicio maestro. La pestaña activa abre su acordeón en primer lugar.
+El listado prioriza los abiertos y próximos, luego los registros sin fecha y finalmente el histórico por cierre descendente. La agenda ordena por inicio ascendente y agrupa por mes. En ausencia de inicio utiliza el cierre. El listado agrupa los recursos en el ejercicio maestro. Ver detalles muestra primero el acordeón de la pestaña activa.
 
 Para migrar la propuesta 0.1.0, separar la primera entrada de `secciones` en `seccionPrincipal` y el resto en `seccionesRelacionadas`. Incorporar el catálogo `centrosZonales`, completar los campos requeridos con la ficha autorizada y validar antes de cambiar la versión. El archivo público inicial estaba vacío. Las URL antiguas con `estado=vigente` seleccionan Abierto.
 
@@ -39,10 +39,16 @@ Para migrar la propuesta 0.1.0, separar la primera entrada de `secciones` en `se
 
 ## Parámetros admitidos
 
-El parámetro `consulta` permite elegir todos, eventos, publicaciones o resultados. El parámetro `origen` conserva la sección inicial al limpiar o cambiar la selección. Los filtros son `q`, `ambito` (misional o regional), `seccion`, `area` (identificador de dependencia), `tipo`, `vigencia` y `estado` (abierto, proximo, finalizado o sin-fecha). La vista utiliza `vista=lista` o `vista=calendario`. `pagina` representa bloques acumulados de ocho resultados. Los valores desconocidos de catálogo se ignoran. El ejemplo con `area=nutricion` requiere su inclusión en un catálogo autorizado.
+El parámetro `consulta` permite elegir todos, eventos, publicaciones o resultados. El parámetro `origen` conserva la sección inicial al limpiar o cambiar la selección. Los filtros son `q`, `ambito` (misional o regional), `seccion`, `area` (identificador de dependencia), `tipo`, `vigencia` y `estado` (abierto, proximo, finalizado o sin-fecha). La vista utiliza `vista=lista` o `vista=calendario`. `pagina` representa bloques acumulados de ocho resultados. Los valores desconocidos de catálogo se ignoran. El catálogo misional incluye `area=nutricion`. El parámetro `centro` requiere una regional seleccionada mediante `area`.
 
 ## Alcance de las pruebas
 
 La suite usa 500 ejercicios ficticios y un presupuesto local de 1500 ms para la inicialización del listado, con ocho tarjetas visibles. Comprueba filtros combinados, historial, cambios de vista, enlaces, foco de paginación, dimensiones, texto potencialmente ejecutable y sustitución del JSON. La medición excluye el tema y la carga del sitio institucional.
 
 En Chrome se comprobó además el árbol de accesibilidad, la navegación con Tab y el reflujo a 320, 640 y 1280 píxeles. Los pares principales de texto y fondo medidos superan 4,5 a 1. En la vista previa institucional comprobar con lector de pantalla los nombres de controles, el anuncio de resultados y la expansión de los detalles. Verificar zoom al 200 % y 400 %, contraste efectivo del tema, teclado, CSP y persistencia tras volver a guardar.
+
+## Cambios de interfaz V0.3
+
+El esquema público conserva la versión 0.2.0. El generador lee [los catálogos](../04-datos/catalogos) y proyecta los campos del [diccionario](diccionario-de-datos.md). Actualizar los catálogos antes de generar la plantilla. Los navegadores leen el JSON embebido sin acceder a archivos externos.
+
+La agenda combina `anio`, `mes` de dos dígitos, `desde` y `hasta` en formato AAAA-MM-DD. Los límites incluyen el día seleccionado. Las fechas se comparan con el inicio local o, si falta, con el cierre. Eventos usa las sesiones. Este mes selecciona el año y mes de Bogotá. Próximas actividades e Histórico sustituyen el rango por el estado correspondiente. Limpiar rango retira el periodo y el estado, conservando la vigencia y los filtros organizativos.

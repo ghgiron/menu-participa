@@ -270,3 +270,7 @@ Se aprueba la arquitectura tecnológica inicial. El diseño y el [modelo de publ
 - Las tarjetas distinguen estados con texto y color, muestran acciones según disponibilidad y agrupan los detalles por tema. El calendario de Eventos permite consultar cada sesión vinculada al registro maestro.
 - La publicación distingue requisitos obligatorios, condicionales y opcionales. Se separan las dimensiones editorial, temporal y de retroalimentación. La proyección pública excluye borradores, retirados y campos administrativos.
 - Verificar sincronización del JSON, fechas, referencias, identificadores, seguridad de enlaces, accesibilidad, comportamiento en Drupal y capturas de escritorio y móvil. El repositorio público solo admite contenidos autorizados y ejemplos ficticios claramente identificados.
+
+## Fase 3
+
+La arquitectura y las funcionalidades de la V0.2 recibieron aprobación preliminar. La [solicitud completa V0.3](fase-3.md) incorpora tarjetas compactas, filtros activos, catálogos y agenda. El [diccionario](diccionario-de-datos.md) y la [validación institucional](pruebas-v03.md) documentan la revisión pendiente.
