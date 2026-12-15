@@ -274,3 +274,7 @@ Se aprueba la arquitectura tecnológica inicial. El diseño y el [modelo de publ
 ## Fase 3
 
 La arquitectura y las funcionalidades de la V0.2 recibieron aprobación preliminar. La [solicitud completa V0.3](fase-3.md) incorpora tarjetas compactas, filtros activos, catálogos y agenda. El [diccionario](diccionario-de-datos.md) y la [validación institucional](pruebas-v03.md) documentan la revisión pendiente.
+
+## Fase 4
+
+El usuario confirmó la integración visual y técnica de la V0.3.1 en Drupal. La [solicitud V0.4](fase-4.md) establece la parametrización de catálogos y la consulta multidimensional. La aprobación definitiva de la V0.4 es el requisito previo para comenzar Participa Manager.

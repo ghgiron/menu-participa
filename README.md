@@ -15,13 +15,15 @@ El proyecto organiza el portal público de participación ciudadana y su gestor 
 
 Git conserva las carpetas vacías mediante archivos `.gitkeep`. El contenido de referencias, datos, respaldos y publicaciones se excluye por defecto. Para versionar material autorizado, revisa su contenido y agrega una excepción específica en `.gitignore`. El archivo preexistente `consulta-ciudadana.html` permanece en la copia de trabajo local.
 
-## Vista previa 0.3.1
+## Vista previa 0.4
 
 Abre la [demostración local](02-portal-publico/demo-espacios-participacion.html) en un navegador. Incluye 24 ejemplos ficticios. Los enlaces de ejemplo apuntan a example.org. [Escritorio](docs/capturas/escritorio.png) · [Móvil](docs/capturas/movil.png)
 
 El título se configura directamente en el marcado de `.mp-heading`. La demo local utiliza `h1`. Los fragmentos Drupal utilizan `h2` bajo el título principal del tema. Si el tema ya muestra el mismo texto, añade el atributo `hidden` al `h2` del componente. Si el componente aporta el título principal, cambia ambas etiquetas del título a `h1`. Consulta las [mediciones, las capturas comparativas y el patrón de aislamiento](docs/aislamiento-v031.md).
 
-Prueba las pestañas con las flechas, Inicio y Fin. Selecciona ámbito, dependencia, centro zonal y vigencia. Abre Más filtros para elegir sección, tipo y estado. Quita cada filtro con su botón. Prueba `?seccion=6.2.3&ambito=regional&consulta=eventos`. En Eventos, cambia a Calendario para ver las sesiones por fecha. La pestaña Resultados abre la devolución y los compromisos.
+La búsqueda responde mientras escribes. Prueba las pestañas con las flechas, Inicio y Fin. Combina área misional, regional, vigencia y sección. Cuando elijas una regional podrás precisar el centro zonal. Abre Más filtros para elegir responsable, modalidad, tipo y estado. Elimina cada selección con su botón.
+
+Para reproducir el ejemplo de la V0.4 añade `?misional=primera-infancia&regional=amazonas&vigencia=2026` a la dirección de la demo. Selecciona Leticia y abre Eventos → Calendario para consultar las sesiones del mismo ejercicio. Consulta las [pruebas de aceptación](docs/pruebas-v04.md) y los [requerimientos de la V0.4](docs/fase-4.md).
 
 Para probar en un borrador Full HTML usa el [fragmento de demostración](02-portal-publico/demo-drupal.html). Consulta la [regresión de aislamiento](docs/aislamiento-v031.md), el [checklist institucional](docs/pruebas-v03.md), el [diccionario de datos](docs/diccionario-de-datos.md) y la [solicitud de fase 3](docs/fase-3.md).
 
@@ -34,7 +36,7 @@ Al comenzar una sesión, consulta los [requerimientos completos y decisiones apr
 3. En cada sección temática pega el bloque de estilos del [componente contextual](02-portal-publico/componente-acceso-contextual.html) y solo el elemento `section` correspondiente, identificado por su número y título. Si cambia la ruta, actualiza ambos componentes. Cada acceso conserva un único listado central.
 4. En un borrador, guarda y abre de nuevo el código fuente. Verifica los delimitadores, las etiquetas, la jerarquía de títulos frente al tema y el funcionamiento de los filtros. Prueba `?seccion=6.2.3&ambito=regional` y la navegación atrás y adelante. La barra de direcciones permite compartir la selección.
 
-La entrega inicial tiene cero ejercicios. Los [catálogos oficiales](04-datos/catalogos) incluyen las áreas misionales, las regionales y los centros zonales. Quedan pendientes los códigos internos, los tipos autorizados y el contenido que se apruebe para publicación. Las seis secciones corresponden a la ficha técnica. Los datos sintéticos se generan temporalmente en las pruebas.
+Producción contiene cero ejercicios. Los [siete catálogos](04-datos/catalogos) incluyen las áreas misionales, regionales, centros zonales, dependencias responsables, modalidades, secciones y tipos de contenido. Quedan pendientes los códigos internos, los tipos de ejercicio autorizados y el contenido que se apruebe para publicación. Los ejemplos ficticios se reservan para las demostraciones y pruebas.
 
 ## Validación local
 
@@ -47,7 +49,7 @@ python3 -m herramientas.demo
 python3 -m unittest pruebas.portal -v
 ```
 
-Tras actualizar los datos públicos, ejecuta `python3 herramientas/fragmento.py --actualizar` para proyectar los catálogos activos en contenidos.json y sustituir el JSON del fragmento. Regenera la demo con `python3 -m herramientas.demo` antes de ejecutar las pruebas. El generador usa la fecha de Bogotá del día de ejecución y sustituye los registros y catálogos de ejemplo solo en la demo. Revisa los cambios y repite las comprobaciones. El navegador abre el HTML directamente. Para evaluar reflujo y zoom locales usa una página de prueba con viewport móvil o la vista previa de Drupal.
+Para datos anteriores, sigue la [migración de V0.3.1](docs/integracion.md#migración-de-v031). Tras actualizar los datos públicos, ejecuta `python3 herramientas/fragmento.py --actualizar` para proyectar los catálogos en contenidos.json, conservar las referencias históricas y sustituir el JSON del fragmento. Regenera ambas demos con `python3 -m herramientas.demo` antes de ejecutar las pruebas. El generador usa la fecha de Bogotá del día de ejecución. Revisa los cambios y repite las comprobaciones.
 
 ## Flujo de trabajo
 

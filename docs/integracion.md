@@ -1,6 +1,6 @@
 # Integración de Espacios de participación y Participa Manager
 
-## Contrato propuesto 0.2.0
+## Contrato propuesto 0.4.0
 
 El [esquema JSON](../04-datos/schema.json) distingue el registro de edición local, definido en `$defs.edicion`, de la raíz pública de [contenidos.json](../04-datos/contenidos.json). El gestor queda pendiente de la aprobación del diseño y del esquema. Las fichas técnicas orientan la clasificación, los canales, los tiempos, el título web, el resumen, las instrucciones, los anexos y la devolución. La presentación del procedimiento contempla actividades presenciales y virtuales.
 
@@ -10,9 +10,9 @@ La ficha de identificación y clasificación sustenta la dependencia y la secci�
 
 | Condición | Campos y reglas |
 | --- | --- |
-| Obligatorios para publicar | `id` único e inmutable, `titulo`, `descripcion`, `ambito`, `dependencia`, `seccionPrincipal`, `tipo`, `vigencia`, `objetivo`, `alcance`, `gruposValor` y `retroalimentacion`. Conservar el identificador al editar. El alcance explica qué se puede modificar. |
-| Clasificación opcional | `seccionesRelacionadas` admite otras secciones del catálogo sin repetir la principal. `centroZonal` debe pertenecer a la regional seleccionada. Las etiquetas ayudan a buscar. |
-| Actividad | Inicio y cierre son opcionales. Con enlace de participación se exigen ambos y al menos un canal. Una modalidad presencial o híbrida requiere lugar. |
+| Obligatorios para publicar | `id` único e inmutable, `titulo`, `descripcion`, `ambito`, `dependencia`, `seccionPrincipal`, `tipo`, `vigencia`, `objetivo`, `alcance`, `gruposValor`, `retroalimentacion`, `areas`, `cobertura`, `regionales` y `centrosZonales`. Conservar el identificador al editar. El alcance explica qué se puede modificar. |
+| Clasificación opcional | `seccionesRelacionadas` admite otras secciones del catálogo sin repetir la principal. Cada centro debe pertenecer a una regional vinculada al ejercicio. Las etiquetas ayudan a buscar. |
+| Actividad | Inicio y cierre son opcionales. Con enlace de participación se exigen ambos y al menos un canal. El catálogo determina las modalidades que requieren lugar. |
 | Eventos | Cada evento anidado necesita identificador único, título, inicio, cierre y modalidad. Lugar según modalidad y enlace HTTPS opcional. El calendario de Eventos agrupa cada sesión por su propio mes. |
 | Información de apoyo | Instrucciones, canales, contacto público institucional, ajustes de accesibilidad, fecha de publicación y actualización son opcionales. Usar solo texto apto para divulgación. |
 | Documentos, publicaciones y resultados | Cada recurso anidado tiene título y URL HTTPS. La fecha es opcional. Los resultados publicados requieren al menos un recurso y viceversa. Los compromisos se registran como textos públicos. |
@@ -37,18 +37,30 @@ Para migrar la propuesta 0.1.0, separar la primera entrada de `secciones` en `se
 4. Serializar mediante JSON y sustituir cada signo menor que por la secuencia literal `\u003c`. Reemplazar únicamente el contenido del script y verificar que el JSON leído coincide con la proyección. Consultar [la implementación de referencia](../herramientas/fragmento.py).
 5. Presentar el archivo resultante para revisión y pegado manual en Drupal. Al importar una copia editada en CKEditor, recuperar solo los datos públicos. Conservar la base privada del gestor por separado y validar su persistencia bajo `file://` siguiendo la [prueba pendiente](validacion-tecnica-drupal.md).
 
-## Parámetros admitidos
+## Catálogos y cardinalidad V0.4
 
-El parámetro `consulta` permite elegir todos, eventos, publicaciones o resultados. El parámetro `origen` conserva la sección inicial al limpiar o cambiar la selección. Los filtros son `q`, `ambito` (misional o regional), `seccion`, `area` (identificador de dependencia), `tipo`, `vigencia` y `estado` (abierto, proximo, finalizado o sin-fecha). La vista utiliza `vista=lista` o `vista=calendario`. `pagina` representa bloques acumulados de ocho resultados. Los valores desconocidos de catálogo se ignoran. El catálogo misional incluye `area=nutricion`. El parámetro `centro` requiere una regional seleccionada mediante `area`.
+Cada archivo de [catálogos](../04-datos/catalogos) contiene una versión y una lista de registros. La función de proyección ordena por `orden` ascendente, conserva referencias inactivas y publica solo los campos de consulta. Al cambiar una denominación se conserva la clave técnica. El código oficial permanece nulo si falta evidencia. En secciones, conservar los seis códigos 6.2.1–6.2.6 y su correspondencia normativa. Los identificadores se interpretan dentro de su catálogo. El mismo identificador en dos catálogos permite expresar funciones distintas.
 
-## Alcance de las pruebas
+Cada ejercicio conserva exactamente una dependencia y su ámbito organizativo. Las áreas temáticas se justifican en la ficha. Una cobertura territorial tiene una o varias regionales. Cada centro zonal depende de una de ellas. Una cobertura nacional tiene listas territoriales vacías y aparece sin filtro regional. Para seleccionar una regional se exige una vinculación explícita. La cobertura sin definir preserva casos pendientes de clasificación. Los arrays son obligatorios, admiten listas vacías donde corresponda y excluyen repetidos.
 
-La suite usa 500 ejercicios ficticios y un presupuesto local de 1500 ms para la inicialización del listado, con ocho tarjetas visibles. Comprueba filtros combinados, historial, cambios de vista, enlaces, foco de paginación, dimensiones, texto potencialmente ejecutable y sustitución del JSON. La medición excluye el tema y la carga del sitio institucional.
+Las modalidades, sus nombres y la necesidad de lugar se resuelven por identificador. Las pestañas se activan con `pestana` y se ordenan como el catálogo de tipos. El grupo `ejercicio` compara el identificador con `tipo`. Los otros grupos consultan los recursos anidados y mantienen el vínculo con el ejercicio. Se reserva `todos` al control general. Para añadir un tipo de ejercicio basta con una nueva entrada de grupo ejercicio y una ficha publicada que lo use. Las tres pestañas de recursos iniciales son categorías de interfaz. La tipología oficial de ejercicios queda pendiente de entrega.
 
-En Chrome se comprobó además el árbol de accesibilidad, la navegación con Tab y el reflujo a 320, 640 y 1280 píxeles. Los pares principales de texto y fondo medidos superan 4,5 a 1. En la vista previa institucional comprobar con lector de pantalla los nombres de controles, el anuncio de resultados y la expansión de los detalles. Verificar zoom al 200 % y 400 %, contraste efectivo del tema, teclado, CSP y persistencia tras volver a guardar.
+Al retirar una entrada, conservar su clave y marcar `activo` como falso. Mantener las referencias históricas y ofrecer solo entradas activas para nuevas asignaciones en el futuro gestor. Antes de publicar, validar el esquema y las relaciones, después regenerar el fragmento y las demostraciones. El gestor podrá aplicar la misma proyección desde los catálogos editados sin cambiar la presentación.
 
-## Cambios de interfaz V0.3
+## Migración de V0.3.1
 
-El esquema público conserva la versión 0.2.0. El generador lee [los catálogos](../04-datos/catalogos) y proyecta los campos del [diccionario](diccionario-de-datos.md). Actualizar los catálogos antes de generar la plantilla. Los navegadores leen el JSON embebido sin acceder a archivos externos.
+Ejecutar desde la raíz con un archivo de salida nuevo.
 
-La agenda combina `anio`, `mes` de dos dígitos, `desde` y `hasta` en formato AAAA-MM-DD. Los límites incluyen el día seleccionado. Las fechas se comparan con el inicio local o, si falta, con el cierre. Eventos usa las sesiones. Este mes selecciona el año y mes de Bogotá. Próximas actividades e Histórico sustituyen el rango por el estado correspondiente. Limpiar rango retira el periodo y el estado, conservando la vigencia y los filtros organizativos.
+```sh
+python3 -m herramientas.migrar_v04 04-datos/anterior.json 04-datos/migrado.json
+```
+
+La entrada es la proyección pública con versión 0.2.0. El proceso copia los registros, mantiene sus identificadores y recursos, convierte las etiquetas de modalidad en claves estables y pasa el centro singular a una lista. Propone el área o la regional de la dependencia anterior como primera asociación según su ámbito. Una dependencia misional queda con cobertura sin definir. Revisar esas asociaciones antes de publicar. Un conflicto de identificadores o de metadatos interrumpe la conversión. Los datos 0.4.0 válidos se devuelven equivalentes. Integrar cualquier entrada adicional de un archivo migrado en su catálogo fuente antes de regenerar el fragmento.
+
+## Consulta y URL
+
+Los selectores nativos admiten un valor por dimensión. Las dimensiones se intersectan. En listas del ejercicio basta la coincidencia de cualquiera de sus referencias. Se mantienen las opciones sin coincidencias con el texto «0 resultados» para permitir modificar la selección. El cálculo de cada dimensión considera todos los demás filtros. El selector de centro se limita a la regional elegida. Se conserva la navegación por letras del navegador y se evita un control personalizado adicional para las listas largas.
+
+- `misional`, `regional`, `centro`, `responsable`, `seccion`, `tipo`, `modalidad`, `vigencia` y `estado` filtran fichas. `q` busca sin distinguir mayúsculas ni tildes.
+- `ambito` y `area` en enlaces anteriores siguen refiriéndose al ámbito de la dependencia y a su identificador. Al actualizar la URL, area se convierte en responsable. El chip correspondiente permite retirar el filtro de origen. `origen` conserva la sección inicial.
+- `consulta` selecciona el ID de pestaña. `pagina` representa bloques acumulados de ocho tarjetas. `vista=calendario` combina `anio`, `mes`, `desde` y `hasta` con extremos inclusivos. El año de actividad se deriva del inicio o del cierre en Bogotá, independientemente de la vigencia del maestro. Eventos utiliza la fecha y modalidad de la sesión.

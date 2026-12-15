@@ -2,6 +2,14 @@
 
 ## Sin publicar
 
+### Revisión funcional 0.4.0
+
+- Búsqueda instantánea con borrado de texto y controles nativos personalizados.
+- Selección simultánea de área temática, regional, vigencia y sección, con centro dependiente y filtros por responsable y modalidad.
+- Siete catálogos versionados, pestañas configurables y avisos de opciones sin resultados.
+- Esquema 0.4.0, migración del contrato 0.2.0 usado por V0.3.1 y conservación de las referencias históricas.
+- Demostraciones, documentación de integración y pruebas de aceptación actualizadas.
+
 ### Corrección visual 0.3.1
 
 - Escala tipográfica, espaciado, controles y puntos de quiebre independientes de la raíz de Drupal.
