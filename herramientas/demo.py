@@ -49,22 +49,30 @@ def sample(today):
         ("juego", "Área de Juego", "misional"), ("cuidado", "Área de Cuidado", "misional"),
         ("rio", "Regional Río Claro", "regional"), ("demo-valle", "Regional Valle Azul", "regional"),
     ]
-    data["dependencias"] = [dict(id=key, nombre=name + " (demo)", ambito=scope) for key, name, scope in areas] + data["dependencias"]
-    data["centrosZonales"].append(dict(id="bosque", nombre="Centro Zonal Bosque (demo)", dependencia="rio"))
-    data["tipos"] = [dict(id="taller", nombre="Taller"), dict(id="consulta", nombre="Consulta"),
-                     dict(id="dialogo", nombre="Diálogo")]
+    for key, name, scope in areas:
+        option = dict(id=key, nombre=name + " (demo)", activo=True)
+        data["dependencias"].append(dict(**option, ambito=scope))
+        if scope == "regional":
+            data["regionales"].append(option)
+    data["centrosZonales"].append(dict(id="bosque", nombre="Centro Zonal Bosque (demo)", dependencia="rio", activo=True))
+    kinds = [("taller", "Taller"), ("consulta", "Consulta"), ("dialogo", "Diálogo")]
+    data["tipos"].extend(dict(id=key, nombre=name, activo=True, grupo="ejercicio", pestana=False)
+                         for key, name in kinds)
     rows = []
     for i, title in enumerate(TITLES):
         section = i % 6
         area, _, scope = areas[(i + i // 6) % 4]
         start = today + timedelta(days=(-9 + i if i < 6 else i if i < 12 else -100 * (i - 11)))
         end = start + timedelta(days=30)
-        mode = ["Virtual", "Presencial", "Híbrida"][i % 3]
+        mode = ["virtual", "presencial", "hibrida"][i % 3]
         base = f"https://example.org/?demo={i + 1}"
         row = dict(
             id=f"demo-{i+1}", titulo=title, descripcion=DESCRIPTIONS[section],
             ambito=scope, dependencia=area, seccionPrincipal=f"6.2.{section+1}",
-            tipo=data["tipos"][i % 3]["id"], vigencia=start.year,
+            tipo=kinds[i % 3][0], vigencia=start.year,
+            areas=[["primera-infancia"], ["familias-comunidades-pueblos"], ["nutricion"],
+                   ["infancias-adolescencias"], ["proteccion-especial"]][i % 5],
+            regionales=[], centrosZonales=[], cobertura="nacional",
             objetivo="Recoger propuestas sobre " + title.lower() + ".",
             alcance="Los aportes servirán para priorizar temas del siguiente encuentro.",
             gruposValor=["Familias", "Personas cuidadoras"], etiquetas=["bienestar", "comunidad"],
@@ -73,17 +81,29 @@ def sample(today):
             retroalimentacion="pendiente", fechaPublicacion=(start - timedelta(days=20)).isoformat(),
             documentos=[dict(titulo="Guía de participación", url=base + "&recurso=guia")],
         )
+        if scope == "regional":
+            row["regionales"].append(area)
         if area == "rio":
-            row["centroZonal"] = "bosque"
+            row["centrosZonales"].append("bosque")
+        if i % 3 == 0:
+            row["regionales"].append("amazonas")
+            row["centrosZonales"].append("amazonas-leticia")
+        if i % 4 == 0:
+            row["regionales"].append("antioquia")
+        if i == 0:
+            row["areas"].append("infancias-adolescencias")
+            row["vigencia"] = 2026
+        if row["regionales"]:
+            row["cobertura"] = "territorial"
         if i % 4 == 0:
             row["seccionesRelacionadas"] = [f"6.2.{(section + 2) % 6 + 1}"]
         if i < 22:
             row.update(inicio=start.isoformat(), cierre=end.isoformat(), modalidad=mode,
-                       canales=["Mesa de diálogo" if mode == "Presencial" else "Formulario en línea"],
+                       canales=["Mesa de diálogo" if mode == "presencial" else "Formulario en línea"],
                        instrucciones="Consulta la guía y comparte tus propuestas durante la convocatoria.")
-            if mode != "Virtual":
+            if mode != "virtual":
                 row["lugar"] = "Salón comunitario de ejemplo"
-            if mode != "Presencial":
+            if mode != "presencial":
                 row["enlaceParticipacion"] = base + "&recurso=participar"
             if i % 4 != 3:
                 events = []
@@ -94,7 +114,7 @@ def sample(today):
                                  modalidad=mode)
                     if "lugar" in row:
                         event["lugar"] = row["lugar"]
-                    if mode != "Presencial":
+                    if mode != "presencial":
                         event["enlaceParticipacion"] = base + f"&sesion={j+1}"
                     events.append(event)
                 row["eventos"] = events

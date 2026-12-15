@@ -10,18 +10,24 @@ import unittest
 from jsonschema.exceptions import ValidationError
 from herramientas.fragmento import Block, DATA, HTML, project, validate
 from herramientas.demo import DEMO, DRUPAL
+from herramientas.migrar_v04 import migrate
 
 
 class Portal(unittest.TestCase):
     def setUp(self):
         self.source = HTML.read_text(encoding="utf-8")
         self.data = json.loads(DATA.read_text(encoding="utf-8"))
-        self.data["dependencias"] = [{"id": "demo", "nombre": "Prueba ficticia", "ambito": "regional"}]
-        self.data["centrosZonales"] = [{"id": "zona", "nombre": "Centro de prueba", "dependencia": "demo"}]
-        self.data["tipos"] = [{"id": "test", "nombre": "Prueba"}]
+        self.data["dependencias"] = [dict(id="demo", nombre="Prueba ficticia", ambito="regional", activo=True)]
+        self.data["regionales"].append(dict(id="demo", nombre="Regional histórica", activo=False))
+        self.data["centrosZonales"].append(dict(id="zona", nombre="Centro de prueba", dependencia="demo", activo=True))
+        self.data["areas"].append(dict(id="nueva", nombre="Área sintética", activo=True))
+        self.data["tipos"].extend([
+            dict(id="test", nombre="Prueba", grupo="ejercicio", pestana=False, activo=True),
+            dict(id="nuevo", nombre="Tipo adicional", grupo="ejercicio", pestana=True, activo=True)])
         self.data["ejercicios"] = [
             {"id": f"test-{i}", "titulo": f"Ejercicio ficticio {i}",
              "ambito": "regional", "dependencia": "demo", "seccionPrincipal": "6.2.1",
+             "areas": [], "regionales": [], "centrosZonales": [], "cobertura": "nacional",
              "tipo": "test", "vigencia": 2000, "objetivo": "Prueba", "alcance": "Prueba",
              "gruposValor": ["Prueba"], "retroalimentacion": "pendiente", "descripcion": "Prueba",
              "inicio": "2000-01-01T09:00:00-05:00", "cierre": "2001-01-01T09:00:00-05:00"}
@@ -29,16 +35,30 @@ class Portal(unittest.TestCase):
         ]
         self.row = self.data["ejercicios"][0]
         self.row.update(titulo="Diálogo ficticio", dependencia="demo", ambito="regional",
-                        seccionPrincipal="6.2.3", seccionesRelacionadas=["6.2.6"], canales=["Web"], centroZonal="zona",
+                        seccionPrincipal="6.2.3", seccionesRelacionadas=["6.2.6"], canales=["Web"],
+                        areas=["nueva", "nutricion"], regionales=["demo", "amazonas"], centrosZonales=["zona"],
+                        cobertura="territorial", modalidad="virtual",
                         descripcion="</script><img src=x onerror=alert(1)>",
                         documentos=[{"titulo": "Prueba", "url": "https://example.org/"}])
         self.data["ejercicios"][1]["cierre"] = "2099-01-01T10:00:00-05:00"
+        self.data["ejercicios"][1].update(tipo="nuevo", vigencia=2099)
         self.data["ejercicios"][2].update(inicio="2098-01-01T10:00:00-05:00",
                                          cierre="2099-01-01T10:00:00-05:00")
         self.data["ejercicios"][1].update(canales=["Web"], enlaceParticipacion="https://example.org/")
         self.data["ejercicios"][2].update(canales=["Web"], enlaceParticipacion="https://example.org/")
         for key in ("inicio", "cierre"):
             del self.data["ejercicios"][3][key]
+
+    def test_migracion(self):
+        old = dict(version="0.2.0", dependencias=[dict(id="demo", nombre="Demo", ambito="regional")],
+                   centrosZonales=[dict(id="zona", nombre="Zona", dependencia="demo")],
+                   tipos=[dict(id="test", nombre="Prueba")], secciones=[], ejercicios=[])
+        row = {k: v for k, v in self.row.items() if k not in ("areas", "regionales", "centrosZonales", "cobertura")}
+        old["ejercicios"].append(dict(row, centroZonal="zona", modalidad="Virtual"))
+        migrated = migrate(old)
+        self.assertEqual(migrated["ejercicios"], [dict(row, centrosZonales=["zona"], areas=[],
+                                                       regionales=["demo"], cobertura="territorial")])
+        self.assertEqual(migrate(migrated), migrated)
 
     def test_demo(self):
         demo = DEMO.read_text(encoding="utf-8")
@@ -75,7 +95,8 @@ class Portal(unittest.TestCase):
 
     def test_seguridad(self):
         for extra in [{"estadoEditorial": "borrador"}, {"interno": True}, {"id": "test-1"},
-                      {"seccionPrincipal": "6.2.6"}, {"centroZonal": "otro"},
+                      {"seccionPrincipal": "6.2.6"}, {"centrosZonales": ["otro"]},
+                      {"regionales": ["antioquia"]}, {"areas": ["nueva", "nueva"]},
                       {"retroalimentacion": "resultados-publicados"}, {"cierre": self.row["inicio"]},
                       {"enlaceParticipacion": "javascript:alert(1)"}, {"cierre": "fecha inválida"},
                       {"dependencia": "desconocida"}, {"enlaceParticipacion": "https://a@b.test"}]:
