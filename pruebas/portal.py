@@ -137,10 +137,11 @@ class Portal(unittest.TestCase):
             result = subprocess.run([chrome, "--headless", "--disable-background-networking",
                                      "--no-first-run", "--user-data-dir=" + folder + "/chrome",
                                      "--virtual-time-budget=4000", "--dump-dom",
-                                     file.as_uri() + "?seccion=6.2.3&ambito=regional&area=demo&otro=1"],
+                                     file.as_uri() + "?seccion=6.2.3&ambito=regional&area=demo&centro=zona&otro=1"],
                                     capture_output=True, text=True, timeout=30, check=True)
-            self.assertTrue('data-test="ok"' in result.stdout, result.stdout[-450:])
-            print(result.stdout.split("<output>")[-1].split("</output>")[0][:150])
+            report = result.stdout.split("<output>")[-1].split("</output>")[0]
+            self.assertTrue('data-test="ok"' in result.stdout, report[:500])
+            print(report[:150])
 
 
 if __name__ == "__main__":

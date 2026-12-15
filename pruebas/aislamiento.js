@@ -11,7 +11,7 @@ const check = (condition, message) => {
 
 function measure() {
   const fields = [root, get('.mp-heading h2'), get('.mp-heading p'), get('article h3'),
-    get('.mp-bottom button'), get('label'), get('.mp-meta'), get('.mp-state'), get('select')];
+    get('.mp-bottom button'), get('label'), get('.mp-meta'), get('.mp-state'), get('.mp-select')];
   return fields.map(size).join(' ');
 }
 

@@ -182,34 +182,61 @@
 .icbf-espacios-participacion-wrapper .mp-query input::-webkit-search-cancel-button { appearance: none; }
 .icbf-espacios-participacion-wrapper .mp-query button { position: absolute; right: 2px; background: transparent; border: 0; padding: 0; color: var(--mp-blue); font-size: 22px; }
 .icbf-espacios-participacion-wrapper .mp-query button:hover { background: var(--mp-tint); }
-.icbf-espacios-participacion-wrapper .mp-panel select {
-  appearance: none;
-  background: var(--mp-paper) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20' fill='none' stroke='%23004884' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M5 8l5 5 5-5'/%3E%3C/svg%3E") right 10px center / 18px no-repeat;
-  padding-inline: var(--mp-md) 34px;
-  text-overflow: ellipsis;
+.icbf-espacios-participacion-wrapper .mp-dropdown { position: relative; min-width: 0; }
+.icbf-espacios-participacion-wrapper .mp-panel .mp-select {
+  justify-content: space-between; width: 100%; min-width: 0;
+  padding-inline: var(--mp-md); background: var(--mp-paper); color: var(--mp-ink);
+  border: var(--mp-input-line); font-size: var(--mp-body); font-weight: 400; text-align: left;
 }
-.icbf-espacios-participacion-wrapper .mp-panel :is(input,select) { min-height: max(46px,var(--mp-target)); }
-.icbf-espacios-participacion-wrapper .mp-panel :is(input,select):hover { border-color: var(--mp-blue); }
-.icbf-espacios-participacion-wrapper .mp-panel :is(input,select):is(:focus,:active) { border-color: var(--mp-action); box-shadow: 0 0 0 2px #d0e7d2; }
-.icbf-espacios-participacion-wrapper .mp-panel :is(input,select):disabled { background-color: #e6ebef; color: var(--mp-muted); cursor: not-allowed; }
-.icbf-espacios-participacion-wrapper .mp-panel select[data-selected] { border-color: var(--mp-blue); color: var(--mp-navy); }
+.icbf-espacios-participacion-wrapper .mp-select span { min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.icbf-espacios-participacion-wrapper .mp-select::after { flex: 0 0 var(--mp-arrow); color: var(--mp-blue); }
+.icbf-espacios-participacion-wrapper .mp-panel :is(input,.mp-select) { min-height: max(46px,var(--mp-target)); }
+.icbf-espacios-participacion-wrapper .mp-panel :is(input,.mp-select):hover { border-color: var(--mp-blue); text-decoration: none; }
+.icbf-espacios-participacion-wrapper .mp-panel :is(input,.mp-select):is(:focus-visible,[aria-expanded=true]) { border-color: var(--mp-action); }
+.icbf-espacios-participacion-wrapper .mp-panel .mp-select:disabled { background-color: #e6ebef; color: var(--mp-muted); cursor: not-allowed; }
+.icbf-espacios-participacion-wrapper .mp-panel .mp-select[data-selected] { border-color: var(--mp-blue); color: var(--mp-navy); }
+.icbf-espacios-participacion-wrapper .mp-options {
+  position: absolute; z-index: 5; inset: calc(100% + 6px) 0 auto;
+  padding: var(--mp-sm); background: var(--mp-paper); border: var(--mp-input-line);
+  border-radius: var(--mp-radius); box-shadow: var(--mp-raised);
+}
+.icbf-espacios-participacion-wrapper .mp-option-search { margin-bottom: var(--mp-sm); }
+.icbf-espacios-participacion-wrapper .mp-option-list {
+  max-height: min(264px,36vh); overflow-y: auto; overscroll-behavior: contain;
+  scrollbar-gutter: stable; border-radius: var(--mp-xs);
+}
+.icbf-espacios-participacion-wrapper .mp-option {
+  display: grid; grid-template-columns: 1fr auto; align-items: center; gap: var(--mp-sm);
+  min-height: var(--mp-target); padding: var(--mp-sm); border-radius: var(--mp-xs);
+  font-size: var(--mp-label); color: var(--mp-ink); cursor: pointer;
+}
+.icbf-espacios-participacion-wrapper .mp-option[aria-selected=true] { font-weight: 700; color: var(--mp-blue); }
+.icbf-espacios-participacion-wrapper .mp-option[aria-selected=true]::after { content: "✓" / ""; }
+.icbf-espacios-participacion-wrapper .mp-option:is(:hover,[data-active]) { background: var(--mp-tint); outline: 1px solid currentColor; outline-offset: -1px; }
+.icbf-espacios-participacion-wrapper .mp-option-note { display: block; font-size: var(--mp-small); color: var(--mp-muted); }
+.icbf-espacios-participacion-wrapper .mp-options p { padding: var(--mp-xs) var(--mp-sm); font-size: var(--mp-small); }
+.icbf-espacios-participacion-wrapper .mp-options p:empty { padding: 0; }
 .icbf-espacios-participacion-wrapper .mp-searchbar { justify-content: flex-end; }
 .icbf-espacios-participacion-wrapper .mp-primary-fields { grid-template-columns: repeat(2,minmax(0,1fr)); }
-.icbf-espacios-participacion-wrapper .mp-primary-fields label:is(:first-child,:nth-child(4),[data-center]) { grid-column: 1 / -1; }
+.icbf-espacios-participacion-wrapper .mp-primary-fields :is(.mp-dropdown:first-child,.mp-dropdown:nth-child(4)) { grid-column: 1 / -1; }
 @container espacios (max-width: 340px) {
   .icbf-espacios-participacion-wrapper .mp-primary-fields { grid-template-columns: minmax(0,1fr); }
+}
+@container espacios (340px < width < 640px) {
+  .icbf-espacios-participacion-wrapper .mp-primary-fields .mp-dropdown:nth-child(2) .mp-options {
+    inset-inline-end: calc(-100% - var(--mp-md));
+  }
 }
 @container espacios (min-width: 640px) {
   .icbf-espacios-participacion-wrapper .mp-tabs button { flex: 0 1 auto; padding-inline: var(--mp-xl); }
   .icbf-espacios-participacion-wrapper .mp-primary-fields { grid-template-columns: minmax(0,1.25fr) minmax(0,1fr) 118px minmax(0,1.3fr); }
-  .icbf-espacios-participacion-wrapper .mp-primary-fields label:is(:first-child,:nth-child(4),[data-center]) { grid-column: auto; }
-  .icbf-espacios-participacion-wrapper .mp-primary-fields label[data-center] { grid-column: span 2; }
+  .icbf-espacios-participacion-wrapper .mp-primary-fields :is(.mp-dropdown:first-child,.mp-dropdown:nth-child(4)) { grid-column: auto; }
 }
 @container espacios (min-width: 832px) {
   .icbf-espacios-participacion-wrapper .mp-items { grid-template-columns: repeat(2,minmax(0,1fr)); }
-}
-@media (forced-colors: active) {
-  .icbf-espacios-participacion-wrapper .mp-panel select { appearance: auto; background-image: none; }
+  .icbf-espacios-participacion-wrapper .mp-fields .mp-dropdown:first-child .mp-options:has(.mp-option-search) {
+    min-inline-size: 380px;
+  }
 }
 @media (pointer: coarse) {
   .icbf-espacios-participacion-wrapper { --mp-target: 48px; }
@@ -240,21 +267,20 @@
       <button type="button" data-action="erase" aria-label="Borrar búsqueda" hidden>×</button>
     </div>
     <div class="mp-primary-fields">
-      <label>Área misional<select data-key="misional"></select></label>
-      <label>Regional<select data-key="regional"></select></label>
-      <label>Vigencia<select data-key="vigencia"></select></label>
-      <label>Sección de participación<select data-key="seccion"></select></label>
-      <label data-center hidden>Centro zonal<select data-key="centro"></select></label>
+      <label><span id="mp-label-misional">Área misional</span><button type="button" class="mp-select" data-key="misional"></button></label>
+      <label><span id="mp-label-regional">Regional</span><button type="button" class="mp-select" data-key="regional"></button></label>
+      <label><span id="mp-label-vigencia">Vigencia</span><button type="button" class="mp-select" data-key="vigencia"></button></label>
+      <label><span id="mp-label-seccion">Sección de participación</span><button type="button" class="mp-select" data-key="seccion"></button></label>
     </div>
     <div class="mp-searchbar">
       <button type="button" data-action="filters" aria-expanded="false" aria-controls="mp-filtros">Más filtros</button>
       <button type="button" class="mp-clear" data-action="clear">Limpiar filtros</button>
     </div>
     <div class="mp-fields" id="mp-filtros" hidden>
-      <label>Dependencia responsable<select data-key="responsable"></select></label>
-      <label>Modalidad<select data-key="modalidad"></select></label>
-      <label>Tipo de contenido<select data-key="tipo"></select></label>
-      <label>Estado<select data-key="estado"></select></label>
+      <label><span id="mp-label-responsable">Dependencia responsable</span><button type="button" class="mp-select" data-key="responsable"></button></label>
+      <label><span id="mp-label-modalidad">Modalidad</span><button type="button" class="mp-select" data-key="modalidad"></button></label>
+      <label><span id="mp-label-tipo">Tipo de contenido</span><button type="button" class="mp-select" data-key="tipo"></button></label>
+      <label><span id="mp-label-estado">Estado</span><button type="button" class="mp-select" data-key="estado"></button></label>
     </div>
   </div>
   <div class="mp-actions mp-chips" aria-label="Filtros activos" role="group"></div>
@@ -267,8 +293,8 @@
   </div>
   <div class="mp-panel mp-agenda" hidden>
     <div class="mp-fields">
-      <label>Año calendario<select data-key="anio"></select></label>
-      <label>Mes<select data-key="mes"></select></label>
+      <label><span id="mp-label-anio">Año calendario</span><button type="button" class="mp-select" data-key="anio"></button></label>
+      <label><span id="mp-label-mes">Mes</span><button type="button" class="mp-select" data-key="mes"></button></label>
       <label>Desde<input type="date" data-key="desde"></label>
       <label>Hasta<input type="date" data-key="hasta"></label>
     </div>
@@ -2247,7 +2273,7 @@
     const shortDate = new Intl.DateTimeFormat('es-CO', { ...zone, dateStyle: 'medium' });
     const today = () => new Intl.DateTimeFormat('sv-SE', zone).format(new Date());
     const dateKeys = ['anio', 'mes', 'desde', 'hasta'];
-    const filterNames = { q: 'Buscar', responsable: 'Responsable', misional: 'Área misional', regional: 'Regional', modalidad: 'Modalidad', centro: 'Centro zonal', vigencia: 'Vigencia',
+    const filterNames = { q: 'Buscar', responsable: 'Responsable', misional: 'Área misional', regional: 'Regional', modalidad: 'Modalidad', vigencia: 'Vigencia',
       ambito: 'Ámbito', seccion: 'Sección', tipo: 'Tipo', estado: 'Estado', anio: 'Año', mes: 'Mes',
       desde: 'Desde', hasta: 'Hasta' };
     const fullDate = new Intl.DateTimeFormat('es-CO', { ...zone, dateStyle: 'long', timeStyle: 'short' });
@@ -2292,6 +2318,160 @@
       result.textContent = text;
       if (className) result.className = className;
       return result;
+    }
+
+    let openDropdown;
+    function dropdown(button, searchable, selectChoice) {
+      const label = button.parentElement;
+      const caption = label.querySelector('span');
+      const container = node('div', '', 'mp-dropdown');
+      const popup = node('div', '', 'mp-options');
+      const value = node('span', '');
+      const listbox = node('div', '', 'mp-option-list');
+      const message = node('p', '');
+      const query = searchable ? node('input', '', 'mp-option-search') : null;
+      const id = 'mp-options-' + button.dataset.key;
+      label.before(container);
+      container.append(label, popup);
+      button.append(value);
+      value.id = id + '-value';
+      button.setAttribute('aria-labelledby', caption.id + ' ' + value.id);
+      button.setAttribute('aria-haspopup', 'listbox');
+      button.setAttribute('aria-expanded', 'false');
+      button.setAttribute('aria-controls', id);
+      popup.hidden = true;
+      listbox.id = id;
+      listbox.setAttribute('role', 'listbox');
+      listbox.setAttribute('aria-labelledby', caption.id);
+      listbox.tabIndex = 0;
+      message.setAttribute('role', 'status');
+      if (query) {
+        query.type = 'search';
+        query.placeholder = 'Buscar en la lista';
+        query.setAttribute('aria-label', 'Buscar en ' + caption.textContent);
+        popup.append(query);
+      }
+      popup.append(listbox, message);
+      let choices = [];
+      let selected = '';
+      let active = -1;
+      let visible = [];
+
+      function highlight(index, scroll = false) {
+        listbox.children[active]?.removeAttribute('data-active');
+        active = index;
+        const option = listbox.children[active];
+        if (!option) {
+          listbox.removeAttribute('aria-activedescendant');
+          return;
+        }
+        option.setAttribute('data-active', '');
+        listbox.setAttribute('aria-activedescendant', option.id);
+        if (scroll) option.scrollIntoView({ block: 'nearest' });
+      }
+
+      function showChoices(preferred) {
+        const term = normalize(query?.value.trim() || '');
+        visible = choices.filter(choice => normalize(choice.label).includes(term));
+        listbox.replaceChildren(...visible.map((choice, index) => {
+          const option = node('div', '', 'mp-option');
+          const text = node('span', choice.label);
+          if (choice.empty) text.append(node('small', '0 resultados', 'mp-option-note'));
+          option.append(text);
+          option.id = id + '-' + index;
+          option.dataset.index = String(index);
+          option.setAttribute('role', 'option');
+          option.setAttribute('aria-selected', String(choice.id === selected));
+          return option;
+        }));
+        listbox.hidden = !visible.length;
+        message.textContent = visible.length ? '' : 'No hay opciones que coincidan.';
+        active = -1;
+        if (visible.length) highlight(Math.max(0, visible.findIndex(choice => choice.id === preferred)));
+        else listbox.removeAttribute('aria-activedescendant');
+      }
+
+      function close(restoreFocus = false) {
+        if (popup.hidden) return;
+        button.setAttribute('aria-expanded', 'false');
+        if (restoreFocus) button.focus();
+        popup.hidden = true;
+        openDropdown = null;
+      }
+
+      function choose(index) {
+        const choice = visible[index];
+        if (!choice) return;
+        close(true);
+        selectChoice(choice.id);
+      }
+
+      function open(last = false) {
+        openDropdown?.close();
+        openDropdown = control;
+        if (query) query.value = '';
+        popup.hidden = false;
+        button.setAttribute('aria-expanded', 'true');
+        showChoices(selected);
+        if (last && visible.length) highlight(visible.length - 1);
+        (query || listbox).focus();
+        if (!query && active >= 0) highlight(active, true);
+      }
+
+      const control = {
+        container,
+        close,
+        update(next, selection) {
+          choices = next;
+          selected = selection;
+          value.textContent = choices.find(choice => choice.id === selected)?.label || '';
+          button.title = value.textContent;
+          if (!popup.hidden) showChoices(visible[active]?.id || selected);
+        }
+      };
+      button.addEventListener('click', () => {
+        if (popup.hidden) open();
+        else close(true);
+      });
+      button.addEventListener('keydown', event => {
+        if (button.disabled || !['ArrowDown', 'ArrowUp'].includes(event.key)) return;
+        event.preventDefault();
+        open(event.key === 'ArrowUp');
+      });
+      container.addEventListener('focusout', event => {
+        if (event.relatedTarget && !container.contains(event.relatedTarget)) close();
+      });
+      query?.addEventListener('input', () => {
+        listbox.scrollTop = 0;
+        showChoices();
+      });
+      listbox.addEventListener('click', event => {
+        const option = event.target.closest('[role="option"]');
+        if (option) choose(Number(option.dataset.index));
+      });
+      container.addEventListener('keydown', event => {
+        if (popup.hidden) return;
+        if (event.key === 'Escape') {
+          event.preventDefault();
+          event.stopPropagation();
+          close(true);
+          return;
+        }
+        if (!popup.contains(event.target) || !visible.length) return;
+        if (event.key === 'Enter') {
+          event.preventDefault();
+          choose(active);
+          return;
+        }
+        const targets = { ArrowDown: active + 1, ArrowUp: active - 1 };
+        if (event.target === listbox) Object.assign(targets, { Home: 0, End: visible.length - 1 });
+        if (!Object.hasOwn(targets, event.key)) return;
+        event.preventDefault();
+        const index = event.target === query ? active : targets[event.key];
+        listbox.focus();
+        highlight(Math.max(0, Math.min(visible.length - 1, index)), true);
+      });
+      return control;
     }
 
     function addLink(parent, title, value, className) {
@@ -2436,7 +2616,7 @@
       const owners = options(data.dependencias);
       const sections = options(data.secciones);
       const types = options(data.tipos);
-      const centers = options(data.centrosZonales);
+      const centerRegions = new Map(data.centrosZonales.map(row => [row.id, row.dependencia]));
       const modes = options(data.modalidades);
       const areas = options(data.areas);
       const regions = options(data.regionales);
@@ -2447,7 +2627,9 @@
           return Array.isArray(item[key]) ? item[key].includes(id) : item[key] === id;
         });
       }
-      const available = (rows, key) => options(rows.filter(row => row.activo || used(key, row.id)));
+      const alphabetical = new Intl.Collator('es-CO', { sensitivity: 'base' });
+      const available = (rows, key) => options(rows.filter(row => row.activo || used(key, row.id))
+        .sort((a, b) => alphabetical.compare(a.nombre, b.nombre)));
       const tabTypes = data.tipos.filter(type => type.pestana &&
         (type.activo || (type.grupo === 'ejercicio' ? used('tipo', type.id) :
           data.ejercicios.some(item => item[type.grupo]?.length))));
@@ -2484,7 +2666,7 @@
         const geography = item.cobertura === 'nacional' ? 'Cobertura nacional' :
           item.regionales.map(id => regions.get(id)).join(', ');
         const meta = [owners.get(item.dependencia), item.areas.map(id => areas.get(id)).join(', '),
-          geography, item.centrosZonales.map(id => centers.get(id)).join(', '),
+          geography,
           types.get(item.tipo), modes.get(item.modalidad), item.vigencia]
           .filter(Boolean).join(' · ');
         const resources = ['eventos', 'documentos', 'publicaciones', 'resultados']
@@ -2510,7 +2692,9 @@
         const legacy = query.get('area');
         if (legacy && owners.has(legacy) && !query.has('responsable')) query.set('responsable', legacy);
         query.delete('area');
-        if (query.has('centro') && !query.has('regional') && regions.has(legacy)) query.set('regional', legacy);
+        const region = centerRegions.get(query.get('centro'));
+        if (region && !query.has('regional')) query.set('regional', region);
+        query.delete('centro');
         if (query.get('estado') === 'vigente') query.set('estado', 'abierto');
       }
 
@@ -2556,8 +2740,6 @@
         find('.mp-agenda').hidden = !calendar;
         if (!calendar) dateKeys.forEach(key => params.delete(key));
         if (!catalogs.regional.has(params.get('regional'))) params.delete('regional');
-        catalogs.centro = available(data.centrosZonales.filter(row => row.dependencia === params.get('regional')), 'centrosZonales');
-        find('[data-center]').hidden = !catalogs.centro.size;
         for (const field of fields) {
           const key = field.dataset.key;
           if (key === 'q') {
@@ -2596,7 +2778,7 @@
               (params.has('hasta') && day > params.get('hasta')))) return false;
 
           const dimensions = {
-            misional: item.areas, regional: item.regionales, centro: item.centrosZonales,
+            misional: item.areas, regional: item.regionales,
             responsable: [item.dependencia], seccion: item.secciones, vigencia: [String(item.vigencia)],
             estado: [item.temporal], tipo: [item.tipo], modalidad: [item.modalidad],
             anio: [day.slice(0, 4)], mes: [day.slice(5, 7)]
@@ -2614,15 +2796,13 @@
         for (const field of fields) {
           const key = field.dataset.key;
           if (!catalogs[key]) continue;
-          const masculine = ['centro', 'anio', 'mes', 'tipo', 'estado'].includes(key);
-          const choices = [new Option(masculine ? 'Todos' : 'Todas', '')];
+          const masculine = ['anio', 'mes', 'tipo', 'estado'].includes(key);
+          const choices = [{ id: '', label: masculine ? 'Todos' : 'Todas' }];
           for (const [id, label] of catalogs[key]) {
-            const empty = !enabled[key].has(id);
-            choices.push(new Option(label + (empty ? ' · 0 resultados' : ''), id));
+            choices.push({ id, label, empty: !enabled[key].has(id) });
           }
-          field.replaceChildren(...choices);
-          field.value = params.get(key) || '';
-          field.toggleAttribute('data-selected', !!field.value);
+          dropdowns.get(key).update(choices, params.get(key) || '');
+          field.toggleAttribute('data-selected', params.has(key));
         }
         const rank = { abierto: 0, proximo: 1, 'sin-fecha': 2, finalizado: 3 };
         const activity = item => item.inicio || item.cierre;
@@ -2678,7 +2858,6 @@
           for (const name of Object.keys(filterNames)) next.delete(name);
         } else {
           set('q', search.value);
-          if (key === 'regional') next.delete('centro');
           if (key === 'vista' && value === 'lista') dateKeys.forEach(name => next.delete(name));
           if (key === 'periodo') {
             dateKeys.forEach(name => next.delete(name));
@@ -2696,6 +2875,18 @@
         if (!append) animate(count, [{ backgroundColor: '#b8e0b2' }, { backgroundColor: 'transparent' }]);
       }
 
+      const searchable = new Set(['misional', 'regional', 'responsable']);
+      const dropdowns = new Map(fields.filter(field => field.matches('.mp-select')).map(field => {
+        const key = field.dataset.key;
+        return [key, dropdown(field, searchable.has(key), value => change(key, value))];
+      }));
+      document.addEventListener('pointerdown', event => {
+        if (openDropdown && !openDropdown.container.contains(event.target)) openDropdown.close();
+      });
+      window.addEventListener('popstate', () => {
+        openDropdown?.close();
+        if (root.isConnected) render();
+      });
       render();
       find('.mp-panel').hidden = false;
       find('.mp-tabs').hidden = false;
@@ -2706,8 +2897,8 @@
         const panel = find('#mp-filtros');
         const expand = filters.getAttribute('aria-expanded') !== 'true';
         filters.setAttribute('aria-expanded', String(expand));
-        panel.hidden = false;
-        disclose(panel, expand, () => { panel.hidden = !expand; });
+        panel.hidden = !expand;
+        if (expand) animate(panel, [{ opacity: .65 }, { opacity: 1 }]);
       });
       tabs.forEach((button, index) => {
         button.addEventListener('click', () => change('consulta', button.dataset.tab === 'todos' ? '' : button.dataset.tab));
@@ -2722,7 +2913,7 @@
       });
       find('.mp-tools [role="group"]').hidden = false;
       for (const field of fields) {
-        if (field !== search) field.addEventListener('change', () => change(field.dataset.key, field.value));
+        if (field.type === 'date') field.addEventListener('change', () => change(field.dataset.key, field.value));
       }
       search.addEventListener('input', () => {
         clearTimeout(timer);
@@ -2745,7 +2936,6 @@
       }
       find('[data-action="clear"]').addEventListener('click', () => change('clear'));
       more.addEventListener('click', () => change('pagina', String(list.querySelectorAll('article').length / pageSize + 1)));
-      window.addEventListener('popstate', () => { if (root.isConnected) render(); });
     }
 
     try {

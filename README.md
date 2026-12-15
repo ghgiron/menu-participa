@@ -17,13 +17,13 @@ Git conserva las carpetas vacías mediante archivos `.gitkeep`. El contenido de 
 
 ## Vista previa 0.4
 
-Abre la [demostración local](02-portal-publico/demo-espacios-participacion.html) en un navegador. Incluye 24 ejemplos ficticios. Los enlaces de ejemplo apuntan a example.org. [Escritorio](docs/capturas/escritorio.png) · [Móvil](docs/capturas/movil.png)
+Abre la [demostración local](02-portal-publico/demo-espacios-participacion.html) en un navegador. Incluye 24 ejemplos ficticios. Los enlaces de ejemplo apuntan a example.org. Consulta el menú abierto en [escritorio](docs/capturas/desplegable-escritorio.png) y en [móvil](docs/capturas/desplegable-movil.png).
 
 El título se configura directamente en el marcado de `.mp-heading`. La demo local utiliza `h1`. Los fragmentos Drupal utilizan `h2` bajo el título principal del tema. Si el tema ya muestra el mismo texto, añade el atributo `hidden` al `h2` del componente. Si el componente aporta el título principal, cambia ambas etiquetas del título a `h1`. Consulta las [mediciones, las capturas comparativas y el patrón de aislamiento](docs/aislamiento-v031.md).
 
-La búsqueda responde mientras escribes. Prueba las pestañas con las flechas, Inicio y Fin. Combina área misional, regional, vigencia y sección. Cuando elijas una regional podrás precisar el centro zonal. Abre Más filtros para elegir responsable, modalidad, tipo y estado. Elimina cada selección con su botón.
+La búsqueda responde mientras escribes. Prueba las pestañas con las flechas, Inicio y Fin. Combina área misional, regional, vigencia y sección. Los desplegables de Área misional, Regional y Dependencia responsable incluyen un buscador que admite texto sin tildes. Usa las flechas para recorrer las opciones, Intro para confirmar y Escape para cerrar. Abre Más filtros para elegir responsable, modalidad, tipo y estado. Elimina cada selección con su botón.
 
-Para reproducir el ejemplo de la V0.4 añade `?misional=primera-infancia&regional=amazonas&vigencia=2026` a la dirección de la demo. Selecciona Leticia y abre Eventos → Calendario para consultar las sesiones del mismo ejercicio. Consulta las [pruebas de aceptación](docs/pruebas-v04.md) y los [requerimientos de la V0.4](docs/fase-4.md).
+Para reproducir el ejemplo de la V0.4 añade `?misional=primera-infancia&regional=amazonas&vigencia=2026` a la dirección de la demo. Abre Eventos → Calendario para consultar las sesiones del mismo ejercicio. Consulta las [pruebas de aceptación](docs/pruebas-v04.md) y los [requerimientos de la V0.4](docs/fase-4.md).
 
 Para probar en un borrador Full HTML usa el [fragmento de demostración](02-portal-publico/demo-drupal.html). Consulta la [regresión de aislamiento](docs/aislamiento-v031.md), el [checklist institucional](docs/pruebas-v03.md), el [diccionario de datos](docs/diccionario-de-datos.md) y la [solicitud de fase 3](docs/fase-3.md).
 
