@@ -6,10 +6,7 @@
   <title>Demostración · Espacios de participación</title>
 </head>
 <body style="margin:0">
-  <header style="max-width:1176px;margin:auto;padding:20px 12px 0;font-family:Montserrat,system-ui,sans-serif">
-    <p style="margin:0;color:#704900;font-size:14px">Demostración · Datos y enlaces ficticios</p>
-    <h1 style="margin:8px 0 0;color:#003366;font-size:clamp(26px,4vw,38px);line-height:1.2">Espacios de participación</h1>
-  </header>
+<p lang="es" style="text-align:center;color:#704900;font:14px system-ui">Demostración · Ejercicios y enlaces ficticios</p>
 <style>
 .icbf-espacios-participacion-wrapper {
   box-sizing: border-box;
@@ -148,9 +145,65 @@
   .icbf-espacios-participacion-wrapper .mp-items { grid-template-columns: repeat(2,minmax(0,1fr)); }
   .icbf-espacios-participacion-wrapper .mp-searchbar label { flex-basis: 18rem; }
 }
+.icbf-espacios-participacion-wrapper .mp-heading { max-width: 880px; text-align: center; margin: .5rem auto 1.4rem; }
+.icbf-espacios-participacion-wrapper .mp-heading h1 { font-size: clamp(22px, 4cqi, 30px); color: #004884; margin: 0 0 .65rem; }
+.icbf-espacios-participacion-wrapper .mp-heading::after { content: ""; display: block; width: 54px; height: 4px; background: #266b1f; margin: 1rem auto 0; border-radius: 8px; }
+.icbf-espacios-participacion-wrapper .mp-tabs { justify-content: center; }
+.icbf-espacios-participacion-wrapper .mp-panel { padding: 14px; gap: .65rem; }
+.icbf-espacios-participacion-wrapper .mp-primary-fields { display: grid; align-items: end; gap: .75rem; grid-template-columns: minmax(0,1fr); }
+.icbf-espacios-participacion-wrapper .mp-primary-fields label, .icbf-espacios-participacion-wrapper .mp-fields label { font-size: .93rem; }
+.icbf-espacios-participacion-wrapper .mp-searchbar { justify-content: space-between; }
+.icbf-espacios-participacion-wrapper .mp-scopes { gap: .2rem; }
+.icbf-espacios-participacion-wrapper .mp-searchbar button { font-size: .91rem !important; padding-inline: .55rem; }
+.icbf-espacios-participacion-wrapper .mp-chips:empty { display: none; }
+.icbf-espacios-participacion-wrapper .mp-chips button { background: #e8f1f8; border: 1px solid #9cbad4; border-radius: 20px; font-size: .9rem !important; text-align: left; }
+.icbf-espacios-participacion-wrapper .mp-chips button:hover { color: white; background: #004884; }
+.icbf-espacios-participacion-wrapper .mp-fields { grid-template-columns: repeat(auto-fit,minmax(min(100%,12rem),1fr)); }
+.icbf-espacios-participacion-wrapper .mp-agenda { margin: 0 0 1rem; }
+.icbf-espacios-participacion-wrapper .mp-tools .mp-actions { gap: .35rem; }
+.icbf-espacios-participacion-wrapper .mp-items article { padding: 1rem 1.15rem .75rem; gap: .45rem; }
+.icbf-espacios-participacion-wrapper .mp-items :is(h2,h3) { font-size: clamp(1.05rem, 2cqi, 1.2rem); color: #004884; line-height: 1.3; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-section { color: #42566a; font-weight: 500; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-meta { color: #334155; font-size: .88rem; font-weight: 600; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-date { color: #334155; font-size: .9rem; font-weight: 500; }
+.icbf-espacios-participacion-wrapper .mp-cardtop { gap: .3rem; }
+.icbf-espacios-participacion-wrapper .mp-cardtop .mp-meta { flex: 1 1 10rem; }
+.icbf-espacios-participacion-wrapper .mp-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .35rem; }
+.icbf-espacios-participacion-wrapper .mp-bottom button { font-size: .92rem !important; padding: .4rem .75rem; }
+.icbf-espacios-participacion-wrapper :is([aria-expanded],summary)::after { content: ""; display: inline-block; width: .48rem; height: .48rem; margin: 0 .28rem .18rem .35rem; transform: rotate(45deg); border-right: 2px solid; border-bottom: 2px solid; }
+.icbf-espacios-participacion-wrapper :is([aria-expanded=true],details[open] > summary)::after { transform: rotate(225deg); margin-bottom: -.12rem; }
+.icbf-espacios-participacion-wrapper summary { list-style: none; }
+.icbf-espacios-participacion-wrapper summary::-webkit-details-marker { display: none; }
+.icbf-espacios-participacion-wrapper .mp-info > p { margin: .45rem 0 .85rem; }
+.icbf-espacios-participacion-wrapper .mp-cardtop .mp-state { font-size: .82rem; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-cta { margin-bottom: .8rem; }
+.icbf-espacios-participacion-wrapper [data-action=more] { display: flex; margin: 1rem auto; }
+@container espacios (min-width: 20rem) and (max-width: 34.99rem) {
+  .icbf-espacios-participacion-wrapper .mp-primary-fields { grid-template-columns: minmax(0,1fr) 7.5rem; }
+  .icbf-espacios-participacion-wrapper .mp-primary-fields :is(label:first-child,[data-center]) { grid-column: 1 / -1; }
+}
+@container espacios (min-width: 35rem) {
+  .icbf-espacios-participacion-wrapper .mp-primary-fields { grid-template-columns: 1fr minmax(0,1fr) 8rem; }
+  .icbf-espacios-participacion-wrapper .mp-primary-fields label:last-of-type { grid-column: 1 / -1; }
+}
+@container espacios (min-width: 60rem) {
+  .icbf-espacios-participacion-wrapper .mp-primary-fields:has([data-center]:not([hidden])) { grid-template-columns: 1fr 1fr 8rem 1fr; }
+  .icbf-espacios-participacion-wrapper .mp-primary-fields label:last-of-type { grid-column: auto; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .icbf-espacios-participacion-wrapper :is(article,h2,h3,button,a,summary), .icbf-espacios-participacion-wrapper :is(summary,[aria-expanded])::after {
+    transition: transform 180ms ease, color 180ms ease, border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+  }
+  .icbf-espacios-participacion-wrapper article:focus-within { border-color: #759abc; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .icbf-espacios-participacion-wrapper .mp-items article:hover { transform: translateY(-2px); border-color: #8cb4d5; box-shadow: 0 6px 18px #0033661a; }
+  .icbf-espacios-participacion-wrapper article:hover :is(h2,h3) { color: #266b1f; }
+}
 </style>
 <section class="icbf-espacios-participacion-wrapper" lang="es" aria-label="Consulta de espacios de participación">
   <div class="mp-heading">
+    <h1 hidden>Espacios de participación</h1>
     <p>Explora las actividades del ICBF, aporta ideas para la niñez y adolescencia y consulta los resultados.</p>
     <p class="mp-context" hidden></p>
   </div>
@@ -162,32 +215,50 @@
   </div>
   <div id="mp-consulta" role="tabpanel">
   <div class="mp-panel" role="search" aria-label="Buscar espacios" hidden>
-    <div class="mp-searchbar">
-      <label>Buscar por palabra clave
-        <input type="search" data-key="q" maxlength="150" placeholder="Título, tema o lugar">
-      </label>
-      <button type="button" class="mp-primary" data-action="search">Buscar</button>
-      <button type="button" data-action="filters" aria-expanded="false" aria-controls="mp-filtros">Filtros</button>
-      <button type="button" class="mp-clear" data-action="clear">Limpiar filtros</button>
+    <div class="mp-primary-fields">
+      <label>Palabra clave<input type="search" data-key="q" maxlength="150" placeholder="Título, tema o lugar"></label>
+      <label><span data-area-label>Dependencia</span><select data-key="area"></select></label>
+      <label>Vigencia<select data-key="vigencia"></select></label>
+      <label data-center hidden>Centro zonal<select data-key="centro"></select></label>
     </div>
-    <div class="mp-actions mp-scopes" role="group" aria-label="Ámbito">
-      <button type="button" data-scope="">Todos</button>
-      <button type="button" data-scope="misional">Áreas misionales</button>
-      <button type="button" data-scope="regional">Regionales</button>
+    <div class="mp-searchbar">
+      <div class="mp-actions mp-scopes" role="group" aria-label="Ámbito">
+        <button type="button" data-scope="">Todos</button>
+        <button type="button" data-scope="misional">Áreas misionales</button>
+        <button type="button" data-scope="regional">Regionales</button>
+      </div>
+      <div class="mp-actions">
+        <button type="button" class="mp-primary" data-action="search">Buscar</button>
+        <button type="button" data-action="filters" aria-expanded="false" aria-controls="mp-filtros">Más filtros</button>
+        <button type="button" class="mp-clear" data-action="clear">Limpiar</button>
+      </div>
     </div>
     <div class="mp-fields" id="mp-filtros" hidden>
       <label>Sección<select data-key="seccion"></select></label>
-      <label>Dependencia<select data-key="area"></select></label>
-      <label>Vigencia<select data-key="vigencia"></select></label>
       <label>Tipo de contenido<select data-key="tipo"></select></label>
       <label>Estado<select data-key="estado"></select></label>
     </div>
   </div>
+  <div class="mp-actions mp-chips" aria-label="Filtros activos" role="group"></div>
   <div class="mp-actions mp-tools">
     <p class="mp-count" role="status" aria-atomic="true">Activa JavaScript para consultar los espacios.</p>
     <div class="mp-actions" role="group" aria-label="Vista de resultados" hidden>
       <button type="button" class="mp-icon" data-view="lista">Listado</button>
       <button type="button" class="mp-icon" data-view="calendario">Calendario</button>
+    </div>
+  </div>
+  <div class="mp-panel mp-agenda" hidden>
+    <div class="mp-fields">
+      <label>Año calendario<select data-key="anio"></select></label>
+      <label>Mes<select data-key="mes"></select></label>
+      <label>Desde<input type="date" data-key="desde"></label>
+      <label>Hasta<input type="date" data-key="hasta"></label>
+    </div>
+    <div class="mp-actions">
+      <button type="button" data-period="actual">Este mes</button>
+      <button type="button" data-period="proximo">Próximas actividades</button>
+      <button type="button" data-period="finalizado">Histórico</button>
+      <button type="button" data-period="limpiar">Limpiar rango</button>
     </div>
   </div>
   <div class="mp-items"></div>
@@ -227,22 +298,272 @@
   "dependencias": [
     {
       "id": "juego",
-      "nombre": "Área de Juego",
+      "nombre": "Área de Juego (demo)",
       "ambito": "misional"
     },
     {
       "id": "cuidado",
-      "nombre": "Área de Cuidado",
+      "nombre": "Área de Cuidado (demo)",
       "ambito": "misional"
     },
     {
       "id": "rio",
-      "nombre": "Regional Río Claro",
+      "nombre": "Regional Río Claro (demo)",
+      "ambito": "regional"
+    },
+    {
+      "id": "demo-valle",
+      "nombre": "Regional Valle Azul (demo)",
+      "ambito": "regional"
+    },
+    {
+      "id": "primera-infancia",
+      "nombre": "Dirección de Primera Infancia",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-atencion-integral-institucional",
+      "nombre": "Subdirección de Atención Integral Institucional",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-atencion-integral-familiar-comunitaria",
+      "nombre": "Subdirección de Atención Integral Familiar Comunitaria",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-atencion-integral-propia-e-intercultural",
+      "nombre": "Subdirección de Atención Integral Propia e Intercultural",
+      "ambito": "misional"
+    },
+    {
+      "id": "infancias-adolescencias",
+      "nombre": "Dirección de Infancias y Adolescencias",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-atencion-integral-a-ninos-ninas-y-adolescentes",
+      "nombre": "Subdirección de Atención Integral a Niños, Niñas y Adolescentes",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-prevencion-integral-de-vulneraciones-a-ninos-ninas-y-adolescentes",
+      "nombre": "Subdirección de Prevención Integral de Vulneraciones a Niños, Niñas y Adolescentes",
+      "ambito": "misional"
+    },
+    {
+      "id": "familias-comunidades-pueblos",
+      "nombre": "Dirección de Familias, Comunidades y Pueblos",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-familias-y-comunidades",
+      "nombre": "Subdirección de Familias y Comunidades",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-pueblos-etnicos-y-campesinos",
+      "nombre": "Subdirección de Pueblos Étnicos y Campesinos",
+      "ambito": "misional"
+    },
+    {
+      "id": "nutricion",
+      "nombre": "Dirección de Nutrición",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-gestion-estrategica-para-el-derecho-humano-a-la-alimentacion",
+      "nombre": "Subdirección de Gestión Estratégica para el Derecho Humano a la Alimentación",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-atencion-en-alimentacion-y-nutricion",
+      "nombre": "Subdirección de Atención en Alimentación y Nutrición",
+      "ambito": "misional"
+    },
+    {
+      "id": "proteccion-especial",
+      "nombre": "Dirección de Protección Especial",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-restablecimiento-de-derechos",
+      "nombre": "Subdirección de Restablecimiento de Derechos",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-responsabilidad-penal",
+      "nombre": "Subdirección de Responsabilidad Penal",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-adopciones",
+      "nombre": "Subdirección de Adopciones",
+      "ambito": "misional"
+    },
+    {
+      "id": "amazonas",
+      "nombre": "Dirección Regional Amazonas",
+      "ambito": "regional"
+    },
+    {
+      "id": "antioquia",
+      "nombre": "Dirección Regional Antioquia",
+      "ambito": "regional"
+    },
+    {
+      "id": "arauca",
+      "nombre": "Dirección Regional Arauca",
+      "ambito": "regional"
+    },
+    {
+      "id": "atlantico",
+      "nombre": "Dirección Regional Atlántico",
+      "ambito": "regional"
+    },
+    {
+      "id": "bogota",
+      "nombre": "Dirección Regional Bogotá",
+      "ambito": "regional"
+    },
+    {
+      "id": "bolivar",
+      "nombre": "Dirección Regional Bolívar",
+      "ambito": "regional"
+    },
+    {
+      "id": "boyaca",
+      "nombre": "Dirección Regional Boyacá",
+      "ambito": "regional"
+    },
+    {
+      "id": "caldas",
+      "nombre": "Dirección Regional Caldas",
+      "ambito": "regional"
+    },
+    {
+      "id": "caqueta",
+      "nombre": "Dirección Regional Caquetá",
+      "ambito": "regional"
+    },
+    {
+      "id": "casanare",
+      "nombre": "Dirección Regional Casanare",
+      "ambito": "regional"
+    },
+    {
+      "id": "cauca",
+      "nombre": "Dirección Regional Cauca",
+      "ambito": "regional"
+    },
+    {
+      "id": "cesar",
+      "nombre": "Dirección Regional Cesar",
+      "ambito": "regional"
+    },
+    {
+      "id": "choco",
+      "nombre": "Dirección Regional Chocó",
+      "ambito": "regional"
+    },
+    {
+      "id": "cordoba",
+      "nombre": "Dirección Regional Córdoba",
+      "ambito": "regional"
+    },
+    {
+      "id": "cundinamarca",
+      "nombre": "Dirección Regional Cundinamarca",
+      "ambito": "regional"
+    },
+    {
+      "id": "guainia",
+      "nombre": "Dirección Regional Guainía",
+      "ambito": "regional"
+    },
+    {
+      "id": "guaviare",
+      "nombre": "Dirección Regional Guaviare",
+      "ambito": "regional"
+    },
+    {
+      "id": "huila",
+      "nombre": "Dirección Regional Huila",
+      "ambito": "regional"
+    },
+    {
+      "id": "la-guajira",
+      "nombre": "Dirección Regional La Guajira",
+      "ambito": "regional"
+    },
+    {
+      "id": "magdalena",
+      "nombre": "Dirección Regional Magdalena",
+      "ambito": "regional"
+    },
+    {
+      "id": "meta",
+      "nombre": "Dirección Regional Meta",
+      "ambito": "regional"
+    },
+    {
+      "id": "narino",
+      "nombre": "Dirección Regional Nariño",
+      "ambito": "regional"
+    },
+    {
+      "id": "norte-de-santander",
+      "nombre": "Dirección Regional Norte de Santander",
+      "ambito": "regional"
+    },
+    {
+      "id": "putumayo",
+      "nombre": "Dirección Regional Putumayo",
+      "ambito": "regional"
+    },
+    {
+      "id": "quindio",
+      "nombre": "Dirección Regional Quindío",
+      "ambito": "regional"
+    },
+    {
+      "id": "risaralda",
+      "nombre": "Dirección Regional Risaralda",
+      "ambito": "regional"
+    },
+    {
+      "id": "san-andres",
+      "nombre": "Dirección Regional San Andrés",
+      "ambito": "regional"
+    },
+    {
+      "id": "santander",
+      "nombre": "Dirección Regional Santander",
+      "ambito": "regional"
+    },
+    {
+      "id": "sucre",
+      "nombre": "Dirección Regional Sucre",
+      "ambito": "regional"
+    },
+    {
+      "id": "tolima",
+      "nombre": "Dirección Regional Tolima",
       "ambito": "regional"
     },
     {
       "id": "valle",
-      "nombre": "Regional Valle Azul",
+      "nombre": "Dirección Regional Valle",
+      "ambito": "regional"
+    },
+    {
+      "id": "vaupes",
+      "nombre": "Dirección Regional Vaupés",
+      "ambito": "regional"
+    },
+    {
+      "id": "vichada",
+      "nombre": "Dirección Regional Vichada",
       "ambito": "regional"
     }
   ],
@@ -264,7 +585,7 @@
     {
       "id": "demo-1",
       "titulo": "Entornos seguros para la niñez",
-      "descripcion": "Identifica con tu comunidad los obstáculos que afectan a niñas, niños y adolescentes.",
+      "descripcion": "Identifica con tu comunidad los obstáculos que afectan a la niñez y adolescencia.",
       "ambito": "misional",
       "dependencia": "juego",
       "seccionPrincipal": "6.2.1",
@@ -436,7 +757,7 @@
       "titulo": "Ideas para una biblioteca viajera",
       "descripcion": "Crea propuestas en equipo con otras personas de tu comunidad.",
       "ambito": "regional",
-      "dependencia": "valle",
+      "dependencia": "demo-valle",
       "seccionPrincipal": "6.2.4",
       "tipo": "taller",
       "vigencia": 2026,
@@ -588,9 +909,9 @@
     {
       "id": "demo-7",
       "titulo": "Barreras de acceso en zonas rurales",
-      "descripcion": "Identifica con tu comunidad los obstáculos que afectan a niñas, niños y adolescentes.",
+      "descripcion": "Identifica con tu comunidad los obstáculos que afectan a la niñez y adolescencia.",
       "ambito": "regional",
-      "dependencia": "valle",
+      "dependencia": "demo-valle",
       "seccionPrincipal": "6.2.1",
       "tipo": "taller",
       "vigencia": 2026,
@@ -790,7 +1111,7 @@
       "titulo": "Balance de encuentros territoriales",
       "descripcion": "Consulta los avances del último periodo y plantea preguntas sobre los resultados.",
       "ambito": "regional",
-      "dependencia": "valle",
+      "dependencia": "demo-valle",
       "seccionPrincipal": "6.2.5",
       "tipo": "consulta",
       "vigencia": 2026,
@@ -889,7 +1210,7 @@
     {
       "id": "demo-13",
       "titulo": "Mapeo de rutas de cuidado",
-      "descripcion": "Identifica con tu comunidad los obstáculos que afectan a niñas, niños y adolescentes.",
+      "descripcion": "Identifica con tu comunidad los obstáculos que afectan a la niñez y adolescencia.",
       "ambito": "regional",
       "dependencia": "rio",
       "seccionPrincipal": "6.2.1",
@@ -949,7 +1270,7 @@
       "titulo": "Presupuesto para iniciativas juveniles",
       "descripcion": "Elige qué propuestas deberían recibir prioridad en el próximo plan de trabajo.",
       "ambito": "regional",
-      "dependencia": "valle",
+      "dependencia": "demo-valle",
       "seccionPrincipal": "6.2.2",
       "tipo": "consulta",
       "vigencia": 2026,
@@ -1179,7 +1500,7 @@
       "titulo": "Seguimiento a comedores comunitarios",
       "descripcion": "Revisa los acuerdos alcanzados y señala qué acciones requieren seguimiento.",
       "ambito": "regional",
-      "dependencia": "valle",
+      "dependencia": "demo-valle",
       "seccionPrincipal": "6.2.6",
       "tipo": "dialogo",
       "vigencia": 2025,
@@ -1242,7 +1563,7 @@
     {
       "id": "demo-19",
       "titulo": "Acceso a información en lengua de señas",
-      "descripcion": "Identifica con tu comunidad los obstáculos que afectan a niñas, niños y adolescentes.",
+      "descripcion": "Identifica con tu comunidad los obstáculos que afectan a la niñez y adolescencia.",
       "ambito": "misional",
       "dependencia": "cuidado",
       "seccionPrincipal": "6.2.1",
@@ -1361,7 +1682,7 @@
       "titulo": "Encuesta de orientación a familias",
       "descripcion": "Comparte tu experiencia y sugiere cambios para mejorar la atención a las familias.",
       "ambito": "regional",
-      "dependencia": "valle",
+      "dependencia": "demo-valle",
       "seccionPrincipal": "6.2.3",
       "tipo": "dialogo",
       "vigencia": 2024,
@@ -1572,8 +1893,1088 @@
   ],
   "centrosZonales": [
     {
+      "id": "amazonas-leticia",
+      "nombre": "Centro Zonal Leticia",
+      "dependencia": "amazonas"
+    },
+    {
+      "id": "antioquia-aburra-norte",
+      "nombre": "Centro Zonal Aburrá Norte",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-aburra-sur",
+      "nombre": "Centro Zonal Aburrá Sur",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-bajo-cauca",
+      "nombre": "Centro Zonal Bajo Cauca",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-floresta",
+      "nombre": "Centro Zonal Floresta (Esp. en Responsabilidad Penal para Adolescentes)",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-la-meseta",
+      "nombre": "Centro Zonal La Meseta",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-magdalena-medio",
+      "nombre": "Centro Zonal Magdalena Medio",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-noroccidental",
+      "nombre": "Centro Zonal Noroccidental",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-nororiental",
+      "nombre": "Centro Zonal Nororiental",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-occidente",
+      "nombre": "Centro Zonal Occidente",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-occidente-medio",
+      "nombre": "Centro Zonal Occidente Medio",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-oriente",
+      "nombre": "Centro Zonal Oriente",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-oriente-medio",
+      "nombre": "Centro Zonal Oriente Medio",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-penderisco",
+      "nombre": "Centro Zonal Penderisco",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-porce-nus",
+      "nombre": "Centro Zonal Porce Nus",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-rosales",
+      "nombre": "Centro Zonal Rosales",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-sur-oriente",
+      "nombre": "Centro Zonal Sur Oriente",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-suroeste",
+      "nombre": "Centro Zonal Suroeste",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-uraba",
+      "nombre": "Centro Zonal Urabá",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "arauca-arauca",
+      "nombre": "Centro Zonal Arauca",
+      "dependencia": "arauca"
+    },
+    {
+      "id": "arauca-saravena",
+      "nombre": "Centro Zonal Saravena",
+      "dependencia": "arauca"
+    },
+    {
+      "id": "arauca-tame",
+      "nombre": "Centro Zonal Tame",
+      "dependencia": "arauca"
+    },
+    {
+      "id": "atlantico-baranoa",
+      "nombre": "Centro Zonal Baranoa",
+      "dependencia": "atlantico"
+    },
+    {
+      "id": "atlantico-hipodromo",
+      "nombre": "Centro Zonal Hipódromo",
+      "dependencia": "atlantico"
+    },
+    {
+      "id": "atlantico-norte-centro-historico",
+      "nombre": "Centro Zonal Norte Centro Histórico",
+      "dependencia": "atlantico"
+    },
+    {
+      "id": "atlantico-sabanagrande",
+      "nombre": "Centro Zonal Sabanagrande",
+      "dependencia": "atlantico"
+    },
+    {
+      "id": "atlantico-sabanalarga",
+      "nombre": "Centro Zonal Sabanalarga",
+      "dependencia": "atlantico"
+    },
+    {
+      "id": "atlantico-suroccidente",
+      "nombre": "Centro Zonal Suroccidente",
+      "dependencia": "atlantico"
+    },
+    {
+      "id": "atlantico-suroriente",
+      "nombre": "Centro Zonal Suroriente",
+      "dependencia": "atlantico"
+    },
+    {
+      "id": "bogota-barrios-unidos",
+      "nombre": "Centro Zonal Barrios Unidos",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-bosa",
+      "nombre": "Centro Zonal Bosa",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-ciudad-bolivar",
+      "nombre": "Centro Zonal Ciudad Bolívar",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-creer",
+      "nombre": "Centro Zonal Creer (Esp. En Protección)",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-engativa",
+      "nombre": "Centro Zonal Engativá",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-fontibon",
+      "nombre": "Centro Zonal Fontibón",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-kennedy",
+      "nombre": "Centro Zonal Kennedy",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-kennedy-central",
+      "nombre": "Centro Zonal Kennedy Central",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-martires",
+      "nombre": "Centro Zonal Mártires",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-rafael-uribe",
+      "nombre": "Centro Zonal Rafael Uribe",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-san-cristobal-sur",
+      "nombre": "Centro Zonal San Cristóbal Sur",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-santa-fe",
+      "nombre": "Centro Zonal Santa Fe",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-suba",
+      "nombre": "Centro Zonal Suba",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-tunjuelito",
+      "nombre": "Centro Zonal Tunjuelito",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-usaquen",
+      "nombre": "Centro Zonal Usaquén",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-usme",
+      "nombre": "Centro Zonal Usme",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bolivar-de-la-virgen-y-turistico",
+      "nombre": "Centro Zonal de la Virgen y Turístico",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "bolivar-el-carmen-de-bolivar",
+      "nombre": "Centro Zonal El Carmen de Bolívar",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "bolivar-historico-y-del-caribe-norte",
+      "nombre": "Centro Zonal Histórico y del Caribe Norte",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "bolivar-industrial-de-la-bahia",
+      "nombre": "Centro Zonal Industrial de la Bahia",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "bolivar-magangue",
+      "nombre": "Centro Zonal Magangué",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "bolivar-mompox",
+      "nombre": "Centro Zonal Mompox",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "bolivar-simiti",
+      "nombre": "Centro Zonal Simití",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "bolivar-turbaco",
+      "nombre": "Centro Zonal Turbaco",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "boyaca-chiquinquira",
+      "nombre": "Centro Zonal Chiquinquirá",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-ciudad-del-sol",
+      "nombre": "Centro Zonal Ciudad del Sol (Esp. en Prevención)",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-duitama",
+      "nombre": "Centro Zonal Duitama",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-el-cocuy",
+      "nombre": "Centro Zonal El Cocuy",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-garagoa",
+      "nombre": "Centro Zonal Garagoa",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-miraflores",
+      "nombre": "Centro Zonal Miraflores",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-moniquira",
+      "nombre": "Centro Zonal Moniquirá",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-otanche",
+      "nombre": "Centro Zonal Otanche",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-puerto-boyaca",
+      "nombre": "Centro Zonal Puerto Boyacá",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-soata",
+      "nombre": "Centro Zonal Soatá",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-tunja-1",
+      "nombre": "Centro Zonal Tunja 1 (Esp. En Prevención)",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-tunja-2",
+      "nombre": "Centro Zonal Tunja 2 (Esp. En Protección)",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "caldas-del-cafe",
+      "nombre": "Centro Zonal del Café",
+      "dependencia": "caldas"
+    },
+    {
+      "id": "caldas-manizales-1",
+      "nombre": "Centro Zonal Manizales 1 (Esp. En Prevención)",
+      "dependencia": "caldas"
+    },
+    {
+      "id": "caldas-manizales-2",
+      "nombre": "Centro Zonal Manizales 2 (Esp. en Protección)",
+      "dependencia": "caldas"
+    },
+    {
+      "id": "caldas-norte",
+      "nombre": "Centro Zonal Norte",
+      "dependencia": "caldas"
+    },
+    {
+      "id": "caldas-occidente",
+      "nombre": "Centro Zonal Occidente",
+      "dependencia": "caldas"
+    },
+    {
+      "id": "caldas-oriente",
+      "nombre": "Centro Zonal Oriente",
+      "dependencia": "caldas"
+    },
+    {
+      "id": "caldas-sur-oriente",
+      "nombre": "Centro Zonal Sur Oriente",
+      "dependencia": "caldas"
+    },
+    {
+      "id": "caqueta-belen-de-los-andaquies",
+      "nombre": "Centro Zonal Belén De Los Andaquíes",
+      "dependencia": "caqueta"
+    },
+    {
+      "id": "caqueta-florencia-1",
+      "nombre": "Centro Zonal Florencia 1 (Esp. En Prevención)",
+      "dependencia": "caqueta"
+    },
+    {
+      "id": "caqueta-florencia-2",
+      "nombre": "Centro Zonal Florencia 2 (Esp. en Protección)",
+      "dependencia": "caqueta"
+    },
+    {
+      "id": "caqueta-puerto-rico",
+      "nombre": "Centro Zonal Puerto Rico",
+      "dependencia": "caqueta"
+    },
+    {
+      "id": "casanare-paz-de-ariporo",
+      "nombre": "Centro Zonal Paz de Ariporo",
+      "dependencia": "casanare"
+    },
+    {
+      "id": "casanare-villanueva",
+      "nombre": "Centro Zonal Villanueva",
+      "dependencia": "casanare"
+    },
+    {
+      "id": "casanare-yopal-flor-amarillo",
+      "nombre": "Centro Zonal Yopal Flor Amarillo (Esp. Promoción y Prevención)",
+      "dependencia": "casanare"
+    },
+    {
+      "id": "cauca-centro",
+      "nombre": "Centro Zonal Centro",
+      "dependencia": "cauca"
+    },
+    {
+      "id": "cauca-costa-pacifica",
+      "nombre": "Centro Zonal Costa Pacífica",
+      "dependencia": "cauca"
+    },
+    {
+      "id": "cauca-indigena",
+      "nombre": "Centro Zonal Indígena",
+      "dependencia": "cauca"
+    },
+    {
+      "id": "cauca-macizo-colombiano",
+      "nombre": "Centro Zonal Macizo Colombiano",
+      "dependencia": "cauca"
+    },
+    {
+      "id": "cauca-norte",
+      "nombre": "Centro Zonal Norte",
+      "dependencia": "cauca"
+    },
+    {
+      "id": "cauca-popayan",
+      "nombre": "Centro Zonal Popayán",
+      "dependencia": "cauca"
+    },
+    {
+      "id": "cauca-sur",
+      "nombre": "Centro Zonal Sur",
+      "dependencia": "cauca"
+    },
+    {
+      "id": "cesar-aguachica",
+      "nombre": "Centro Zonal Aguachica",
+      "dependencia": "cesar"
+    },
+    {
+      "id": "cesar-agustin-codazzi",
+      "nombre": "Centro Zonal Agustín Codazzi",
+      "dependencia": "cesar"
+    },
+    {
+      "id": "cesar-chiriguana",
+      "nombre": "Centro Zonal Chiriguaná",
+      "dependencia": "cesar"
+    },
+    {
+      "id": "cesar-valledupar-dos",
+      "nombre": "Centro Zonal Valledupar Dos (Esp. En Protección)",
+      "dependencia": "cesar"
+    },
+    {
+      "id": "cesar-valledupar-uno",
+      "nombre": "Centro Zonal Valledupar Uno (Esp. En Prevención)",
+      "dependencia": "cesar"
+    },
+    {
+      "id": "choco-bahia-solano",
+      "nombre": "Centro Zonal Bahía Solano",
+      "dependencia": "choco"
+    },
+    {
+      "id": "choco-baudo",
+      "nombre": "Centro Zonal Baudó",
+      "dependencia": "choco"
+    },
+    {
+      "id": "choco-istmina",
+      "nombre": "Centro Zonal Istmina",
+      "dependencia": "choco"
+    },
+    {
+      "id": "choco-quibdo",
+      "nombre": "Centro Zonal Quibdó",
+      "dependencia": "choco"
+    },
+    {
+      "id": "choco-riosucio",
+      "nombre": "Centro Zonal Riosucio",
+      "dependencia": "choco"
+    },
+    {
+      "id": "choco-tado",
+      "nombre": "Centro Zonal Tadó",
+      "dependencia": "choco"
+    },
+    {
+      "id": "cordoba-cerete",
+      "nombre": "Centro Zonal Cereté",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cordoba-lorica",
+      "nombre": "Centro Zonal Lorica",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cordoba-montelibano",
+      "nombre": "Centro Zonal Montelíbano",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cordoba-monteria",
+      "nombre": "Centro Zonal Montería",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cordoba-planeta-rica",
+      "nombre": "Centro Zonal Planeta Rica",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cordoba-sahagun",
+      "nombre": "Centro Zonal Sahagún",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cordoba-san-andres-de-sotavento",
+      "nombre": "Centro Zonal San Andrés de Sotavento",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cordoba-tierralta",
+      "nombre": "Centro Zonal Tierralta",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cundinamarca-caqueza",
+      "nombre": "Centro Zonal Cáqueza",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-choconta",
+      "nombre": "Centro Zonal Chocontá",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-facatativa",
+      "nombre": "Centro Zonal Facatativá",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-fusagasuga",
+      "nombre": "Centro Zonal Fusagasugá",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-gacheta",
+      "nombre": "Centro Zonal Gachetá",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-girardot",
+      "nombre": "Centro Zonal Girardot",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-la-mesa",
+      "nombre": "Centro Zonal La Mesa",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-pacho",
+      "nombre": "Centro Zonal Pacho",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-san-juan-de-rioseco",
+      "nombre": "Centro Zonal San Juan de Rioseco",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-soacha",
+      "nombre": "Centro Zonal Soacha",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-soacha-centro",
+      "nombre": "Centro Zonal Soacha Centro",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-ubate",
+      "nombre": "Centro Zonal Ubaté",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-villeta",
+      "nombre": "Centro Zonal Villeta",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-zipaquira",
+      "nombre": "Centro Zonal Zipaquirá",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "guainia-inirida",
+      "nombre": "Centro Zonal Inírida",
+      "dependencia": "guainia"
+    },
+    {
+      "id": "guaviare-san-jose-del-guaviare",
+      "nombre": "Centro Zonal San José del Guaviare",
+      "dependencia": "guaviare"
+    },
+    {
+      "id": "huila-garzon",
+      "nombre": "Centro Zonal Garzón",
+      "dependencia": "huila"
+    },
+    {
+      "id": "huila-la-gaitana",
+      "nombre": "Centro Zonal La Gaitana",
+      "dependencia": "huila"
+    },
+    {
+      "id": "huila-la-plata",
+      "nombre": "Centro Zonal La Plata",
+      "dependencia": "huila"
+    },
+    {
+      "id": "huila-neiva",
+      "nombre": "Centro Zonal Neiva",
+      "dependencia": "huila"
+    },
+    {
+      "id": "huila-pitalito",
+      "nombre": "Centro Zonal Pitalito",
+      "dependencia": "huila"
+    },
+    {
+      "id": "la-guajira-fonseca",
+      "nombre": "Centro Zonal Fonseca",
+      "dependencia": "la-guajira"
+    },
+    {
+      "id": "la-guajira-ichitki-wayuuwaapule",
+      "nombre": "Centro Zonal Ichitki Wayuuwaapule",
+      "dependencia": "la-guajira"
+    },
+    {
+      "id": "la-guajira-maicao",
+      "nombre": "Centro Zonal Maicao",
+      "dependencia": "la-guajira"
+    },
+    {
+      "id": "la-guajira-manaure",
+      "nombre": "Centro Zonal Manaure",
+      "dependencia": "la-guajira"
+    },
+    {
+      "id": "la-guajira-nazareth",
+      "nombre": "Centro Zonal Nazareth",
+      "dependencia": "la-guajira"
+    },
+    {
+      "id": "la-guajira-riohacha-1",
+      "nombre": "Centro Zonal Riohacha 1 (Esp. En Prevención)",
+      "dependencia": "la-guajira"
+    },
+    {
+      "id": "la-guajira-riohacha-2",
+      "nombre": "Centro Zonal Riohacha 2 (Esp. En Protección)",
+      "dependencia": "la-guajira"
+    },
+    {
+      "id": "magdalena-cienaga",
+      "nombre": "Centro Zonal Ciénaga",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "magdalena-del-rio",
+      "nombre": "Centro Zonal Del Río",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "magdalena-el-banco",
+      "nombre": "Centro Zonal El Banco",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "magdalena-fundacion",
+      "nombre": "Centro Zonal Fundación",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "magdalena-plato",
+      "nombre": "Centro Zonal Plato",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "magdalena-santa-ana",
+      "nombre": "Centro Zonal Santa Ana",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "magdalena-santa-marta-1",
+      "nombre": "Centro Zonal Santa Marta 1",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "magdalena-santa-marta-2",
+      "nombre": "Centro Zonal Santa Marta 2",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "meta-acacias",
+      "nombre": "Centro Zonal Acacías",
+      "dependencia": "meta"
+    },
+    {
+      "id": "meta-granada",
+      "nombre": "Centro Zonal Granada",
+      "dependencia": "meta"
+    },
+    {
+      "id": "meta-puerto-lopez",
+      "nombre": "Centro Zonal Puerto López",
+      "dependencia": "meta"
+    },
+    {
+      "id": "meta-villavicencio-dos",
+      "nombre": "Centro Zonal Villavicencio Dos (Esp. En Protección)",
+      "dependencia": "meta"
+    },
+    {
+      "id": "meta-villavicencio-uno",
+      "nombre": "Centro Zonal Villavicencio Uno (Esp. En Prevención)",
+      "dependencia": "meta"
+    },
+    {
+      "id": "narino-barbacoas",
+      "nombre": "Centro Zonal Barbacoas",
+      "dependencia": "narino"
+    },
+    {
+      "id": "narino-ipiales",
+      "nombre": "Centro Zonal Ipiales",
+      "dependencia": "narino"
+    },
+    {
+      "id": "narino-la-union",
+      "nombre": "Centro Zonal La Unión",
+      "dependencia": "narino"
+    },
+    {
+      "id": "narino-pasto-1",
+      "nombre": "Centro Zonal Pasto 1",
+      "dependencia": "narino"
+    },
+    {
+      "id": "narino-pasto-2",
+      "nombre": "Centro Zonal Pasto 2",
+      "dependencia": "narino"
+    },
+    {
+      "id": "narino-remolino",
+      "nombre": "Centro Zonal Remolino",
+      "dependencia": "narino"
+    },
+    {
+      "id": "narino-tumaco",
+      "nombre": "Centro Zonal Tumaco",
+      "dependencia": "narino"
+    },
+    {
+      "id": "narino-tuquerres",
+      "nombre": "Centro Zonal Túquerres",
+      "dependencia": "narino"
+    },
+    {
+      "id": "norte-de-santander-cucuta-1",
+      "nombre": "Centro Zonal Cúcuta 1",
+      "dependencia": "norte-de-santander"
+    },
+    {
+      "id": "norte-de-santander-cucuta-2",
+      "nombre": "Centro Zonal Cúcuta 2",
+      "dependencia": "norte-de-santander"
+    },
+    {
+      "id": "norte-de-santander-cucuta-3",
+      "nombre": "Centro Zonal Cúcuta 3",
+      "dependencia": "norte-de-santander"
+    },
+    {
+      "id": "norte-de-santander-ocana",
+      "nombre": "Centro Zonal Ocaña",
+      "dependencia": "norte-de-santander"
+    },
+    {
+      "id": "norte-de-santander-pamplona",
+      "nombre": "Centro Zonal Pamplona",
+      "dependencia": "norte-de-santander"
+    },
+    {
+      "id": "norte-de-santander-tibu",
+      "nombre": "Centro Zonal Tibú",
+      "dependencia": "norte-de-santander"
+    },
+    {
+      "id": "putumayo-la-hormiga",
+      "nombre": "Centro Zonal La Hormiga",
+      "dependencia": "putumayo"
+    },
+    {
+      "id": "putumayo-mocoa",
+      "nombre": "Centro Zonal Mocoa",
+      "dependencia": "putumayo"
+    },
+    {
+      "id": "putumayo-puerto-asis",
+      "nombre": "Centro Zonal Puerto Asís",
+      "dependencia": "putumayo"
+    },
+    {
+      "id": "putumayo-sibundoy",
+      "nombre": "Centro Zonal Sibundoy",
+      "dependencia": "putumayo"
+    },
+    {
+      "id": "quindio-armenia-norte",
+      "nombre": "Centro Zonal Armenia Norte (Esp. En Promoción y Prevención)",
+      "dependencia": "quindio"
+    },
+    {
+      "id": "quindio-armenia-sur",
+      "nombre": "Centro Zonal Armenia Sur (Esp. En Protección)",
+      "dependencia": "quindio"
+    },
+    {
+      "id": "quindio-calarca",
+      "nombre": "Centro Zonal Calarcá",
+      "dependencia": "quindio"
+    },
+    {
+      "id": "risaralda-belen-de-umbria",
+      "nombre": "Centro Zonal Belén de Umbría",
+      "dependencia": "risaralda"
+    },
+    {
+      "id": "risaralda-dosquebradas",
+      "nombre": "Centro Zonal Dosquebradas",
+      "dependencia": "risaralda"
+    },
+    {
+      "id": "risaralda-la-virginia",
+      "nombre": "Centro Zonal La Virginia",
+      "dependencia": "risaralda"
+    },
+    {
+      "id": "risaralda-pereira",
+      "nombre": "Centro Zonal Pereira",
+      "dependencia": "risaralda"
+    },
+    {
+      "id": "risaralda-santa-rosa-de-cabal",
+      "nombre": "Centro Zonal Santa Rosa de Cabal",
+      "dependencia": "risaralda"
+    },
+    {
+      "id": "san-andres-los-almendros",
+      "nombre": "Centro Zonal Los Almendros",
+      "dependencia": "san-andres"
+    },
+    {
+      "id": "san-andres-old-providence",
+      "nombre": "Centro Zonal Old Providence",
+      "dependencia": "san-andres"
+    },
+    {
+      "id": "santander-antonia-santos",
+      "nombre": "Centro Zonal Antonia Santos (Esp. En Prevención)",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-carlos-lleras-restrepo",
+      "nombre": "Centro Zonal Carlos Lleras Restrepo",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-floridablanca",
+      "nombre": "Centro Zonal Floridablanca",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-la-floresta",
+      "nombre": "Centro Zonal La Floresta (Esp. en Protección)",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-luis-carlos-galan-sarmiento",
+      "nombre": "Centro Zonal Luis Carlos Galán Sarmiento (Esp. En Protección)",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-malaga",
+      "nombre": "Centro Zonal Málaga",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-resurgir",
+      "nombre": "Centro Zonal Resurgir (Esp. en Responsabilidad Penal para Adolescentes)",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-san-gil",
+      "nombre": "Centro Zonal San Gil",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-socorro",
+      "nombre": "Centro Zonal Socorro",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-velez",
+      "nombre": "Centro Zonal Vélez",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-yariguies",
+      "nombre": "Centro Zonal Yariguíes (Esp. en Prevención)",
+      "dependencia": "santander"
+    },
+    {
+      "id": "sucre-boston",
+      "nombre": "Centro Zonal Boston",
+      "dependencia": "sucre"
+    },
+    {
+      "id": "sucre-la-mojana",
+      "nombre": "Centro Zonal La Mojana",
+      "dependencia": "sucre"
+    },
+    {
+      "id": "sucre-norte",
+      "nombre": "Centro Zonal Norte",
+      "dependencia": "sucre"
+    },
+    {
+      "id": "sucre-sincelejo",
+      "nombre": "Centro Zonal Sincelejo",
+      "dependencia": "sucre"
+    },
+    {
+      "id": "tolima-chaparral",
+      "nombre": "Centro Zonal Chaparral",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-espinal",
+      "nombre": "Centro Zonal Espinal",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-galan",
+      "nombre": "Centro Zonal Galán (Esp. en Protección)",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-honda",
+      "nombre": "Centro Zonal Honda",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-ibague",
+      "nombre": "Centro Zonal Ibagué (Esp. En Prevención)",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-jordan",
+      "nombre": "Centro Zonal Jordán (Esp. En Protección)",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-lerida",
+      "nombre": "Centro Zonal Lérida",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-libano",
+      "nombre": "Centro Zonal Líbano",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-melgar",
+      "nombre": "Centro Zonal Melgar",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-purificacion",
+      "nombre": "Centro Zonal Purificación",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "valle-buenaventura",
+      "nombre": "Centro Zonal Buenaventura",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-buga",
+      "nombre": "Centro Zonal Buga",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-cartago",
+      "nombre": "Centro Zonal Cartago",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-centro",
+      "nombre": "Centro Zonal Centro (Esp. En Protección)",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-jamundi",
+      "nombre": "Centro Zonal Jamundí",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-ladera",
+      "nombre": "Centro Zonal Ladera (Esp. En Prevención)",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-nororiental",
+      "nombre": "Centro Zonal Nororiental",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-palmira",
+      "nombre": "Centro Zonal Palmira",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-restaurar",
+      "nombre": "Centro Zonal Restaurar (Esp. Sistema de Responsabilidad Penal para Adolescentes)",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-roldanillo",
+      "nombre": "Centro Zonal Roldanillo",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-sevilla",
+      "nombre": "Centro Zonal Sevilla",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-sur",
+      "nombre": "Centro Zonal Sur",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-suroriental",
+      "nombre": "Centro Zonal Suroriental",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-tulua",
+      "nombre": "Centro Zonal Tuluá",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-yumbo",
+      "nombre": "Centro Zonal Yumbo",
+      "dependencia": "valle"
+    },
+    {
+      "id": "vaupes-mitu",
+      "nombre": "Centro Zonal Mitú",
+      "dependencia": "vaupes"
+    },
+    {
+      "id": "vichada-puerto-carreno",
+      "nombre": "Centro Zonal Puerto Carreño",
+      "dependencia": "vichada"
+    },
+    {
       "id": "bosque",
-      "nombre": "Centro Zonal Bosque",
+      "nombre": "Centro Zonal Bosque (demo)",
       "dependencia": "rio"
     }
   ]
@@ -1586,6 +2987,8 @@
     const root = document.currentScript?.closest('.icbf-espacios-participacion-wrapper');
     if (!root || root.dataset.iniciado) return;
     root.dataset.iniciado = '1';
+    const title = root.querySelector('.mp-heading h1');
+    title.hidden = Array.from(document.querySelectorAll('h1')).some(el => el !== title && el.getClientRects().length);
     const find = selector => root.querySelector(selector);
     const count = find('.mp-count');
     const list = find('.mp-items');
@@ -1602,6 +3005,12 @@
     ]);
     const labels = { misional: 'Misional', regional: 'Regional' };
     const zone = { timeZone: 'America/Bogota' };
+    const shortDate = new Intl.DateTimeFormat('es-CO', { ...zone, dateStyle: 'medium' });
+    const today = () => new Intl.DateTimeFormat('sv-SE', zone).format(new Date());
+    const dateKeys = ['anio', 'mes', 'desde', 'hasta'];
+    const filterNames = { q: 'Buscar', area: 'Dependencia', centro: 'Centro zonal', vigencia: 'Vigencia',
+      ambito: 'Ámbito', seccion: 'Sección', tipo: 'Tipo', estado: 'Estado', anio: 'Año', mes: 'Mes',
+      desde: 'Desde', hasta: 'Hasta' };
     const fullDate = new Intl.DateTimeFormat('es-CO', { ...zone, dateStyle: 'long', timeStyle: 'short' });
     const month = new Intl.DateTimeFormat('es-CO', { ...zone, month: 'long', year: 'numeric' });
     const normalize = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
@@ -1656,6 +3065,25 @@
       parent.append(anchor);
     }
 
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    function animate(target, frames) {
+      if (!motion.matches && target.animate) return target.animate(frames, { duration: 190, easing: 'ease-out' });
+    }
+
+    function disclose(target, expand, finish) {
+      target.getAnimations?.().forEach(animation => animation.cancel());
+      const height = target.scrollHeight + 'px';
+      const frames = [{ height: '0px', opacity: 0 }, { height, opacity: 1 }];
+      const effect = animate(target, expand ? frames : frames.reverse());
+      if (!effect) return finish();
+      target.style.overflow = 'hidden';
+      effect.oncancel = () => { target.style.overflow = ''; };
+      effect.onfinish = () => {
+        target.style.overflow = '';
+        finish();
+      };
+    }
+
     function accordion(label, rows, open = false) {
       const details = document.createElement('details');
       details.open = open;
@@ -1676,18 +3104,36 @@
       const top = node('div', '', 'mp-actions mp-cardtop');
       const badge = node('span', states.get(item.temporal), 'mp-state');
       badge.dataset.status = item.temporal;
-      top.append(badge, node('span', item.principal, 'mp-section'));
-      article.append(top, title, node('p', item.meta, 'mp-meta'), node('p', item.descripcion));
-      const dates = [];
-      if (item.temporal === 'abierto' && item.cierre) dates.push('Hasta el ' + format(item.cierre));
-      else if (item.inicio) dates.push('Inicio · ' + format(item.inicio));
-      else if (item.cierre) dates.push('Cierre · ' + format(item.cierre));
-      if (item.modalidad) dates.push(item.modalidad);
-      if (dates.length) article.append(node('p', dates.join(' · '), 'mp-date'));
+      top.append(node('span', item.responsable, 'mp-meta'), badge);
+      article.append(top, title, node('p', item.principal, 'mp-section'));
+      const bottom = node('div', '', 'mp-bottom');
+      const date = item.temporal === 'abierto' || item.temporal === 'finalizado'
+        ? item.cierre || item.inicio : item.inicio || item.fechaPublicacion;
+      const prefix = item.temporal === 'finalizado' ? 'Cerró el ' : item.cierre === date ? 'Hasta el ' :
+        item.temporal === 'sin-fecha' ? 'Publicación · ' : 'Inicio · ';
+      const dateLabel = date ? prefix + shortDate.format(new Date(date)) : 'Sin fecha';
+      const toggle = node('button', 'Ver detalles');
+      toggle.type = 'button';
+      const info = node('div', '', 'mp-info');
+      info.id = 'mp-info-' + (item.sessionId || item.id);
+      info.hidden = true;
+      toggle.setAttribute('aria-controls', info.id);
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Ver detalles de ' + item.titulo);
+      toggle.addEventListener('click', () => {
+        const expand = toggle.getAttribute('aria-expanded') !== 'true';
+        toggle.setAttribute('aria-expanded', String(expand));
+        toggle.textContent = expand ? 'Ocultar detalles' : 'Ver detalles';
+        toggle.setAttribute('aria-label', toggle.textContent + ' de ' + item.titulo);
+        info.hidden = false;
+        disclose(info, expand, () => { info.hidden = !expand; });
+      });
+      bottom.append(node('span', dateLabel, 'mp-date'), toggle);
+      article.append(bottom);
+      info.append(node('p', item.descripcion), node('p', item.meta, 'mp-meta'));
       if (item.temporal === 'abierto' && tab === 'todos') {
-        addLink(article, 'Participar', item.enlaceParticipacion, 'mp-cta');
+        addLink(info, 'Participar', item.enlaceParticipacion, 'mp-cta');
       }
-      const info = node('div', '');
       info.append(accordion('Objetivo y alcance', [
         ['Objetivo', item.objetivo], ['Alcance', item.alcance], ['Dirigido a', item.gruposValor.join(', ')],
         ['Secciones', item.temas], ['Etiquetas', item.etiquetas?.join(', ')],
@@ -1730,6 +3176,18 @@
         if (tab === key) info.prepend(details);
         else info.append(details);
       }
+      for (const details of info.querySelectorAll('details')) {
+        const body = node('div', '');
+        body.append(...Array.from(details.children).slice(1));
+        details.append(body);
+        details.querySelector('summary').addEventListener('click', event => {
+          if (motion.matches) return;
+          event.preventDefault();
+          const expand = !details.open;
+          details.open = true;
+          disclose(body, expand, () => { details.open = expand; });
+        });
+      }
       article.append(info);
       return article;
     }
@@ -1759,12 +3217,41 @@
         const resources = ['eventos', 'documentos', 'publicaciones', 'resultados']
           .flatMap(key => (item[key] || []).map(entry => entry.titulo));
         const index = normalize([item.titulo, item.descripcion, item.lugar, item.objetivo, item.etiquetas, ...resources, temas, meta].join(' '));
-        return { ...item, principal, secciones, temas, meta, index };
+        return { ...item, responsable: areas.get(item.dependencia), principal, secciones, temas, meta, index };
       });
       const sessions = items.flatMap(item => (item.eventos || []).map(event => ({
-        ...item, inicio: event.inicio, cierre: event.cierre, modalidad: event.modalidad,
+        ...item, sessionId: event.id, inicio: event.inicio, cierre: event.cierre, modalidad: event.modalidad,
         titulo: event.titulo + ' · ' + item.titulo, eventos: [event], ejercicio: item
       })));
+      const calendarYears = new Set([today().slice(0, 4)]);
+      for (const item of [...items, ...sessions]) {
+        const date = item.inicio || item.cierre;
+        if (date) calendarYears.add(date.slice(0, 4));
+      }
+      catalogs.anio = new Map([...calendarYears].sort().reverse().map(year => [year, year]));
+      catalogs.mes = new Map(Array.from({ length: 12 }, (_, i) => [
+        String(i + 1).padStart(2, '0'), new Intl.DateTimeFormat('es-CO', { month: 'long' }).format(new Date(2020, i, 1))
+      ]));
+
+      function chips() {
+        const group = find('.mp-chips');
+        group.replaceChildren();
+        for (const [key, name] of Object.entries(filterNames)) {
+          if (!params.get(key)) continue;
+          const value = params.get(key);
+          const label = (key === 'ambito' ? labels[value] : catalogs[key]?.get(value)) || value;
+          const remove = node('button', name + ' · ' + label + ' ×');
+          remove.type = 'button';
+          remove.setAttribute('aria-label', 'Quitar filtro ' + name + ' ' + label);
+          remove.addEventListener('click', () => {
+            if (key === 'q') search.value = '';
+            change(key, '');
+            (group.firstElementChild || search).focus();
+          });
+          group.append(remove);
+        }
+      }
+
       let params;
       let timer;
       let transition;
@@ -1784,10 +3271,23 @@
         const scope = params.get('ambito');
         if (!Object.hasOwn(labels, scope)) params.delete('ambito');
         catalogs.area = options(data.dependencias.filter(row => !params.has('ambito') || row.ambito === scope));
+        const calendar = params.get('vista') === 'calendario';
+        find('.mp-agenda').hidden = !calendar;
+        if (!calendar) dateKeys.forEach(key => params.delete(key));
+        if (!catalogs.area.has(params.get('area'))) params.delete('area');
+        catalogs.centro = options(data.centrosZonales.filter(row => row.dependencia === params.get('area')));
+        find('[data-center]').hidden = !catalogs.centro.size;
+        find('[data-area-label]').textContent = params.get('ambito') === 'regional' ? 'Regional'
+          : params.get('ambito') === 'misional' ? 'Área misional' : 'Dependencia';
         for (const field of fields) {
           const key = field.dataset.key;
           if (key === 'q') {
             field.value = (params.get(key) || '').slice(0, 150);
+            continue;
+          }
+          if (field.type === 'date') {
+            field.value = params.get(key) || '';
+            if (!field.value) params.delete(key);
             continue;
           }
           const choices = catalogs[key];
@@ -1796,9 +3296,7 @@
           for (const [id, name] of choices) field.add(new Option(name, id));
           field.value = params.get(key) || '';
         }
-        const applied = Object.keys(catalogs).filter(key => params.has(key)).length;
-        filters.textContent = applied ? 'Filtros (' + applied + ')' : 'Filtros';
-        const calendar = params.get('vista') === 'calendario';
+        chips();
         for (const button of root.querySelectorAll('[data-scope], [data-view]')) {
           const active = button.hasAttribute('data-scope')
             ? button.dataset.scope === (params.get('ambito') || '')
@@ -1813,8 +3311,15 @@
         const byEvent = tab === 'eventos' && calendar;
         const matches = (byEvent ? sessions : items).filter(item => {
           item.temporal = status(item, now);
+          if (calendar) {
+            const day = (item.inicio || item.cierre || '').slice(0, 10);
+            if (!day || (params.has('anio') && day.slice(0, 4) !== params.get('anio')) ||
+                (params.has('mes') && day.slice(5, 7) !== params.get('mes')) ||
+                (params.has('desde') && day < params.get('desde')) ||
+                (params.has('hasta') && day > params.get('hasta'))) return false;
+          }
           return (tab === 'todos' || item[tab]?.length) && item.index.includes(query) &&
-            (!calendar || item.inicio || item.cierre) &&
+            (!params.has('centro') || item.centroZonal === params.get('centro')) &&
             (!params.has('seccion') || item.secciones?.includes(params.get('seccion'))) &&
             (!params.has('area') || item.dependencia === params.get('area')) &&
             (!params.has('ambito') || item.ambito === params.get('ambito')) &&
@@ -1848,11 +3353,16 @@
             if (previous !== group) list.append(node('h2', group, 'mp-month'));
             previous = group;
           }
-          list.append(card(item, calendar, tab, now));
+          const entry = card(item, calendar, tab, now);
+          list.append(entry);
+          if (added) animate(entry, [{ opacity: .3, transform: 'translateY(4px)' }, { opacity: 1, transform: 'none' }]);
         }
         if (!matches.length) {
           let message = 'Prueba con otros filtros o limpia la búsqueda.';
           if (calendar) message = 'Sin actividades con fecha para esta selección. Consulta también el listado.';
+          if (params.has('desde') && params.has('hasta') && params.get('desde') > params.get('hasta')) {
+            message = 'La fecha inicial debe ser anterior o igual a la final.';
+          }
           if (!items.length) message = 'Aún no hay espacios publicados. Vuelve a consultar esta página más adelante.';
           list.append(node('p', message, 'mp-empty'));
         }
@@ -1866,25 +3376,40 @@
         if (origin && (key === 'seccion' || key === 'clear')) next.set('origen', originId);
         const set = (name, text) => text ? next.set(name, text) : next.delete(name);
         if (key === 'clear') {
-          for (const name of ['ambito', 'q', ...Object.keys(catalogs)]) next.delete(name);
+          for (const name of Object.keys(filterNames)) next.delete(name);
         } else {
           set('q', search.value.trim());
           if (key === 'ambito') next.delete('area');
-          if (key) set(key, value);
+          if (key === 'ambito' || key === 'area') next.delete('centro');
+          if (key === 'vista' && value === 'lista') dateKeys.forEach(name => next.delete(name));
+          if (key === 'periodo') {
+            dateKeys.forEach(name => next.delete(name));
+            next.delete('estado');
+            if (value === 'actual') {
+              next.set('anio', today().slice(0, 4));
+              next.set('mes', today().slice(5, 7));
+            } else if (value !== 'limpiar') next.set('estado', value);
+          } else if (key) set(key, value);
         }
         const append = key === 'pagina' && search.value.trim() === (params.get('q') || '');
         if (!append) next.delete('pagina');
         if (url.href !== location.href) history.pushState(history.state, '', url);
         render(append);
+        if (!append) animate(count, [{ backgroundColor: '#b8e0b2' }, { backgroundColor: 'transparent' }]);
       }
 
       render();
       find('.mp-panel').hidden = false;
       find('.mp-tabs').hidden = false;
+      for (const button of root.querySelectorAll('[data-period]')) {
+        button.addEventListener('click', () => change('periodo', button.dataset.period));
+      }
       filters.addEventListener('click', () => {
         const panel = find('#mp-filtros');
-        panel.hidden = !panel.hidden;
-        filters.setAttribute('aria-expanded', String(!panel.hidden));
+        const expand = filters.getAttribute('aria-expanded') !== 'true';
+        filters.setAttribute('aria-expanded', String(expand));
+        panel.hidden = false;
+        disclose(panel, expand, () => { panel.hidden = !expand; });
       });
       tabs.forEach((button, index) => {
         button.addEventListener('click', () => change('consulta', button.dataset.tab === 'todos' ? '' : button.dataset.tab));

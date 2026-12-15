@@ -8,7 +8,7 @@ import unittest
 
 from jsonschema.exceptions import ValidationError
 from herramientas.fragmento import Block, DATA, HTML, project, validate
-from herramientas.demo import DEMO
+from herramientas.demo import DEMO, DRUPAL
 
 
 class Portal(unittest.TestCase):
@@ -16,6 +16,7 @@ class Portal(unittest.TestCase):
         self.source = HTML.read_text(encoding="utf-8")
         self.data = json.loads(DATA.read_text(encoding="utf-8"))
         self.data["dependencias"] = [{"id": "demo", "nombre": "Prueba ficticia", "ambito": "regional"}]
+        self.data["centrosZonales"] = [{"id": "zona", "nombre": "Centro de prueba", "dependencia": "demo"}]
         self.data["tipos"] = [{"id": "test", "nombre": "Prueba"}]
         self.data["ejercicios"] = [
             {"id": f"test-{i}", "titulo": f"Ejercicio ficticio {i}",
@@ -27,7 +28,7 @@ class Portal(unittest.TestCase):
         ]
         self.row = self.data["ejercicios"][0]
         self.row.update(titulo="Diálogo ficticio", dependencia="demo", ambito="regional",
-                        seccionPrincipal="6.2.3", seccionesRelacionadas=["6.2.6"], canales=["Web"],
+                        seccionPrincipal="6.2.3", seccionesRelacionadas=["6.2.6"], canales=["Web"], centroZonal="zona",
                         descripcion="</script><img src=x onerror=alert(1)>",
                         documentos=[{"titulo": "Prueba", "url": "https://example.org/"}])
         self.data["ejercicios"][1]["cierre"] = "2099-01-01T10:00:00-05:00"
@@ -40,6 +41,9 @@ class Portal(unittest.TestCase):
 
     def test_demo(self):
         demo = DEMO.read_text(encoding="utf-8")
+        drupal = DRUPAL.read_text(encoding="utf-8")
+        self.assertIn(drupal, demo)
+        self.assertNotRegex(drupal, r"<(?:html|head|body)\b")
         data = Block(demo).read()
         self.assertIn(Block(self.source).replace(data), demo)
         self.assertEqual(Block(self.source).read(), json.loads(DATA.read_text(encoding="utf-8")))
@@ -83,7 +87,7 @@ class Portal(unittest.TestCase):
             file = Path(folder) / "prueba.html"
             checks = Path(__file__).with_name("portal.js").read_text(encoding="utf-8")
             file.write_text('<!doctype html><html lang="es"><meta charset="utf-8"><title>Pruebas</title>'
-                            '<body><script>const start = performance.now()</script>' +
+                            '<body><h1>Título de Drupal</h1><script>const start = performance.now()</script>' +
                             Block(self.source).replace(self.data) + '<script>' + checks + '</script></body></html>',
                             encoding="utf-8")
             result = subprocess.run([chrome, "--headless", "--disable-background-networking",

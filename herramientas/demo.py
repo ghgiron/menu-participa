@@ -6,6 +6,7 @@ from zoneinfo import ZoneInfo
 from herramientas.fragmento import Block, DATA, HTML
 
 DEMO = HTML.with_name("demo-espacios-participacion.html")
+DRUPAL = HTML.with_name("demo-drupal.html")
 TITLES = [
     "Entornos seguros para la niñez",
     "Prioridades para los espacios de juego",
@@ -33,7 +34,7 @@ TITLES = [
     "Observatorio ciudadano de accesibilidad",
 ]
 DESCRIPTIONS = [
-    "Identifica con tu comunidad los obstáculos que afectan a niñas, niños y adolescentes.",
+    "Identifica con tu comunidad los obstáculos que afectan a la niñez y adolescencia.",
     "Elige qué propuestas deberían recibir prioridad en el próximo plan de trabajo.",
     "Comparte tu experiencia y sugiere cambios para mejorar la atención a las familias.",
     "Crea propuestas en equipo con otras personas de tu comunidad.",
@@ -46,10 +47,10 @@ def sample(today):
     data = json.loads(DATA.read_text(encoding="utf-8"))
     areas = [
         ("juego", "Área de Juego", "misional"), ("cuidado", "Área de Cuidado", "misional"),
-        ("rio", "Regional Río Claro", "regional"), ("valle", "Regional Valle Azul", "regional"),
+        ("rio", "Regional Río Claro", "regional"), ("demo-valle", "Regional Valle Azul", "regional"),
     ]
-    data["dependencias"] = [dict(id=key, nombre=name, ambito=scope) for key, name, scope in areas]
-    data["centrosZonales"] = [dict(id="bosque", nombre="Centro Zonal Bosque", dependencia="rio")]
+    data["dependencias"] = [dict(id=key, nombre=name + " (demo)", ambito=scope) for key, name, scope in areas] + data["dependencias"]
+    data["centrosZonales"].append(dict(id="bosque", nombre="Centro Zonal Bosque (demo)", dependencia="rio"))
     data["tipos"] = [dict(id="taller", nombre="Taller"), dict(id="consulta", nombre="Consulta"),
                      dict(id="dialogo", nombre="Diálogo")]
     rows = []
@@ -113,6 +114,8 @@ def sample(today):
 if __name__ == "__main__":
     today = datetime.now(ZoneInfo("America/Bogota")).replace(hour=9, minute=0, second=0, microsecond=0)
     fragment = Block(HTML.read_text(encoding="utf-8")).replace(sample(today))
+    fragment = '<p lang="es" style="text-align:center;color:#704900;font:14px system-ui">Demostración · Ejercicios y enlaces ficticios</p>\n' + fragment
+    DRUPAL.write_text(fragment, encoding="utf-8")
     DEMO.write_text("""<!doctype html>
 <html lang="es">
 <head>
@@ -121,8 +124,4 @@ if __name__ == "__main__":
   <title>Demostración · Espacios de participación</title>
 </head>
 <body style="margin:0">
-  <header style="max-width:1176px;margin:auto;padding:20px 12px 0;font-family:Montserrat,system-ui,sans-serif">
-    <p style="margin:0;color:#704900;font-size:14px">Demostración · Datos y enlaces ficticios</p>
-    <h1 style="margin:8px 0 0;color:#003366;font-size:clamp(26px,4vw,38px);line-height:1.2">Espacios de participación</h1>
-  </header>
 """ + fragment + "</body>\n</html>\n", encoding="utf-8")

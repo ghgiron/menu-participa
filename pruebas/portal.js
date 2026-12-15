@@ -23,11 +23,14 @@ function navigate(direction) {
 
 async function run() {
   const elapsed = performance.now() - start;
+  check(get('h1').hidden, 'Título principal externo');
   check(elapsed < 1500, 'Tiempo de carga con 500 ejercicios');
   check(all('article').length === 1 && get('article').innerText.includes('Diálogo'), 'Contexto inicial');
   check(!get('img') && get('article').textContent.includes('<\/script>'), 'Texto escapado');
   check(all('label').every(label => label.control), 'Controles etiquetados');
   check(get('[role=status]').textContent === '1 espacio', 'Anuncio de resultados');
+  check(get('.mp-info').hidden, 'Tarjeta compacta');
+  get('.mp-bottom button').click();
   get('summary').click();
   check(get('details').open && get('details a').protocol === 'https:', 'Acordeón y enlace');
   check(get('.mp-context').textContent.includes('Consulta ciudadana'), 'Sección de origen');
@@ -44,6 +47,22 @@ async function run() {
   check(all('article').length === 16 && document.activeElement === all('article')[8].querySelector('h2'), 'Foco y paginación');
   get('[data-view=calendario]').click();
   check(get('.mp-month') && get('[role=status]').textContent.includes('499'), 'Calendario');
+  select('anio', '2098');
+  check(all('article').length === 1, 'Año de actividad distinto de vigencia');
+  select('mes', '02');
+  check(get('.mp-empty'), 'Mes sin actividades');
+  get('[data-period=limpiar]').click();
+  select('desde', '2098-01-01');
+  select('hasta', '2098-01-01');
+  check(all('article').length === 1, 'Extremos inclusivos');
+  get('[data-period=finalizado]').click();
+  check(get('.mp-state').textContent === 'Finalizado', 'Histórico');
+  get('[data-period=limpiar]').click();
+  select('area', 'demo');
+  select('centro', 'zona');
+  check(all('article').length === 1, 'Centro dependiente');
+  get('.mp-chips button').click();
+  check(!location.search.includes('centro='), 'Quitar dependencia elimina su centro');
   select('seccion', '6.2.6');
   select('area', 'demo');
   select('tipo', 'test');
@@ -59,10 +78,10 @@ async function run() {
   await navigate('forward');
   check(get('.mp-empty'), 'Adelante');
   get('[data-action=clear]').click();
-  for (const width of [320, 640, 1024]) {
+  for (const width of [320, 375, 390, 768, 1024, 1440]) {
     root.style.width = width + 'px';
     check(root.scrollWidth <= root.clientWidth, 'Reflujo ' + width);
-    check(all('button,input,select,summary').every(el => el.offsetHeight >= 44), 'Tamaño de controles');
+    check(all('button,input,select,summary').filter(el => el.getClientRects().length).every(el => el.offsetHeight >= 44), 'Tamaño de controles');
   }
   output.textContent = 'Carga y primera representación de 500 registros en ' + Math.round(elapsed) + ' ms';
   document.body.dataset.test = 'ok';

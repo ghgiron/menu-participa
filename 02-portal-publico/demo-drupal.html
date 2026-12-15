@@ -1,0 +1,3450 @@
+<p lang="es" style="text-align:center;color:#704900;font:14px system-ui">Demostración · Ejercicios y enlaces ficticios</p>
+<style>
+.icbf-espacios-participacion-wrapper {
+  box-sizing: border-box;
+  display: block;
+  container: espacios / inline-size;
+  max-width: 1200px;
+  margin: 0 auto !important;
+  padding: 16px 12px 36px;
+  color: #1a202c;
+  background: white;
+  font: 1rem/1.55 Montserrat, system-ui, sans-serif;
+  overflow-wrap: anywhere;
+}
+.icbf-espacios-participacion-wrapper *, .icbf-espacios-participacion-wrapper *::before { box-sizing: border-box; }
+.icbf-espacios-participacion-wrapper [hidden] { display: none !important; }
+.icbf-espacios-participacion-wrapper :is(h1,h2,h3,p,ul) { margin: 0; font-family: inherit !important; color: inherit; }
+.icbf-espacios-participacion-wrapper :is(h1,h2,h3) { color: #003366; font-weight: 750; line-height: 1.2; }
+.icbf-espacios-participacion-wrapper h2 { font-size: 1.35rem; }
+.icbf-espacios-participacion-wrapper :is(button,a,input,select,summary) {
+  min-height: 44px;
+  min-width: 44px;
+  max-width: 100%;
+  font: inherit !important;
+}
+.icbf-espacios-participacion-wrapper :focus-visible { outline: 3px solid #003366 !important; outline-offset: 3px; box-shadow: 0 0 0 3px white; }
+.icbf-espacios-participacion-wrapper a { display: inline-flex; align-items: center; gap: .55rem; color: #0056b3; text-decoration: underline; }
+.icbf-espacios-participacion-wrapper .mp-actions { display: flex; flex-wrap: wrap; align-items: center; gap: .65rem; }
+.icbf-espacios-participacion-wrapper :is(button,.mp-cta) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: .5rem;
+  padding: .55rem 1rem;
+  border-radius: 8px;
+  border: 1px solid #004884;
+  background: white;
+  color: #004884;
+  text-decoration: none;
+  font-weight: 700 !important;
+  cursor: pointer;
+}
+.icbf-espacios-participacion-wrapper :is(button[aria-pressed=true],.mp-cta) { color: white; background: #004884; }
+.icbf-espacios-participacion-wrapper button[aria-pressed=true] { text-decoration: underline; text-underline-offset: .22em; }
+.icbf-espacios-participacion-wrapper input::placeholder { color: #475569; opacity: 1; }
+.icbf-espacios-participacion-wrapper :is(.mp-primary,.mp-cta:first-of-type) { color: white; background: #1f6b24; border-color: #1f6b24; }
+.icbf-espacios-participacion-wrapper :is(button,.mp-cta):hover { background: #003366; color: white; text-decoration: underline; }
+.icbf-espacios-participacion-wrapper .mp-panel {
+  display: grid;
+  gap: .85rem;
+  padding: 1.15rem;
+  background: #f4f7f9;
+  border: 1px solid #dce4ec;
+  border-radius: 14px;
+  box-shadow: 0 3px 10px #0033660d;
+}
+.icbf-espacios-participacion-wrapper .mp-fields { display: grid; gap: .9rem; grid-template-columns: minmax(0,1fr); }
+.icbf-espacios-participacion-wrapper label { display: grid; gap: .3rem; margin: 0; min-width: 0; color: #003366; font-weight: 700; }
+.icbf-espacios-participacion-wrapper :is(input,select) { width: 100%; min-width: 0; margin: 0; padding: .55rem; background: white; color: #1a202c; border: 1px solid #65798b; border-radius: 8px; font-weight: 400 !important; }
+.icbf-espacios-participacion-wrapper .mp-tools { justify-content: space-between; margin: 1.6rem 0 1rem; }
+.icbf-espacios-participacion-wrapper .mp-count { color: #003366; font-size: 1.2rem; font-weight: 700; }
+.icbf-espacios-participacion-wrapper .mp-empty { text-align: center; background: #e8f1f8; color: #003366; padding: 2.2rem 1rem; border-radius: 14px; }
+.icbf-espacios-participacion-wrapper .mp-items { display: grid; gap: 1rem; margin-bottom: 1rem; }
+.icbf-espacios-participacion-wrapper article { display: grid; gap: .7rem; min-width: 0; padding: 1.25rem; border-radius: 14px; border: 1px solid #dce4ec; box-shadow: 0 2px 6px #0f172a0f; }
+.icbf-espacios-participacion-wrapper article h3 { font-size: 1.18rem; }
+.icbf-espacios-participacion-wrapper .mp-state { justify-self: start; color: #1e5618; background: #eaf6e8; border-radius: 8px; padding: .25rem .6rem; font-weight: 700; }
+.icbf-espacios-participacion-wrapper .mp-meta { color: #334155; }
+.icbf-espacios-participacion-wrapper summary { cursor: pointer; color: #004884; font-weight: 700 !important; padding: .6rem 0; }
+.icbf-espacios-participacion-wrapper details { border-top: 1px solid #dce4ec; }
+.icbf-espacios-participacion-wrapper details p { margin-block: .35rem; }
+.icbf-espacios-participacion-wrapper details a { display: flex; }
+.icbf-espacios-participacion-wrapper .mp-month { color: #266b1f; margin-top: .7rem; border-bottom: 2px solid #b8e0b2; padding-bottom: .4rem; }
+.icbf-espacios-participacion-wrapper .mp-date { color: #004884; font-weight: 700; }
+.icbf-espacios-participacion-wrapper .mp-icon::before {
+  content: "";
+  flex: 0 0 1.15rem;
+  height: 1.15rem;
+  background: currentColor;
+  mask: var(--mp-icon) center / contain no-repeat;
+  -webkit-mask: var(--mp-icon) center / contain no-repeat;
+}
+.icbf-espacios-participacion-wrapper [data-view="calendario"] { --mp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Crect x='3' y='4' width='18' height='18' rx='2'/%3E%3Cpath d='M8 2v4M16 2v4M3 10h18'/%3E%3C/svg%3E"); }
+.icbf-espacios-participacion-wrapper [data-view="lista"] { --mp-icon: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' stroke='black' stroke-width='2' stroke-linecap='round'%3E%3Cpath d='M8 6h13M8 12h13M8 18h13M3 6h.01M3 12h.01M3 18h.01'/%3E%3C/svg%3E"); }
+@container espacios (min-width: 38rem) {
+  .icbf-espacios-participacion-wrapper .mp-fields { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}
+@container espacios (min-width: 60rem) {
+  .icbf-espacios-participacion-wrapper .mp-fields { grid-template-columns: repeat(5,minmax(0,1fr)); }
+}
+@supports not (container-type: inline-size) {
+  @media (min-width: 768px) {
+    .icbf-espacios-participacion-wrapper .mp-fields { grid-template-columns: repeat(auto-fit,minmax(min(100%,14rem),1fr)); }
+  }
+}
+@media (pointer: coarse) {
+  .icbf-espacios-participacion-wrapper :is(button,a,input,select,summary) { min-height: 48px; }
+}
+.icbf-espacios-participacion-wrapper .mp-heading { margin-bottom: 1.3rem; color: #334155; }
+.icbf-espacios-participacion-wrapper .mp-context { font-weight: 700; color: #266b1f; margin-top: .6rem; }
+.icbf-espacios-participacion-wrapper .mp-tabs { display: flex; flex-wrap: wrap; border-bottom: 1px solid #c3d2de; margin-bottom: 1rem; }
+.icbf-espacios-participacion-wrapper .mp-tabs button { flex: 1 1 48%; padding: .65rem .25rem; border: 0; border-bottom: 4px solid transparent; border-radius: 0; color: #42566a; }
+.icbf-espacios-participacion-wrapper .mp-tabs button[aria-selected=true] { color: #004884; border-bottom-color: #266b1f; background: #f1f7fc; }
+.icbf-espacios-participacion-wrapper .mp-tabs button:hover { background: #e8f1f8; color: #003366; }
+.icbf-espacios-participacion-wrapper .mp-searchbar { display: flex; flex-wrap: wrap; align-items: end; gap: .65rem; }
+.icbf-espacios-participacion-wrapper .mp-searchbar label { flex: 1 1 100%; }
+.icbf-espacios-participacion-wrapper .mp-panel .mp-scopes { gap: .35rem; }
+.icbf-espacios-participacion-wrapper .mp-scopes button { padding: .4rem .45rem; font-size: .9rem !important; border-color: transparent; }
+.icbf-espacios-participacion-wrapper .mp-scopes button[aria-pressed=false] { background: transparent; color: #004884; }
+.icbf-espacios-participacion-wrapper .mp-scopes button:hover { text-decoration: underline; }
+.icbf-espacios-participacion-wrapper .mp-panel .mp-clear { color: #004884; background: transparent; border: none; text-decoration: underline; padding: .35rem; }
+.icbf-espacios-participacion-wrapper .mp-tools { margin: 1.1rem 0; }
+.icbf-espacios-participacion-wrapper .mp-tools button { font-size: .94rem !important; padding: .5rem .8rem; }
+.icbf-espacios-participacion-wrapper .mp-items { align-items: start; }
+.icbf-espacios-participacion-wrapper .mp-month, .icbf-espacios-participacion-wrapper .mp-empty { grid-column: 1 / -1; }
+.icbf-espacios-participacion-wrapper .mp-items article { padding: clamp(1rem,2cqi,1.55rem); gap: .65rem; border-color: #ccdbe6; box-shadow: 0 3px 12px #0033660d; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-state { font-size: .86rem; border-radius: 2rem; padding: .25rem .75rem; }
+.icbf-espacios-participacion-wrapper .mp-state::before { content: ""; display: inline-block; width: .48rem; height: .48rem; border-radius: 50%; background: currentColor; margin-right: .45rem; vertical-align: .1rem; }
+.icbf-espacios-participacion-wrapper [data-status=proximo] { background: #fff1d1; color: #794800; }
+.icbf-espacios-participacion-wrapper [data-status=finalizado] { background: #e6ebf2; color: #394e66; }
+.icbf-espacios-participacion-wrapper [data-status=sin-fecha] { background: #f2eafb; color: #633786; }
+.icbf-espacios-participacion-wrapper .mp-meta { color: #42566a; font-size: .92rem; }
+.icbf-espacios-participacion-wrapper .mp-cardtop { justify-content: space-between; }
+.icbf-espacios-participacion-wrapper .mp-date { font-size: .93rem; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-section { color: #266b1f; font-size: .91rem; font-weight: 700; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-cta { justify-self: start; margin: .35rem 0; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-cta::after { content: "↗"; }
+.icbf-espacios-participacion-wrapper .mp-items summary { padding: .7rem 0; }
+.icbf-espacios-participacion-wrapper .mp-items details { font-size: .95rem; }
+.icbf-espacios-participacion-wrapper .mp-items details[open] { padding-bottom: .6rem; }
+.icbf-espacios-participacion-wrapper .mp-items details[open] summary { color: #266b1f; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-event { padding: .7rem; background: #f4f7f9; border-radius: 8px; margin-top: .45rem; }
+@container espacios (min-width: 40rem) {
+  .icbf-espacios-participacion-wrapper .mp-tabs button { flex: 0 1 auto; padding-inline: 1.5rem; }
+  .icbf-espacios-participacion-wrapper .mp-searchbar label { flex: 1 1 15rem; }
+}
+@container espacios (min-width: 52rem) {
+  .icbf-espacios-participacion-wrapper .mp-items { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .icbf-espacios-participacion-wrapper .mp-searchbar label { flex-basis: 18rem; }
+}
+.icbf-espacios-participacion-wrapper .mp-heading { max-width: 880px; text-align: center; margin: .5rem auto 1.4rem; }
+.icbf-espacios-participacion-wrapper .mp-heading h1 { font-size: clamp(22px, 4cqi, 30px); color: #004884; margin: 0 0 .65rem; }
+.icbf-espacios-participacion-wrapper .mp-heading::after { content: ""; display: block; width: 54px; height: 4px; background: #266b1f; margin: 1rem auto 0; border-radius: 8px; }
+.icbf-espacios-participacion-wrapper .mp-tabs { justify-content: center; }
+.icbf-espacios-participacion-wrapper .mp-panel { padding: 14px; gap: .65rem; }
+.icbf-espacios-participacion-wrapper .mp-primary-fields { display: grid; align-items: end; gap: .75rem; grid-template-columns: minmax(0,1fr); }
+.icbf-espacios-participacion-wrapper .mp-primary-fields label, .icbf-espacios-participacion-wrapper .mp-fields label { font-size: .93rem; }
+.icbf-espacios-participacion-wrapper .mp-searchbar { justify-content: space-between; }
+.icbf-espacios-participacion-wrapper .mp-scopes { gap: .2rem; }
+.icbf-espacios-participacion-wrapper .mp-searchbar button { font-size: .91rem !important; padding-inline: .55rem; }
+.icbf-espacios-participacion-wrapper .mp-chips:empty { display: none; }
+.icbf-espacios-participacion-wrapper .mp-chips button { background: #e8f1f8; border: 1px solid #9cbad4; border-radius: 20px; font-size: .9rem !important; text-align: left; }
+.icbf-espacios-participacion-wrapper .mp-chips button:hover { color: white; background: #004884; }
+.icbf-espacios-participacion-wrapper .mp-fields { grid-template-columns: repeat(auto-fit,minmax(min(100%,12rem),1fr)); }
+.icbf-espacios-participacion-wrapper .mp-agenda { margin: 0 0 1rem; }
+.icbf-espacios-participacion-wrapper .mp-tools .mp-actions { gap: .35rem; }
+.icbf-espacios-participacion-wrapper .mp-items article { padding: 1rem 1.15rem .75rem; gap: .45rem; }
+.icbf-espacios-participacion-wrapper .mp-items :is(h2,h3) { font-size: clamp(1.05rem, 2cqi, 1.2rem); color: #004884; line-height: 1.3; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-section { color: #42566a; font-weight: 500; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-meta { color: #334155; font-size: .88rem; font-weight: 600; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-date { color: #334155; font-size: .9rem; font-weight: 500; }
+.icbf-espacios-participacion-wrapper .mp-cardtop { gap: .3rem; }
+.icbf-espacios-participacion-wrapper .mp-cardtop .mp-meta { flex: 1 1 10rem; }
+.icbf-espacios-participacion-wrapper .mp-bottom { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: .35rem; }
+.icbf-espacios-participacion-wrapper .mp-bottom button { font-size: .92rem !important; padding: .4rem .75rem; }
+.icbf-espacios-participacion-wrapper :is([aria-expanded],summary)::after { content: ""; display: inline-block; width: .48rem; height: .48rem; margin: 0 .28rem .18rem .35rem; transform: rotate(45deg); border-right: 2px solid; border-bottom: 2px solid; }
+.icbf-espacios-participacion-wrapper :is([aria-expanded=true],details[open] > summary)::after { transform: rotate(225deg); margin-bottom: -.12rem; }
+.icbf-espacios-participacion-wrapper summary { list-style: none; }
+.icbf-espacios-participacion-wrapper summary::-webkit-details-marker { display: none; }
+.icbf-espacios-participacion-wrapper .mp-info > p { margin: .45rem 0 .85rem; }
+.icbf-espacios-participacion-wrapper .mp-cardtop .mp-state { font-size: .82rem; }
+.icbf-espacios-participacion-wrapper .mp-items .mp-cta { margin-bottom: .8rem; }
+.icbf-espacios-participacion-wrapper [data-action=more] { display: flex; margin: 1rem auto; }
+@container espacios (min-width: 20rem) and (max-width: 34.99rem) {
+  .icbf-espacios-participacion-wrapper .mp-primary-fields { grid-template-columns: minmax(0,1fr) 7.5rem; }
+  .icbf-espacios-participacion-wrapper .mp-primary-fields :is(label:first-child,[data-center]) { grid-column: 1 / -1; }
+}
+@container espacios (min-width: 35rem) {
+  .icbf-espacios-participacion-wrapper .mp-primary-fields { grid-template-columns: 1fr minmax(0,1fr) 8rem; }
+  .icbf-espacios-participacion-wrapper .mp-primary-fields label:last-of-type { grid-column: 1 / -1; }
+}
+@container espacios (min-width: 60rem) {
+  .icbf-espacios-participacion-wrapper .mp-primary-fields:has([data-center]:not([hidden])) { grid-template-columns: 1fr 1fr 8rem 1fr; }
+  .icbf-espacios-participacion-wrapper .mp-primary-fields label:last-of-type { grid-column: auto; }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .icbf-espacios-participacion-wrapper :is(article,h2,h3,button,a,summary), .icbf-espacios-participacion-wrapper :is(summary,[aria-expanded])::after {
+    transition: transform 180ms ease, color 180ms ease, border-color 180ms ease, box-shadow 180ms ease, background-color 180ms ease;
+  }
+  .icbf-espacios-participacion-wrapper article:focus-within { border-color: #759abc; }
+}
+@media (hover: hover) and (prefers-reduced-motion: no-preference) {
+  .icbf-espacios-participacion-wrapper .mp-items article:hover { transform: translateY(-2px); border-color: #8cb4d5; box-shadow: 0 6px 18px #0033661a; }
+  .icbf-espacios-participacion-wrapper article:hover :is(h2,h3) { color: #266b1f; }
+}
+</style>
+<section class="icbf-espacios-participacion-wrapper" lang="es" aria-label="Consulta de espacios de participación">
+  <div class="mp-heading">
+    <h1 hidden>Espacios de participación</h1>
+    <p>Explora las actividades del ICBF, aporta ideas para la niñez y adolescencia y consulta los resultados.</p>
+    <p class="mp-context" hidden></p>
+  </div>
+  <div class="mp-tabs" role="tablist" aria-label="Contenido" hidden>
+    <button type="button" id="mp-tab-0" role="tab" aria-controls="mp-consulta" data-tab="todos">Todos</button>
+    <button type="button" id="mp-tab-1" role="tab" aria-controls="mp-consulta" data-tab="eventos">Eventos</button>
+    <button type="button" id="mp-tab-2" role="tab" aria-controls="mp-consulta" data-tab="publicaciones">Publicaciones</button>
+    <button type="button" id="mp-tab-3" role="tab" aria-controls="mp-consulta" data-tab="resultados">Resultados</button>
+  </div>
+  <div id="mp-consulta" role="tabpanel">
+  <div class="mp-panel" role="search" aria-label="Buscar espacios" hidden>
+    <div class="mp-primary-fields">
+      <label>Palabra clave<input type="search" data-key="q" maxlength="150" placeholder="Título, tema o lugar"></label>
+      <label><span data-area-label>Dependencia</span><select data-key="area"></select></label>
+      <label>Vigencia<select data-key="vigencia"></select></label>
+      <label data-center hidden>Centro zonal<select data-key="centro"></select></label>
+    </div>
+    <div class="mp-searchbar">
+      <div class="mp-actions mp-scopes" role="group" aria-label="Ámbito">
+        <button type="button" data-scope="">Todos</button>
+        <button type="button" data-scope="misional">Áreas misionales</button>
+        <button type="button" data-scope="regional">Regionales</button>
+      </div>
+      <div class="mp-actions">
+        <button type="button" class="mp-primary" data-action="search">Buscar</button>
+        <button type="button" data-action="filters" aria-expanded="false" aria-controls="mp-filtros">Más filtros</button>
+        <button type="button" class="mp-clear" data-action="clear">Limpiar</button>
+      </div>
+    </div>
+    <div class="mp-fields" id="mp-filtros" hidden>
+      <label>Sección<select data-key="seccion"></select></label>
+      <label>Tipo de contenido<select data-key="tipo"></select></label>
+      <label>Estado<select data-key="estado"></select></label>
+    </div>
+  </div>
+  <div class="mp-actions mp-chips" aria-label="Filtros activos" role="group"></div>
+  <div class="mp-actions mp-tools">
+    <p class="mp-count" role="status" aria-atomic="true">Activa JavaScript para consultar los espacios.</p>
+    <div class="mp-actions" role="group" aria-label="Vista de resultados" hidden>
+      <button type="button" class="mp-icon" data-view="lista">Listado</button>
+      <button type="button" class="mp-icon" data-view="calendario">Calendario</button>
+    </div>
+  </div>
+  <div class="mp-panel mp-agenda" hidden>
+    <div class="mp-fields">
+      <label>Año calendario<select data-key="anio"></select></label>
+      <label>Mes<select data-key="mes"></select></label>
+      <label>Desde<input type="date" data-key="desde"></label>
+      <label>Hasta<input type="date" data-key="hasta"></label>
+    </div>
+    <div class="mp-actions">
+      <button type="button" data-period="actual">Este mes</button>
+      <button type="button" data-period="proximo">Próximas actividades</button>
+      <button type="button" data-period="finalizado">Histórico</button>
+      <button type="button" data-period="limpiar">Limpiar rango</button>
+    </div>
+  </div>
+  <div class="mp-items"></div>
+  <button type="button" data-action="more" hidden>Mostrar más</button>
+
+  </div>
+  <!-- PARTICIPA_DATA_START -->
+  <script type="application/json" id="participa-data">
+{
+  "version": "0.2.0",
+  "secciones": [
+    {
+      "id": "6.2.1",
+      "nombre": "Diagnóstico e identificación de problemas"
+    },
+    {
+      "id": "6.2.2",
+      "nombre": "Planeación y presupuesto participativo"
+    },
+    {
+      "id": "6.2.3",
+      "nombre": "Consulta ciudadana"
+    },
+    {
+      "id": "6.2.4",
+      "nombre": "Colaboración e innovación abierta"
+    },
+    {
+      "id": "6.2.5",
+      "nombre": "Rendición de cuentas"
+    },
+    {
+      "id": "6.2.6",
+      "nombre": "Control social"
+    }
+  ],
+  "dependencias": [
+    {
+      "id": "juego",
+      "nombre": "Área de Juego (demo)",
+      "ambito": "misional"
+    },
+    {
+      "id": "cuidado",
+      "nombre": "Área de Cuidado (demo)",
+      "ambito": "misional"
+    },
+    {
+      "id": "rio",
+      "nombre": "Regional Río Claro (demo)",
+      "ambito": "regional"
+    },
+    {
+      "id": "demo-valle",
+      "nombre": "Regional Valle Azul (demo)",
+      "ambito": "regional"
+    },
+    {
+      "id": "primera-infancia",
+      "nombre": "Dirección de Primera Infancia",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-atencion-integral-institucional",
+      "nombre": "Subdirección de Atención Integral Institucional",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-atencion-integral-familiar-comunitaria",
+      "nombre": "Subdirección de Atención Integral Familiar Comunitaria",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-atencion-integral-propia-e-intercultural",
+      "nombre": "Subdirección de Atención Integral Propia e Intercultural",
+      "ambito": "misional"
+    },
+    {
+      "id": "infancias-adolescencias",
+      "nombre": "Dirección de Infancias y Adolescencias",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-atencion-integral-a-ninos-ninas-y-adolescentes",
+      "nombre": "Subdirección de Atención Integral a Niños, Niñas y Adolescentes",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-prevencion-integral-de-vulneraciones-a-ninos-ninas-y-adolescentes",
+      "nombre": "Subdirección de Prevención Integral de Vulneraciones a Niños, Niñas y Adolescentes",
+      "ambito": "misional"
+    },
+    {
+      "id": "familias-comunidades-pueblos",
+      "nombre": "Dirección de Familias, Comunidades y Pueblos",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-familias-y-comunidades",
+      "nombre": "Subdirección de Familias y Comunidades",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-pueblos-etnicos-y-campesinos",
+      "nombre": "Subdirección de Pueblos Étnicos y Campesinos",
+      "ambito": "misional"
+    },
+    {
+      "id": "nutricion",
+      "nombre": "Dirección de Nutrición",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-gestion-estrategica-para-el-derecho-humano-a-la-alimentacion",
+      "nombre": "Subdirección de Gestión Estratégica para el Derecho Humano a la Alimentación",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-atencion-en-alimentacion-y-nutricion",
+      "nombre": "Subdirección de Atención en Alimentación y Nutrición",
+      "ambito": "misional"
+    },
+    {
+      "id": "proteccion-especial",
+      "nombre": "Dirección de Protección Especial",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-restablecimiento-de-derechos",
+      "nombre": "Subdirección de Restablecimiento de Derechos",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-responsabilidad-penal",
+      "nombre": "Subdirección de Responsabilidad Penal",
+      "ambito": "misional"
+    },
+    {
+      "id": "sub-adopciones",
+      "nombre": "Subdirección de Adopciones",
+      "ambito": "misional"
+    },
+    {
+      "id": "amazonas",
+      "nombre": "Dirección Regional Amazonas",
+      "ambito": "regional"
+    },
+    {
+      "id": "antioquia",
+      "nombre": "Dirección Regional Antioquia",
+      "ambito": "regional"
+    },
+    {
+      "id": "arauca",
+      "nombre": "Dirección Regional Arauca",
+      "ambito": "regional"
+    },
+    {
+      "id": "atlantico",
+      "nombre": "Dirección Regional Atlántico",
+      "ambito": "regional"
+    },
+    {
+      "id": "bogota",
+      "nombre": "Dirección Regional Bogotá",
+      "ambito": "regional"
+    },
+    {
+      "id": "bolivar",
+      "nombre": "Dirección Regional Bolívar",
+      "ambito": "regional"
+    },
+    {
+      "id": "boyaca",
+      "nombre": "Dirección Regional Boyacá",
+      "ambito": "regional"
+    },
+    {
+      "id": "caldas",
+      "nombre": "Dirección Regional Caldas",
+      "ambito": "regional"
+    },
+    {
+      "id": "caqueta",
+      "nombre": "Dirección Regional Caquetá",
+      "ambito": "regional"
+    },
+    {
+      "id": "casanare",
+      "nombre": "Dirección Regional Casanare",
+      "ambito": "regional"
+    },
+    {
+      "id": "cauca",
+      "nombre": "Dirección Regional Cauca",
+      "ambito": "regional"
+    },
+    {
+      "id": "cesar",
+      "nombre": "Dirección Regional Cesar",
+      "ambito": "regional"
+    },
+    {
+      "id": "choco",
+      "nombre": "Dirección Regional Chocó",
+      "ambito": "regional"
+    },
+    {
+      "id": "cordoba",
+      "nombre": "Dirección Regional Córdoba",
+      "ambito": "regional"
+    },
+    {
+      "id": "cundinamarca",
+      "nombre": "Dirección Regional Cundinamarca",
+      "ambito": "regional"
+    },
+    {
+      "id": "guainia",
+      "nombre": "Dirección Regional Guainía",
+      "ambito": "regional"
+    },
+    {
+      "id": "guaviare",
+      "nombre": "Dirección Regional Guaviare",
+      "ambito": "regional"
+    },
+    {
+      "id": "huila",
+      "nombre": "Dirección Regional Huila",
+      "ambito": "regional"
+    },
+    {
+      "id": "la-guajira",
+      "nombre": "Dirección Regional La Guajira",
+      "ambito": "regional"
+    },
+    {
+      "id": "magdalena",
+      "nombre": "Dirección Regional Magdalena",
+      "ambito": "regional"
+    },
+    {
+      "id": "meta",
+      "nombre": "Dirección Regional Meta",
+      "ambito": "regional"
+    },
+    {
+      "id": "narino",
+      "nombre": "Dirección Regional Nariño",
+      "ambito": "regional"
+    },
+    {
+      "id": "norte-de-santander",
+      "nombre": "Dirección Regional Norte de Santander",
+      "ambito": "regional"
+    },
+    {
+      "id": "putumayo",
+      "nombre": "Dirección Regional Putumayo",
+      "ambito": "regional"
+    },
+    {
+      "id": "quindio",
+      "nombre": "Dirección Regional Quindío",
+      "ambito": "regional"
+    },
+    {
+      "id": "risaralda",
+      "nombre": "Dirección Regional Risaralda",
+      "ambito": "regional"
+    },
+    {
+      "id": "san-andres",
+      "nombre": "Dirección Regional San Andrés",
+      "ambito": "regional"
+    },
+    {
+      "id": "santander",
+      "nombre": "Dirección Regional Santander",
+      "ambito": "regional"
+    },
+    {
+      "id": "sucre",
+      "nombre": "Dirección Regional Sucre",
+      "ambito": "regional"
+    },
+    {
+      "id": "tolima",
+      "nombre": "Dirección Regional Tolima",
+      "ambito": "regional"
+    },
+    {
+      "id": "valle",
+      "nombre": "Dirección Regional Valle",
+      "ambito": "regional"
+    },
+    {
+      "id": "vaupes",
+      "nombre": "Dirección Regional Vaupés",
+      "ambito": "regional"
+    },
+    {
+      "id": "vichada",
+      "nombre": "Dirección Regional Vichada",
+      "ambito": "regional"
+    }
+  ],
+  "tipos": [
+    {
+      "id": "taller",
+      "nombre": "Taller"
+    },
+    {
+      "id": "consulta",
+      "nombre": "Consulta"
+    },
+    {
+      "id": "dialogo",
+      "nombre": "Diálogo"
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "demo-1",
+      "titulo": "Entornos seguros para la niñez",
+      "descripcion": "Identifica con tu comunidad los obstáculos que afectan a la niñez y adolescencia.",
+      "ambito": "misional",
+      "dependencia": "juego",
+      "seccionPrincipal": "6.2.1",
+      "tipo": "taller",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre entornos seguros para la niñez.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "pendiente",
+      "fechaPublicacion": "2026-11-15T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=1&recurso=guia"
+        }
+      ],
+      "seccionesRelacionadas": [
+        "6.2.3"
+      ],
+      "inicio": "2026-12-05T09:00:00-05:00",
+      "cierre": "2027-01-04T09:00:00-05:00",
+      "modalidad": "Virtual",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "enlaceParticipacion": "https://example.org/?demo=1&recurso=participar",
+      "eventos": [
+        {
+          "id": "sesion-1-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2026-12-19T09:00:00-05:00",
+          "cierre": "2026-12-19T11:00:00-05:00",
+          "modalidad": "Virtual",
+          "enlaceParticipacion": "https://example.org/?demo=1&sesion=1"
+        },
+        {
+          "id": "sesion-1-2",
+          "titulo": "Mesa de cierre",
+          "inicio": "2026-12-26T09:00:00-05:00",
+          "cierre": "2026-12-26T11:00:00-05:00",
+          "modalidad": "Virtual",
+          "enlaceParticipacion": "https://example.org/?demo=1&sesion=2"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=1&recurso=boletin"
+        }
+      ]
+    },
+    {
+      "id": "demo-2",
+      "titulo": "Prioridades para los espacios de juego",
+      "descripcion": "Elige qué propuestas deberían recibir prioridad en el próximo plan de trabajo.",
+      "ambito": "misional",
+      "dependencia": "cuidado",
+      "seccionPrincipal": "6.2.2",
+      "tipo": "consulta",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre prioridades para los espacios de juego.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "pendiente",
+      "fechaPublicacion": "2026-11-16T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=2&recurso=guia"
+        }
+      ],
+      "inicio": "2026-12-06T09:00:00-05:00",
+      "cierre": "2027-01-05T09:00:00-05:00",
+      "modalidad": "Presencial",
+      "canales": [
+        "Mesa de diálogo"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "lugar": "Salón comunitario de ejemplo",
+      "eventos": [
+        {
+          "id": "sesion-2-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2026-12-20T09:00:00-05:00",
+          "cierre": "2026-12-20T11:00:00-05:00",
+          "modalidad": "Presencial",
+          "lugar": "Salón comunitario de ejemplo"
+        }
+      ]
+    },
+    {
+      "id": "demo-3",
+      "titulo": "Alimentación y bienestar en familia",
+      "descripcion": "Comparte tu experiencia y sugiere cambios para mejorar la atención a las familias.",
+      "ambito": "regional",
+      "dependencia": "rio",
+      "seccionPrincipal": "6.2.3",
+      "tipo": "dialogo",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre alimentación y bienestar en familia.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "pendiente",
+      "fechaPublicacion": "2026-11-17T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=3&recurso=guia"
+        }
+      ],
+      "centroZonal": "bosque",
+      "inicio": "2026-12-07T09:00:00-05:00",
+      "cierre": "2027-01-06T09:00:00-05:00",
+      "modalidad": "Híbrida",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "lugar": "Salón comunitario de ejemplo",
+      "enlaceParticipacion": "https://example.org/?demo=3&recurso=participar",
+      "eventos": [
+        {
+          "id": "sesion-3-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2026-12-21T09:00:00-05:00",
+          "cierre": "2026-12-21T11:00:00-05:00",
+          "modalidad": "Híbrida",
+          "lugar": "Salón comunitario de ejemplo",
+          "enlaceParticipacion": "https://example.org/?demo=3&sesion=1"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=3&recurso=boletin"
+        }
+      ]
+    },
+    {
+      "id": "demo-4",
+      "titulo": "Ideas para una biblioteca viajera",
+      "descripcion": "Crea propuestas en equipo con otras personas de tu comunidad.",
+      "ambito": "regional",
+      "dependencia": "demo-valle",
+      "seccionPrincipal": "6.2.4",
+      "tipo": "taller",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre ideas para una biblioteca viajera.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "pendiente",
+      "fechaPublicacion": "2026-11-18T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=4&recurso=guia"
+        }
+      ],
+      "inicio": "2026-12-08T09:00:00-05:00",
+      "cierre": "2027-01-07T09:00:00-05:00",
+      "modalidad": "Virtual",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "enlaceParticipacion": "https://example.org/?demo=4&recurso=participar"
+    },
+    {
+      "id": "demo-5",
+      "titulo": "Diálogo sobre atención a las familias",
+      "descripcion": "Consulta los avances del último periodo y plantea preguntas sobre los resultados.",
+      "ambito": "misional",
+      "dependencia": "juego",
+      "seccionPrincipal": "6.2.5",
+      "tipo": "consulta",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre diálogo sobre atención a las familias.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "pendiente",
+      "fechaPublicacion": "2026-11-19T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=5&recurso=guia"
+        }
+      ],
+      "seccionesRelacionadas": [
+        "6.2.1"
+      ],
+      "inicio": "2026-12-09T09:00:00-05:00",
+      "cierre": "2027-01-08T09:00:00-05:00",
+      "modalidad": "Presencial",
+      "canales": [
+        "Mesa de diálogo"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "lugar": "Salón comunitario de ejemplo",
+      "eventos": [
+        {
+          "id": "sesion-5-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2026-12-23T09:00:00-05:00",
+          "cierre": "2026-12-23T11:00:00-05:00",
+          "modalidad": "Presencial",
+          "lugar": "Salón comunitario de ejemplo"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=5&recurso=boletin"
+        }
+      ]
+    },
+    {
+      "id": "demo-6",
+      "titulo": "Seguimiento a los acuerdos comunitarios",
+      "descripcion": "Revisa los acuerdos alcanzados y señala qué acciones requieren seguimiento.",
+      "ambito": "misional",
+      "dependencia": "cuidado",
+      "seccionPrincipal": "6.2.6",
+      "tipo": "dialogo",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre seguimiento a los acuerdos comunitarios.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "pendiente",
+      "fechaPublicacion": "2026-11-20T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=6&recurso=guia"
+        }
+      ],
+      "inicio": "2026-12-10T09:00:00-05:00",
+      "cierre": "2027-01-09T09:00:00-05:00",
+      "modalidad": "Híbrida",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "lugar": "Salón comunitario de ejemplo",
+      "enlaceParticipacion": "https://example.org/?demo=6&recurso=participar",
+      "eventos": [
+        {
+          "id": "sesion-6-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2026-12-24T09:00:00-05:00",
+          "cierre": "2026-12-24T11:00:00-05:00",
+          "modalidad": "Híbrida",
+          "lugar": "Salón comunitario de ejemplo",
+          "enlaceParticipacion": "https://example.org/?demo=6&sesion=1"
+        },
+        {
+          "id": "sesion-6-2",
+          "titulo": "Mesa de cierre",
+          "inicio": "2026-12-31T09:00:00-05:00",
+          "cierre": "2026-12-31T11:00:00-05:00",
+          "modalidad": "Híbrida",
+          "lugar": "Salón comunitario de ejemplo",
+          "enlaceParticipacion": "https://example.org/?demo=6&sesion=2"
+        }
+      ]
+    },
+    {
+      "id": "demo-7",
+      "titulo": "Barreras de acceso en zonas rurales",
+      "descripcion": "Identifica con tu comunidad los obstáculos que afectan a la niñez y adolescencia.",
+      "ambito": "regional",
+      "dependencia": "demo-valle",
+      "seccionPrincipal": "6.2.1",
+      "tipo": "taller",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre barreras de acceso en zonas rurales.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "pendiente",
+      "fechaPublicacion": "2026-11-30T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=7&recurso=guia"
+        }
+      ],
+      "inicio": "2026-12-20T09:00:00-05:00",
+      "cierre": "2027-01-19T09:00:00-05:00",
+      "modalidad": "Virtual",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "enlaceParticipacion": "https://example.org/?demo=7&recurso=participar",
+      "eventos": [
+        {
+          "id": "sesion-7-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2027-01-03T09:00:00-05:00",
+          "cierre": "2027-01-03T11:00:00-05:00",
+          "modalidad": "Virtual",
+          "enlaceParticipacion": "https://example.org/?demo=7&sesion=1"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=7&recurso=boletin"
+        }
+      ]
+    },
+    {
+      "id": "demo-8",
+      "titulo": "Diseño de talleres para cuidadores",
+      "descripcion": "Elige qué propuestas deberían recibir prioridad en el próximo plan de trabajo.",
+      "ambito": "misional",
+      "dependencia": "juego",
+      "seccionPrincipal": "6.2.2",
+      "tipo": "consulta",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre diseño de talleres para cuidadores.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "pendiente",
+      "fechaPublicacion": "2026-12-01T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=8&recurso=guia"
+        }
+      ],
+      "inicio": "2026-12-21T09:00:00-05:00",
+      "cierre": "2027-01-20T09:00:00-05:00",
+      "modalidad": "Presencial",
+      "canales": [
+        "Mesa de diálogo"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "lugar": "Salón comunitario de ejemplo"
+    },
+    {
+      "id": "demo-9",
+      "titulo": "Voces de adolescentes en el barrio",
+      "descripcion": "Comparte tu experiencia y sugiere cambios para mejorar la atención a las familias.",
+      "ambito": "misional",
+      "dependencia": "cuidado",
+      "seccionPrincipal": "6.2.3",
+      "tipo": "dialogo",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre voces de adolescentes en el barrio.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "pendiente",
+      "fechaPublicacion": "2026-12-02T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=9&recurso=guia"
+        }
+      ],
+      "seccionesRelacionadas": [
+        "6.2.5"
+      ],
+      "inicio": "2026-12-22T09:00:00-05:00",
+      "cierre": "2027-01-21T09:00:00-05:00",
+      "modalidad": "Híbrida",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "lugar": "Salón comunitario de ejemplo",
+      "enlaceParticipacion": "https://example.org/?demo=9&recurso=participar",
+      "eventos": [
+        {
+          "id": "sesion-9-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2027-01-05T09:00:00-05:00",
+          "cierre": "2027-01-05T11:00:00-05:00",
+          "modalidad": "Híbrida",
+          "lugar": "Salón comunitario de ejemplo",
+          "enlaceParticipacion": "https://example.org/?demo=9&sesion=1"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=9&recurso=boletin"
+        }
+      ]
+    },
+    {
+      "id": "demo-10",
+      "titulo": "Laboratorio de juegos inclusivos",
+      "descripcion": "Crea propuestas en equipo con otras personas de tu comunidad.",
+      "ambito": "regional",
+      "dependencia": "rio",
+      "seccionPrincipal": "6.2.4",
+      "tipo": "taller",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre laboratorio de juegos inclusivos.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "pendiente",
+      "fechaPublicacion": "2026-12-03T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=10&recurso=guia"
+        }
+      ],
+      "centroZonal": "bosque",
+      "inicio": "2026-12-23T09:00:00-05:00",
+      "cierre": "2027-01-22T09:00:00-05:00",
+      "modalidad": "Virtual",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "enlaceParticipacion": "https://example.org/?demo=10&recurso=participar",
+      "eventos": [
+        {
+          "id": "sesion-10-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2027-01-06T09:00:00-05:00",
+          "cierre": "2027-01-06T11:00:00-05:00",
+          "modalidad": "Virtual",
+          "enlaceParticipacion": "https://example.org/?demo=10&sesion=1"
+        }
+      ]
+    },
+    {
+      "id": "demo-11",
+      "titulo": "Balance de encuentros territoriales",
+      "descripcion": "Consulta los avances del último periodo y plantea preguntas sobre los resultados.",
+      "ambito": "regional",
+      "dependencia": "demo-valle",
+      "seccionPrincipal": "6.2.5",
+      "tipo": "consulta",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre balance de encuentros territoriales.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "pendiente",
+      "fechaPublicacion": "2026-12-04T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=11&recurso=guia"
+        }
+      ],
+      "inicio": "2026-12-24T09:00:00-05:00",
+      "cierre": "2027-01-23T09:00:00-05:00",
+      "modalidad": "Presencial",
+      "canales": [
+        "Mesa de diálogo"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "lugar": "Salón comunitario de ejemplo",
+      "eventos": [
+        {
+          "id": "sesion-11-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2027-01-07T09:00:00-05:00",
+          "cierre": "2027-01-07T11:00:00-05:00",
+          "modalidad": "Presencial",
+          "lugar": "Salón comunitario de ejemplo"
+        },
+        {
+          "id": "sesion-11-2",
+          "titulo": "Mesa de cierre",
+          "inicio": "2027-01-14T09:00:00-05:00",
+          "cierre": "2027-01-14T11:00:00-05:00",
+          "modalidad": "Presencial",
+          "lugar": "Salón comunitario de ejemplo"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=11&recurso=boletin"
+        }
+      ]
+    },
+    {
+      "id": "demo-12",
+      "titulo": "Veeduría de espacios recreativos",
+      "descripcion": "Revisa los acuerdos alcanzados y señala qué acciones requieren seguimiento.",
+      "ambito": "misional",
+      "dependencia": "juego",
+      "seccionPrincipal": "6.2.6",
+      "tipo": "dialogo",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre veeduría de espacios recreativos.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "pendiente",
+      "fechaPublicacion": "2026-12-05T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=12&recurso=guia"
+        }
+      ],
+      "inicio": "2026-12-25T09:00:00-05:00",
+      "cierre": "2027-01-24T09:00:00-05:00",
+      "modalidad": "Híbrida",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "lugar": "Salón comunitario de ejemplo",
+      "enlaceParticipacion": "https://example.org/?demo=12&recurso=participar"
+    },
+    {
+      "id": "demo-13",
+      "titulo": "Mapeo de rutas de cuidado",
+      "descripcion": "Identifica con tu comunidad los obstáculos que afectan a la niñez y adolescencia.",
+      "ambito": "regional",
+      "dependencia": "rio",
+      "seccionPrincipal": "6.2.1",
+      "tipo": "taller",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre mapeo de rutas de cuidado.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "en-analisis",
+      "fechaPublicacion": "2026-08-16T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=13&recurso=guia"
+        }
+      ],
+      "centroZonal": "bosque",
+      "seccionesRelacionadas": [
+        "6.2.3"
+      ],
+      "inicio": "2026-09-05T09:00:00-05:00",
+      "cierre": "2026-10-05T09:00:00-05:00",
+      "modalidad": "Virtual",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "enlaceParticipacion": "https://example.org/?demo=13&recurso=participar",
+      "eventos": [
+        {
+          "id": "sesion-13-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2026-09-19T09:00:00-05:00",
+          "cierre": "2026-09-19T11:00:00-05:00",
+          "modalidad": "Virtual",
+          "enlaceParticipacion": "https://example.org/?demo=13&sesion=1"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=13&recurso=boletin"
+        }
+      ]
+    },
+    {
+      "id": "demo-14",
+      "titulo": "Presupuesto para iniciativas juveniles",
+      "descripcion": "Elige qué propuestas deberían recibir prioridad en el próximo plan de trabajo.",
+      "ambito": "regional",
+      "dependencia": "demo-valle",
+      "seccionPrincipal": "6.2.2",
+      "tipo": "consulta",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre presupuesto para iniciativas juveniles.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "en-analisis",
+      "fechaPublicacion": "2026-05-08T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=14&recurso=guia"
+        }
+      ],
+      "inicio": "2026-05-28T09:00:00-05:00",
+      "cierre": "2026-06-27T09:00:00-05:00",
+      "modalidad": "Presencial",
+      "canales": [
+        "Mesa de diálogo"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "lugar": "Salón comunitario de ejemplo",
+      "eventos": [
+        {
+          "id": "sesion-14-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2026-06-11T09:00:00-05:00",
+          "cierre": "2026-06-11T11:00:00-05:00",
+          "modalidad": "Presencial",
+          "lugar": "Salón comunitario de ejemplo"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=14&recurso=boletin"
+        }
+      ]
+    },
+    {
+      "id": "demo-15",
+      "titulo": "Hábitos de lectura en casa",
+      "descripcion": "Comparte tu experiencia y sugiere cambios para mejorar la atención a las familias.",
+      "ambito": "misional",
+      "dependencia": "juego",
+      "seccionPrincipal": "6.2.3",
+      "tipo": "dialogo",
+      "vigencia": 2026,
+      "objetivo": "Recoger propuestas sobre hábitos de lectura en casa.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "en-analisis",
+      "fechaPublicacion": "2026-01-28T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=15&recurso=guia"
+        }
+      ],
+      "inicio": "2026-02-17T09:00:00-05:00",
+      "cierre": "2026-03-19T09:00:00-05:00",
+      "modalidad": "Híbrida",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "lugar": "Salón comunitario de ejemplo",
+      "enlaceParticipacion": "https://example.org/?demo=15&recurso=participar",
+      "eventos": [
+        {
+          "id": "sesion-15-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2026-03-03T09:00:00-05:00",
+          "cierre": "2026-03-03T11:00:00-05:00",
+          "modalidad": "Híbrida",
+          "lugar": "Salón comunitario de ejemplo",
+          "enlaceParticipacion": "https://example.org/?demo=15&sesion=1"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=15&recurso=boletin"
+        }
+      ]
+    },
+    {
+      "id": "demo-16",
+      "titulo": "Red de apoyo a la primera infancia",
+      "descripcion": "Crea propuestas en equipo con otras personas de tu comunidad.",
+      "ambito": "misional",
+      "dependencia": "cuidado",
+      "seccionPrincipal": "6.2.4",
+      "tipo": "taller",
+      "vigencia": 2025,
+      "objetivo": "Recoger propuestas sobre red de apoyo a la primera infancia.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "resultados-publicados",
+      "fechaPublicacion": "2025-10-20T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=16&recurso=guia"
+        }
+      ],
+      "inicio": "2025-11-09T09:00:00-05:00",
+      "cierre": "2025-12-09T09:00:00-05:00",
+      "modalidad": "Virtual",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "enlaceParticipacion": "https://example.org/?demo=16&recurso=participar",
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=16&recurso=boletin"
+        }
+      ],
+      "resultados": [
+        {
+          "titulo": "Informe de aportes y decisiones",
+          "url": "https://example.org/?demo=16&recurso=informe"
+        }
+      ],
+      "compromisos": [
+        "Compartir el seguimiento de las propuestas en la próxima reunión."
+      ]
+    },
+    {
+      "id": "demo-17",
+      "titulo": "Balance de la estrategia de escucha",
+      "descripcion": "Consulta los avances del último periodo y plantea preguntas sobre los resultados.",
+      "ambito": "regional",
+      "dependencia": "rio",
+      "seccionPrincipal": "6.2.5",
+      "tipo": "consulta",
+      "vigencia": 2025,
+      "objetivo": "Recoger propuestas sobre balance de la estrategia de escucha.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "resultados-publicados",
+      "fechaPublicacion": "2025-07-12T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=17&recurso=guia"
+        }
+      ],
+      "centroZonal": "bosque",
+      "seccionesRelacionadas": [
+        "6.2.1"
+      ],
+      "inicio": "2025-08-01T09:00:00-05:00",
+      "cierre": "2025-08-31T09:00:00-05:00",
+      "modalidad": "Presencial",
+      "canales": [
+        "Mesa de diálogo"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "lugar": "Salón comunitario de ejemplo",
+      "eventos": [
+        {
+          "id": "sesion-17-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2025-08-15T09:00:00-05:00",
+          "cierre": "2025-08-15T11:00:00-05:00",
+          "modalidad": "Presencial",
+          "lugar": "Salón comunitario de ejemplo"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=17&recurso=boletin"
+        }
+      ],
+      "resultados": [
+        {
+          "titulo": "Informe de aportes y decisiones",
+          "url": "https://example.org/?demo=17&recurso=informe"
+        }
+      ],
+      "compromisos": [
+        "Compartir el seguimiento de las propuestas en la próxima reunión."
+      ]
+    },
+    {
+      "id": "demo-18",
+      "titulo": "Seguimiento a comedores comunitarios",
+      "descripcion": "Revisa los acuerdos alcanzados y señala qué acciones requieren seguimiento.",
+      "ambito": "regional",
+      "dependencia": "demo-valle",
+      "seccionPrincipal": "6.2.6",
+      "tipo": "dialogo",
+      "vigencia": 2025,
+      "objetivo": "Recoger propuestas sobre seguimiento a comedores comunitarios.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "resultados-publicados",
+      "fechaPublicacion": "2025-04-03T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=18&recurso=guia"
+        }
+      ],
+      "inicio": "2025-04-23T09:00:00-05:00",
+      "cierre": "2025-05-23T09:00:00-05:00",
+      "modalidad": "Híbrida",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "lugar": "Salón comunitario de ejemplo",
+      "enlaceParticipacion": "https://example.org/?demo=18&recurso=participar",
+      "eventos": [
+        {
+          "id": "sesion-18-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2025-05-07T09:00:00-05:00",
+          "cierre": "2025-05-07T11:00:00-05:00",
+          "modalidad": "Híbrida",
+          "lugar": "Salón comunitario de ejemplo",
+          "enlaceParticipacion": "https://example.org/?demo=18&sesion=1"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=18&recurso=boletin"
+        }
+      ],
+      "resultados": [
+        {
+          "titulo": "Informe de aportes y decisiones",
+          "url": "https://example.org/?demo=18&recurso=informe"
+        }
+      ],
+      "compromisos": [
+        "Compartir el seguimiento de las propuestas en la próxima reunión."
+      ]
+    },
+    {
+      "id": "demo-19",
+      "titulo": "Acceso a información en lengua de señas",
+      "descripcion": "Identifica con tu comunidad los obstáculos que afectan a la niñez y adolescencia.",
+      "ambito": "misional",
+      "dependencia": "cuidado",
+      "seccionPrincipal": "6.2.1",
+      "tipo": "taller",
+      "vigencia": 2025,
+      "objetivo": "Recoger propuestas sobre acceso a información en lengua de señas.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "resultados-publicados",
+      "fechaPublicacion": "2024-12-24T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=19&recurso=guia"
+        }
+      ],
+      "inicio": "2025-01-13T09:00:00-05:00",
+      "cierre": "2025-02-12T09:00:00-05:00",
+      "modalidad": "Virtual",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "enlaceParticipacion": "https://example.org/?demo=19&recurso=participar",
+      "eventos": [
+        {
+          "id": "sesion-19-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2025-01-27T09:00:00-05:00",
+          "cierre": "2025-01-27T11:00:00-05:00",
+          "modalidad": "Virtual",
+          "enlaceParticipacion": "https://example.org/?demo=19&sesion=1"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=19&recurso=boletin"
+        }
+      ],
+      "resultados": [
+        {
+          "titulo": "Informe de aportes y decisiones",
+          "url": "https://example.org/?demo=19&recurso=informe"
+        }
+      ],
+      "compromisos": [
+        "Compartir el seguimiento de las propuestas en la próxima reunión."
+      ]
+    },
+    {
+      "id": "demo-20",
+      "titulo": "Propuestas para el encuentro anual",
+      "descripcion": "Elige qué propuestas deberían recibir prioridad en el próximo plan de trabajo.",
+      "ambito": "regional",
+      "dependencia": "rio",
+      "seccionPrincipal": "6.2.2",
+      "tipo": "consulta",
+      "vigencia": 2024,
+      "objetivo": "Recoger propuestas sobre propuestas para el encuentro anual.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "resultados-publicados",
+      "fechaPublicacion": "2024-09-15T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=20&recurso=guia"
+        }
+      ],
+      "centroZonal": "bosque",
+      "inicio": "2024-10-05T09:00:00-05:00",
+      "cierre": "2024-11-04T09:00:00-05:00",
+      "modalidad": "Presencial",
+      "canales": [
+        "Mesa de diálogo"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "lugar": "Salón comunitario de ejemplo",
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=20&recurso=boletin"
+        }
+      ],
+      "resultados": [
+        {
+          "titulo": "Informe de aportes y decisiones",
+          "url": "https://example.org/?demo=20&recurso=informe"
+        }
+      ],
+      "compromisos": [
+        "Compartir el seguimiento de las propuestas en la próxima reunión."
+      ]
+    },
+    {
+      "id": "demo-21",
+      "titulo": "Encuesta de orientación a familias",
+      "descripcion": "Comparte tu experiencia y sugiere cambios para mejorar la atención a las familias.",
+      "ambito": "regional",
+      "dependencia": "demo-valle",
+      "seccionPrincipal": "6.2.3",
+      "tipo": "dialogo",
+      "vigencia": 2024,
+      "objetivo": "Recoger propuestas sobre encuesta de orientación a familias.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "resultados-publicados",
+      "fechaPublicacion": "2024-06-07T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=21&recurso=guia"
+        }
+      ],
+      "seccionesRelacionadas": [
+        "6.2.5"
+      ],
+      "inicio": "2024-06-27T09:00:00-05:00",
+      "cierre": "2024-07-27T09:00:00-05:00",
+      "modalidad": "Híbrida",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "lugar": "Salón comunitario de ejemplo",
+      "enlaceParticipacion": "https://example.org/?demo=21&recurso=participar",
+      "eventos": [
+        {
+          "id": "sesion-21-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2024-07-11T09:00:00-05:00",
+          "cierre": "2024-07-11T11:00:00-05:00",
+          "modalidad": "Híbrida",
+          "lugar": "Salón comunitario de ejemplo",
+          "enlaceParticipacion": "https://example.org/?demo=21&sesion=1"
+        },
+        {
+          "id": "sesion-21-2",
+          "titulo": "Mesa de cierre",
+          "inicio": "2024-07-18T09:00:00-05:00",
+          "cierre": "2024-07-18T11:00:00-05:00",
+          "modalidad": "Híbrida",
+          "lugar": "Salón comunitario de ejemplo",
+          "enlaceParticipacion": "https://example.org/?demo=21&sesion=2"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=21&recurso=boletin"
+        }
+      ],
+      "resultados": [
+        {
+          "titulo": "Informe de aportes y decisiones",
+          "url": "https://example.org/?demo=21&recurso=informe"
+        }
+      ],
+      "compromisos": [
+        "Compartir el seguimiento de las propuestas en la próxima reunión."
+      ]
+    },
+    {
+      "id": "demo-22",
+      "titulo": "Diseño de materiales de lectura fácil",
+      "descripcion": "Crea propuestas en equipo con otras personas de tu comunidad.",
+      "ambito": "misional",
+      "dependencia": "juego",
+      "seccionPrincipal": "6.2.4",
+      "tipo": "taller",
+      "vigencia": 2024,
+      "objetivo": "Recoger propuestas sobre diseño de materiales de lectura fácil.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "resultados-publicados",
+      "fechaPublicacion": "2024-02-28T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=22&recurso=guia"
+        }
+      ],
+      "inicio": "2024-03-19T09:00:00-05:00",
+      "cierre": "2024-04-18T09:00:00-05:00",
+      "modalidad": "Virtual",
+      "canales": [
+        "Formulario en línea"
+      ],
+      "instrucciones": "Consulta la guía y comparte tus propuestas durante la convocatoria.",
+      "enlaceParticipacion": "https://example.org/?demo=22&recurso=participar",
+      "eventos": [
+        {
+          "id": "sesion-22-1",
+          "titulo": "Encuentro de diálogo",
+          "inicio": "2024-04-02T09:00:00-05:00",
+          "cierre": "2024-04-02T11:00:00-05:00",
+          "modalidad": "Virtual",
+          "enlaceParticipacion": "https://example.org/?demo=22&sesion=1"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=22&recurso=boletin"
+        }
+      ],
+      "resultados": [
+        {
+          "titulo": "Informe de aportes y decisiones",
+          "url": "https://example.org/?demo=22&recurso=informe"
+        }
+      ],
+      "compromisos": [
+        "Compartir el seguimiento de las propuestas en la próxima reunión."
+      ]
+    },
+    {
+      "id": "demo-23",
+      "titulo": "Resultados de los talleres de crianza",
+      "descripcion": "Consulta los avances del último periodo y plantea preguntas sobre los resultados.",
+      "ambito": "misional",
+      "dependencia": "cuidado",
+      "seccionPrincipal": "6.2.5",
+      "tipo": "consulta",
+      "vigencia": 2023,
+      "objetivo": "Recoger propuestas sobre resultados de los talleres de crianza.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "pendiente",
+      "fechaPublicacion": "2023-11-20T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=23&recurso=guia"
+        }
+      ],
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=23&recurso=boletin"
+        }
+      ]
+    },
+    {
+      "id": "demo-24",
+      "titulo": "Observatorio ciudadano de accesibilidad",
+      "descripcion": "Revisa los acuerdos alcanzados y señala qué acciones requieren seguimiento.",
+      "ambito": "regional",
+      "dependencia": "rio",
+      "seccionPrincipal": "6.2.6",
+      "tipo": "dialogo",
+      "vigencia": 2023,
+      "objetivo": "Recoger propuestas sobre observatorio ciudadano de accesibilidad.",
+      "alcance": "Los aportes servirán para priorizar temas del siguiente encuentro.",
+      "gruposValor": [
+        "Familias",
+        "Personas cuidadoras"
+      ],
+      "etiquetas": [
+        "bienestar",
+        "comunidad"
+      ],
+      "contactoPublico": "Punto de orientación de la demostración",
+      "accesibilidad": "Material de lectura fácil y subtítulos en las sesiones virtuales.",
+      "retroalimentacion": "pendiente",
+      "fechaPublicacion": "2023-08-12T09:00:00-05:00",
+      "documentos": [
+        {
+          "titulo": "Guía de participación",
+          "url": "https://example.org/?demo=24&recurso=guia"
+        }
+      ],
+      "centroZonal": "bosque",
+      "publicaciones": [
+        {
+          "titulo": "Boletín de la comunidad",
+          "url": "https://example.org/?demo=24&recurso=boletin"
+        }
+      ]
+    }
+  ],
+  "centrosZonales": [
+    {
+      "id": "amazonas-leticia",
+      "nombre": "Centro Zonal Leticia",
+      "dependencia": "amazonas"
+    },
+    {
+      "id": "antioquia-aburra-norte",
+      "nombre": "Centro Zonal Aburrá Norte",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-aburra-sur",
+      "nombre": "Centro Zonal Aburrá Sur",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-bajo-cauca",
+      "nombre": "Centro Zonal Bajo Cauca",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-floresta",
+      "nombre": "Centro Zonal Floresta (Esp. en Responsabilidad Penal para Adolescentes)",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-la-meseta",
+      "nombre": "Centro Zonal La Meseta",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-magdalena-medio",
+      "nombre": "Centro Zonal Magdalena Medio",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-noroccidental",
+      "nombre": "Centro Zonal Noroccidental",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-nororiental",
+      "nombre": "Centro Zonal Nororiental",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-occidente",
+      "nombre": "Centro Zonal Occidente",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-occidente-medio",
+      "nombre": "Centro Zonal Occidente Medio",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-oriente",
+      "nombre": "Centro Zonal Oriente",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-oriente-medio",
+      "nombre": "Centro Zonal Oriente Medio",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-penderisco",
+      "nombre": "Centro Zonal Penderisco",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-porce-nus",
+      "nombre": "Centro Zonal Porce Nus",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-rosales",
+      "nombre": "Centro Zonal Rosales",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-sur-oriente",
+      "nombre": "Centro Zonal Sur Oriente",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-suroeste",
+      "nombre": "Centro Zonal Suroeste",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "antioquia-uraba",
+      "nombre": "Centro Zonal Urabá",
+      "dependencia": "antioquia"
+    },
+    {
+      "id": "arauca-arauca",
+      "nombre": "Centro Zonal Arauca",
+      "dependencia": "arauca"
+    },
+    {
+      "id": "arauca-saravena",
+      "nombre": "Centro Zonal Saravena",
+      "dependencia": "arauca"
+    },
+    {
+      "id": "arauca-tame",
+      "nombre": "Centro Zonal Tame",
+      "dependencia": "arauca"
+    },
+    {
+      "id": "atlantico-baranoa",
+      "nombre": "Centro Zonal Baranoa",
+      "dependencia": "atlantico"
+    },
+    {
+      "id": "atlantico-hipodromo",
+      "nombre": "Centro Zonal Hipódromo",
+      "dependencia": "atlantico"
+    },
+    {
+      "id": "atlantico-norte-centro-historico",
+      "nombre": "Centro Zonal Norte Centro Histórico",
+      "dependencia": "atlantico"
+    },
+    {
+      "id": "atlantico-sabanagrande",
+      "nombre": "Centro Zonal Sabanagrande",
+      "dependencia": "atlantico"
+    },
+    {
+      "id": "atlantico-sabanalarga",
+      "nombre": "Centro Zonal Sabanalarga",
+      "dependencia": "atlantico"
+    },
+    {
+      "id": "atlantico-suroccidente",
+      "nombre": "Centro Zonal Suroccidente",
+      "dependencia": "atlantico"
+    },
+    {
+      "id": "atlantico-suroriente",
+      "nombre": "Centro Zonal Suroriente",
+      "dependencia": "atlantico"
+    },
+    {
+      "id": "bogota-barrios-unidos",
+      "nombre": "Centro Zonal Barrios Unidos",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-bosa",
+      "nombre": "Centro Zonal Bosa",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-ciudad-bolivar",
+      "nombre": "Centro Zonal Ciudad Bolívar",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-creer",
+      "nombre": "Centro Zonal Creer (Esp. En Protección)",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-engativa",
+      "nombre": "Centro Zonal Engativá",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-fontibon",
+      "nombre": "Centro Zonal Fontibón",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-kennedy",
+      "nombre": "Centro Zonal Kennedy",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-kennedy-central",
+      "nombre": "Centro Zonal Kennedy Central",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-martires",
+      "nombre": "Centro Zonal Mártires",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-rafael-uribe",
+      "nombre": "Centro Zonal Rafael Uribe",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-san-cristobal-sur",
+      "nombre": "Centro Zonal San Cristóbal Sur",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-santa-fe",
+      "nombre": "Centro Zonal Santa Fe",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-suba",
+      "nombre": "Centro Zonal Suba",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-tunjuelito",
+      "nombre": "Centro Zonal Tunjuelito",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-usaquen",
+      "nombre": "Centro Zonal Usaquén",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bogota-usme",
+      "nombre": "Centro Zonal Usme",
+      "dependencia": "bogota"
+    },
+    {
+      "id": "bolivar-de-la-virgen-y-turistico",
+      "nombre": "Centro Zonal de la Virgen y Turístico",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "bolivar-el-carmen-de-bolivar",
+      "nombre": "Centro Zonal El Carmen de Bolívar",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "bolivar-historico-y-del-caribe-norte",
+      "nombre": "Centro Zonal Histórico y del Caribe Norte",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "bolivar-industrial-de-la-bahia",
+      "nombre": "Centro Zonal Industrial de la Bahia",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "bolivar-magangue",
+      "nombre": "Centro Zonal Magangué",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "bolivar-mompox",
+      "nombre": "Centro Zonal Mompox",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "bolivar-simiti",
+      "nombre": "Centro Zonal Simití",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "bolivar-turbaco",
+      "nombre": "Centro Zonal Turbaco",
+      "dependencia": "bolivar"
+    },
+    {
+      "id": "boyaca-chiquinquira",
+      "nombre": "Centro Zonal Chiquinquirá",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-ciudad-del-sol",
+      "nombre": "Centro Zonal Ciudad del Sol (Esp. en Prevención)",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-duitama",
+      "nombre": "Centro Zonal Duitama",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-el-cocuy",
+      "nombre": "Centro Zonal El Cocuy",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-garagoa",
+      "nombre": "Centro Zonal Garagoa",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-miraflores",
+      "nombre": "Centro Zonal Miraflores",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-moniquira",
+      "nombre": "Centro Zonal Moniquirá",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-otanche",
+      "nombre": "Centro Zonal Otanche",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-puerto-boyaca",
+      "nombre": "Centro Zonal Puerto Boyacá",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-soata",
+      "nombre": "Centro Zonal Soatá",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-tunja-1",
+      "nombre": "Centro Zonal Tunja 1 (Esp. En Prevención)",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "boyaca-tunja-2",
+      "nombre": "Centro Zonal Tunja 2 (Esp. En Protección)",
+      "dependencia": "boyaca"
+    },
+    {
+      "id": "caldas-del-cafe",
+      "nombre": "Centro Zonal del Café",
+      "dependencia": "caldas"
+    },
+    {
+      "id": "caldas-manizales-1",
+      "nombre": "Centro Zonal Manizales 1 (Esp. En Prevención)",
+      "dependencia": "caldas"
+    },
+    {
+      "id": "caldas-manizales-2",
+      "nombre": "Centro Zonal Manizales 2 (Esp. en Protección)",
+      "dependencia": "caldas"
+    },
+    {
+      "id": "caldas-norte",
+      "nombre": "Centro Zonal Norte",
+      "dependencia": "caldas"
+    },
+    {
+      "id": "caldas-occidente",
+      "nombre": "Centro Zonal Occidente",
+      "dependencia": "caldas"
+    },
+    {
+      "id": "caldas-oriente",
+      "nombre": "Centro Zonal Oriente",
+      "dependencia": "caldas"
+    },
+    {
+      "id": "caldas-sur-oriente",
+      "nombre": "Centro Zonal Sur Oriente",
+      "dependencia": "caldas"
+    },
+    {
+      "id": "caqueta-belen-de-los-andaquies",
+      "nombre": "Centro Zonal Belén De Los Andaquíes",
+      "dependencia": "caqueta"
+    },
+    {
+      "id": "caqueta-florencia-1",
+      "nombre": "Centro Zonal Florencia 1 (Esp. En Prevención)",
+      "dependencia": "caqueta"
+    },
+    {
+      "id": "caqueta-florencia-2",
+      "nombre": "Centro Zonal Florencia 2 (Esp. en Protección)",
+      "dependencia": "caqueta"
+    },
+    {
+      "id": "caqueta-puerto-rico",
+      "nombre": "Centro Zonal Puerto Rico",
+      "dependencia": "caqueta"
+    },
+    {
+      "id": "casanare-paz-de-ariporo",
+      "nombre": "Centro Zonal Paz de Ariporo",
+      "dependencia": "casanare"
+    },
+    {
+      "id": "casanare-villanueva",
+      "nombre": "Centro Zonal Villanueva",
+      "dependencia": "casanare"
+    },
+    {
+      "id": "casanare-yopal-flor-amarillo",
+      "nombre": "Centro Zonal Yopal Flor Amarillo (Esp. Promoción y Prevención)",
+      "dependencia": "casanare"
+    },
+    {
+      "id": "cauca-centro",
+      "nombre": "Centro Zonal Centro",
+      "dependencia": "cauca"
+    },
+    {
+      "id": "cauca-costa-pacifica",
+      "nombre": "Centro Zonal Costa Pacífica",
+      "dependencia": "cauca"
+    },
+    {
+      "id": "cauca-indigena",
+      "nombre": "Centro Zonal Indígena",
+      "dependencia": "cauca"
+    },
+    {
+      "id": "cauca-macizo-colombiano",
+      "nombre": "Centro Zonal Macizo Colombiano",
+      "dependencia": "cauca"
+    },
+    {
+      "id": "cauca-norte",
+      "nombre": "Centro Zonal Norte",
+      "dependencia": "cauca"
+    },
+    {
+      "id": "cauca-popayan",
+      "nombre": "Centro Zonal Popayán",
+      "dependencia": "cauca"
+    },
+    {
+      "id": "cauca-sur",
+      "nombre": "Centro Zonal Sur",
+      "dependencia": "cauca"
+    },
+    {
+      "id": "cesar-aguachica",
+      "nombre": "Centro Zonal Aguachica",
+      "dependencia": "cesar"
+    },
+    {
+      "id": "cesar-agustin-codazzi",
+      "nombre": "Centro Zonal Agustín Codazzi",
+      "dependencia": "cesar"
+    },
+    {
+      "id": "cesar-chiriguana",
+      "nombre": "Centro Zonal Chiriguaná",
+      "dependencia": "cesar"
+    },
+    {
+      "id": "cesar-valledupar-dos",
+      "nombre": "Centro Zonal Valledupar Dos (Esp. En Protección)",
+      "dependencia": "cesar"
+    },
+    {
+      "id": "cesar-valledupar-uno",
+      "nombre": "Centro Zonal Valledupar Uno (Esp. En Prevención)",
+      "dependencia": "cesar"
+    },
+    {
+      "id": "choco-bahia-solano",
+      "nombre": "Centro Zonal Bahía Solano",
+      "dependencia": "choco"
+    },
+    {
+      "id": "choco-baudo",
+      "nombre": "Centro Zonal Baudó",
+      "dependencia": "choco"
+    },
+    {
+      "id": "choco-istmina",
+      "nombre": "Centro Zonal Istmina",
+      "dependencia": "choco"
+    },
+    {
+      "id": "choco-quibdo",
+      "nombre": "Centro Zonal Quibdó",
+      "dependencia": "choco"
+    },
+    {
+      "id": "choco-riosucio",
+      "nombre": "Centro Zonal Riosucio",
+      "dependencia": "choco"
+    },
+    {
+      "id": "choco-tado",
+      "nombre": "Centro Zonal Tadó",
+      "dependencia": "choco"
+    },
+    {
+      "id": "cordoba-cerete",
+      "nombre": "Centro Zonal Cereté",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cordoba-lorica",
+      "nombre": "Centro Zonal Lorica",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cordoba-montelibano",
+      "nombre": "Centro Zonal Montelíbano",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cordoba-monteria",
+      "nombre": "Centro Zonal Montería",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cordoba-planeta-rica",
+      "nombre": "Centro Zonal Planeta Rica",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cordoba-sahagun",
+      "nombre": "Centro Zonal Sahagún",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cordoba-san-andres-de-sotavento",
+      "nombre": "Centro Zonal San Andrés de Sotavento",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cordoba-tierralta",
+      "nombre": "Centro Zonal Tierralta",
+      "dependencia": "cordoba"
+    },
+    {
+      "id": "cundinamarca-caqueza",
+      "nombre": "Centro Zonal Cáqueza",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-choconta",
+      "nombre": "Centro Zonal Chocontá",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-facatativa",
+      "nombre": "Centro Zonal Facatativá",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-fusagasuga",
+      "nombre": "Centro Zonal Fusagasugá",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-gacheta",
+      "nombre": "Centro Zonal Gachetá",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-girardot",
+      "nombre": "Centro Zonal Girardot",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-la-mesa",
+      "nombre": "Centro Zonal La Mesa",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-pacho",
+      "nombre": "Centro Zonal Pacho",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-san-juan-de-rioseco",
+      "nombre": "Centro Zonal San Juan de Rioseco",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-soacha",
+      "nombre": "Centro Zonal Soacha",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-soacha-centro",
+      "nombre": "Centro Zonal Soacha Centro",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-ubate",
+      "nombre": "Centro Zonal Ubaté",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-villeta",
+      "nombre": "Centro Zonal Villeta",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "cundinamarca-zipaquira",
+      "nombre": "Centro Zonal Zipaquirá",
+      "dependencia": "cundinamarca"
+    },
+    {
+      "id": "guainia-inirida",
+      "nombre": "Centro Zonal Inírida",
+      "dependencia": "guainia"
+    },
+    {
+      "id": "guaviare-san-jose-del-guaviare",
+      "nombre": "Centro Zonal San José del Guaviare",
+      "dependencia": "guaviare"
+    },
+    {
+      "id": "huila-garzon",
+      "nombre": "Centro Zonal Garzón",
+      "dependencia": "huila"
+    },
+    {
+      "id": "huila-la-gaitana",
+      "nombre": "Centro Zonal La Gaitana",
+      "dependencia": "huila"
+    },
+    {
+      "id": "huila-la-plata",
+      "nombre": "Centro Zonal La Plata",
+      "dependencia": "huila"
+    },
+    {
+      "id": "huila-neiva",
+      "nombre": "Centro Zonal Neiva",
+      "dependencia": "huila"
+    },
+    {
+      "id": "huila-pitalito",
+      "nombre": "Centro Zonal Pitalito",
+      "dependencia": "huila"
+    },
+    {
+      "id": "la-guajira-fonseca",
+      "nombre": "Centro Zonal Fonseca",
+      "dependencia": "la-guajira"
+    },
+    {
+      "id": "la-guajira-ichitki-wayuuwaapule",
+      "nombre": "Centro Zonal Ichitki Wayuuwaapule",
+      "dependencia": "la-guajira"
+    },
+    {
+      "id": "la-guajira-maicao",
+      "nombre": "Centro Zonal Maicao",
+      "dependencia": "la-guajira"
+    },
+    {
+      "id": "la-guajira-manaure",
+      "nombre": "Centro Zonal Manaure",
+      "dependencia": "la-guajira"
+    },
+    {
+      "id": "la-guajira-nazareth",
+      "nombre": "Centro Zonal Nazareth",
+      "dependencia": "la-guajira"
+    },
+    {
+      "id": "la-guajira-riohacha-1",
+      "nombre": "Centro Zonal Riohacha 1 (Esp. En Prevención)",
+      "dependencia": "la-guajira"
+    },
+    {
+      "id": "la-guajira-riohacha-2",
+      "nombre": "Centro Zonal Riohacha 2 (Esp. En Protección)",
+      "dependencia": "la-guajira"
+    },
+    {
+      "id": "magdalena-cienaga",
+      "nombre": "Centro Zonal Ciénaga",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "magdalena-del-rio",
+      "nombre": "Centro Zonal Del Río",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "magdalena-el-banco",
+      "nombre": "Centro Zonal El Banco",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "magdalena-fundacion",
+      "nombre": "Centro Zonal Fundación",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "magdalena-plato",
+      "nombre": "Centro Zonal Plato",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "magdalena-santa-ana",
+      "nombre": "Centro Zonal Santa Ana",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "magdalena-santa-marta-1",
+      "nombre": "Centro Zonal Santa Marta 1",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "magdalena-santa-marta-2",
+      "nombre": "Centro Zonal Santa Marta 2",
+      "dependencia": "magdalena"
+    },
+    {
+      "id": "meta-acacias",
+      "nombre": "Centro Zonal Acacías",
+      "dependencia": "meta"
+    },
+    {
+      "id": "meta-granada",
+      "nombre": "Centro Zonal Granada",
+      "dependencia": "meta"
+    },
+    {
+      "id": "meta-puerto-lopez",
+      "nombre": "Centro Zonal Puerto López",
+      "dependencia": "meta"
+    },
+    {
+      "id": "meta-villavicencio-dos",
+      "nombre": "Centro Zonal Villavicencio Dos (Esp. En Protección)",
+      "dependencia": "meta"
+    },
+    {
+      "id": "meta-villavicencio-uno",
+      "nombre": "Centro Zonal Villavicencio Uno (Esp. En Prevención)",
+      "dependencia": "meta"
+    },
+    {
+      "id": "narino-barbacoas",
+      "nombre": "Centro Zonal Barbacoas",
+      "dependencia": "narino"
+    },
+    {
+      "id": "narino-ipiales",
+      "nombre": "Centro Zonal Ipiales",
+      "dependencia": "narino"
+    },
+    {
+      "id": "narino-la-union",
+      "nombre": "Centro Zonal La Unión",
+      "dependencia": "narino"
+    },
+    {
+      "id": "narino-pasto-1",
+      "nombre": "Centro Zonal Pasto 1",
+      "dependencia": "narino"
+    },
+    {
+      "id": "narino-pasto-2",
+      "nombre": "Centro Zonal Pasto 2",
+      "dependencia": "narino"
+    },
+    {
+      "id": "narino-remolino",
+      "nombre": "Centro Zonal Remolino",
+      "dependencia": "narino"
+    },
+    {
+      "id": "narino-tumaco",
+      "nombre": "Centro Zonal Tumaco",
+      "dependencia": "narino"
+    },
+    {
+      "id": "narino-tuquerres",
+      "nombre": "Centro Zonal Túquerres",
+      "dependencia": "narino"
+    },
+    {
+      "id": "norte-de-santander-cucuta-1",
+      "nombre": "Centro Zonal Cúcuta 1",
+      "dependencia": "norte-de-santander"
+    },
+    {
+      "id": "norte-de-santander-cucuta-2",
+      "nombre": "Centro Zonal Cúcuta 2",
+      "dependencia": "norte-de-santander"
+    },
+    {
+      "id": "norte-de-santander-cucuta-3",
+      "nombre": "Centro Zonal Cúcuta 3",
+      "dependencia": "norte-de-santander"
+    },
+    {
+      "id": "norte-de-santander-ocana",
+      "nombre": "Centro Zonal Ocaña",
+      "dependencia": "norte-de-santander"
+    },
+    {
+      "id": "norte-de-santander-pamplona",
+      "nombre": "Centro Zonal Pamplona",
+      "dependencia": "norte-de-santander"
+    },
+    {
+      "id": "norte-de-santander-tibu",
+      "nombre": "Centro Zonal Tibú",
+      "dependencia": "norte-de-santander"
+    },
+    {
+      "id": "putumayo-la-hormiga",
+      "nombre": "Centro Zonal La Hormiga",
+      "dependencia": "putumayo"
+    },
+    {
+      "id": "putumayo-mocoa",
+      "nombre": "Centro Zonal Mocoa",
+      "dependencia": "putumayo"
+    },
+    {
+      "id": "putumayo-puerto-asis",
+      "nombre": "Centro Zonal Puerto Asís",
+      "dependencia": "putumayo"
+    },
+    {
+      "id": "putumayo-sibundoy",
+      "nombre": "Centro Zonal Sibundoy",
+      "dependencia": "putumayo"
+    },
+    {
+      "id": "quindio-armenia-norte",
+      "nombre": "Centro Zonal Armenia Norte (Esp. En Promoción y Prevención)",
+      "dependencia": "quindio"
+    },
+    {
+      "id": "quindio-armenia-sur",
+      "nombre": "Centro Zonal Armenia Sur (Esp. En Protección)",
+      "dependencia": "quindio"
+    },
+    {
+      "id": "quindio-calarca",
+      "nombre": "Centro Zonal Calarcá",
+      "dependencia": "quindio"
+    },
+    {
+      "id": "risaralda-belen-de-umbria",
+      "nombre": "Centro Zonal Belén de Umbría",
+      "dependencia": "risaralda"
+    },
+    {
+      "id": "risaralda-dosquebradas",
+      "nombre": "Centro Zonal Dosquebradas",
+      "dependencia": "risaralda"
+    },
+    {
+      "id": "risaralda-la-virginia",
+      "nombre": "Centro Zonal La Virginia",
+      "dependencia": "risaralda"
+    },
+    {
+      "id": "risaralda-pereira",
+      "nombre": "Centro Zonal Pereira",
+      "dependencia": "risaralda"
+    },
+    {
+      "id": "risaralda-santa-rosa-de-cabal",
+      "nombre": "Centro Zonal Santa Rosa de Cabal",
+      "dependencia": "risaralda"
+    },
+    {
+      "id": "san-andres-los-almendros",
+      "nombre": "Centro Zonal Los Almendros",
+      "dependencia": "san-andres"
+    },
+    {
+      "id": "san-andres-old-providence",
+      "nombre": "Centro Zonal Old Providence",
+      "dependencia": "san-andres"
+    },
+    {
+      "id": "santander-antonia-santos",
+      "nombre": "Centro Zonal Antonia Santos (Esp. En Prevención)",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-carlos-lleras-restrepo",
+      "nombre": "Centro Zonal Carlos Lleras Restrepo",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-floridablanca",
+      "nombre": "Centro Zonal Floridablanca",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-la-floresta",
+      "nombre": "Centro Zonal La Floresta (Esp. en Protección)",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-luis-carlos-galan-sarmiento",
+      "nombre": "Centro Zonal Luis Carlos Galán Sarmiento (Esp. En Protección)",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-malaga",
+      "nombre": "Centro Zonal Málaga",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-resurgir",
+      "nombre": "Centro Zonal Resurgir (Esp. en Responsabilidad Penal para Adolescentes)",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-san-gil",
+      "nombre": "Centro Zonal San Gil",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-socorro",
+      "nombre": "Centro Zonal Socorro",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-velez",
+      "nombre": "Centro Zonal Vélez",
+      "dependencia": "santander"
+    },
+    {
+      "id": "santander-yariguies",
+      "nombre": "Centro Zonal Yariguíes (Esp. en Prevención)",
+      "dependencia": "santander"
+    },
+    {
+      "id": "sucre-boston",
+      "nombre": "Centro Zonal Boston",
+      "dependencia": "sucre"
+    },
+    {
+      "id": "sucre-la-mojana",
+      "nombre": "Centro Zonal La Mojana",
+      "dependencia": "sucre"
+    },
+    {
+      "id": "sucre-norte",
+      "nombre": "Centro Zonal Norte",
+      "dependencia": "sucre"
+    },
+    {
+      "id": "sucre-sincelejo",
+      "nombre": "Centro Zonal Sincelejo",
+      "dependencia": "sucre"
+    },
+    {
+      "id": "tolima-chaparral",
+      "nombre": "Centro Zonal Chaparral",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-espinal",
+      "nombre": "Centro Zonal Espinal",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-galan",
+      "nombre": "Centro Zonal Galán (Esp. en Protección)",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-honda",
+      "nombre": "Centro Zonal Honda",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-ibague",
+      "nombre": "Centro Zonal Ibagué (Esp. En Prevención)",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-jordan",
+      "nombre": "Centro Zonal Jordán (Esp. En Protección)",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-lerida",
+      "nombre": "Centro Zonal Lérida",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-libano",
+      "nombre": "Centro Zonal Líbano",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-melgar",
+      "nombre": "Centro Zonal Melgar",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "tolima-purificacion",
+      "nombre": "Centro Zonal Purificación",
+      "dependencia": "tolima"
+    },
+    {
+      "id": "valle-buenaventura",
+      "nombre": "Centro Zonal Buenaventura",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-buga",
+      "nombre": "Centro Zonal Buga",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-cartago",
+      "nombre": "Centro Zonal Cartago",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-centro",
+      "nombre": "Centro Zonal Centro (Esp. En Protección)",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-jamundi",
+      "nombre": "Centro Zonal Jamundí",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-ladera",
+      "nombre": "Centro Zonal Ladera (Esp. En Prevención)",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-nororiental",
+      "nombre": "Centro Zonal Nororiental",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-palmira",
+      "nombre": "Centro Zonal Palmira",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-restaurar",
+      "nombre": "Centro Zonal Restaurar (Esp. Sistema de Responsabilidad Penal para Adolescentes)",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-roldanillo",
+      "nombre": "Centro Zonal Roldanillo",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-sevilla",
+      "nombre": "Centro Zonal Sevilla",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-sur",
+      "nombre": "Centro Zonal Sur",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-suroriental",
+      "nombre": "Centro Zonal Suroriental",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-tulua",
+      "nombre": "Centro Zonal Tuluá",
+      "dependencia": "valle"
+    },
+    {
+      "id": "valle-yumbo",
+      "nombre": "Centro Zonal Yumbo",
+      "dependencia": "valle"
+    },
+    {
+      "id": "vaupes-mitu",
+      "nombre": "Centro Zonal Mitú",
+      "dependencia": "vaupes"
+    },
+    {
+      "id": "vichada-puerto-carreno",
+      "nombre": "Centro Zonal Puerto Carreño",
+      "dependencia": "vichada"
+    },
+    {
+      "id": "bosque",
+      "nombre": "Centro Zonal Bosque (demo)",
+      "dependencia": "rio"
+    }
+  ]
+}
+  </script>
+  <!-- PARTICIPA_DATA_END -->
+  <script>
+  (() => {
+    'use strict';
+    const root = document.currentScript?.closest('.icbf-espacios-participacion-wrapper');
+    if (!root || root.dataset.iniciado) return;
+    root.dataset.iniciado = '1';
+    const title = root.querySelector('.mp-heading h1');
+    title.hidden = Array.from(document.querySelectorAll('h1')).some(el => el !== title && el.getClientRects().length);
+    const find = selector => root.querySelector(selector);
+    const count = find('.mp-count');
+    const list = find('.mp-items');
+    const more = find('[data-action="more"]');
+    const fields = Array.from(root.querySelectorAll('[data-key]'));
+    const search = find('[data-key="q"]');
+    const pageSize = 8;
+    const filters = find('[data-action="filters"]');
+    const tabs = Array.from(root.querySelectorAll('[data-tab]'));
+    const feedback = { pendiente: 'Pendiente', 'en-analisis': 'En análisis', 'resultados-publicados': 'Resultados publicados' };
+    const states = new Map([
+      ['abierto', 'Abierto'], ['proximo', 'Próximo'],
+      ['finalizado', 'Finalizado'], ['sin-fecha', 'Sin fecha']
+    ]);
+    const labels = { misional: 'Misional', regional: 'Regional' };
+    const zone = { timeZone: 'America/Bogota' };
+    const shortDate = new Intl.DateTimeFormat('es-CO', { ...zone, dateStyle: 'medium' });
+    const today = () => new Intl.DateTimeFormat('sv-SE', zone).format(new Date());
+    const dateKeys = ['anio', 'mes', 'desde', 'hasta'];
+    const filterNames = { q: 'Buscar', area: 'Dependencia', centro: 'Centro zonal', vigencia: 'Vigencia',
+      ambito: 'Ámbito', seccion: 'Sección', tipo: 'Tipo', estado: 'Estado', anio: 'Año', mes: 'Mes',
+      desde: 'Desde', hasta: 'Hasta' };
+    const fullDate = new Intl.DateTimeFormat('es-CO', { ...zone, dateStyle: 'long', timeStyle: 'short' });
+    const month = new Intl.DateTimeFormat('es-CO', { ...zone, month: 'long', year: 'numeric' });
+    const normalize = text => text.normalize('NFD').replace(/[\u0300-\u036f]/g, '').toLowerCase();
+    const format = value => value && fullDate.format(new Date(value));
+
+    function readData() {
+      const blocks = root.querySelectorAll('[id="participa-data"],script[type="application/json" i]');
+      const block = blocks[0];
+      if (blocks.length !== 1 || !block.matches('script#participa-data[type="application/json" i]') ||
+          block.parentNode !== root || block.hasAttribute('src')) throw Error();
+      const walker = document.createTreeWalker(root, NodeFilter.SHOW_COMMENT);
+      const markers = [];
+      while (walker.nextNode()) {
+        if (/^PARTICIPA_DATA_(START|END)$/.test(walker.currentNode.data.trim())) markers.push(walker.currentNode);
+      }
+      function adjacent(direction) {
+        let node = block[direction];
+        while (node?.nodeType === Node.TEXT_NODE && !node.data.trim()) node = node[direction];
+        return node;
+      }
+      if (markers.length !== 2 || markers[0].data.trim() !== 'PARTICIPA_DATA_START' ||
+          markers[1].data.trim() !== 'PARTICIPA_DATA_END' ||
+          adjacent('previousSibling') !== markers[0] || adjacent('nextSibling') !== markers[1]) throw Error();
+      const data = JSON.parse(block.textContent);
+      if (data.version !== '0.2.0' || data.ejercicios.some(row => Object.hasOwn(row, 'estadoEditorial'))) throw Error();
+      for (const rows of [data.secciones, data.dependencias, data.tipos, data.ejercicios]) {
+        if (!Array.isArray(rows) || new Set(rows.map(row => row.id)).size !== rows.length) throw Error();
+      }
+      return data;
+    }
+
+    function status(item, now) {
+      if (item.cierre && Date.parse(item.cierre) <= now) return 'finalizado';
+      if (item.inicio && Date.parse(item.inicio) > now) return 'proximo';
+      return item.inicio || item.cierre ? 'abierto' : 'sin-fecha';
+    }
+
+    function node(tag, text, className) {
+      const result = document.createElement(tag);
+      result.textContent = text;
+      if (className) result.className = className;
+      return result;
+    }
+
+    function addLink(parent, title, value, className) {
+      if (typeof value !== 'string' || !/^https:\/\//i.test(value) || /[\s\\]/.test(value)) return;
+      let url;
+      try { url = new URL(value); } catch { return; }
+      if (url.protocol !== 'https:' || url.username || url.password) return;
+      const anchor = node('a', title, className);
+      anchor.href = url.href;
+      parent.append(anchor);
+    }
+
+    const motion = window.matchMedia('(prefers-reduced-motion: reduce)');
+    function animate(target, frames) {
+      if (!motion.matches && target.animate) return target.animate(frames, { duration: 190, easing: 'ease-out' });
+    }
+
+    function disclose(target, expand, finish) {
+      target.getAnimations?.().forEach(animation => animation.cancel());
+      const height = target.scrollHeight + 'px';
+      const frames = [{ height: '0px', opacity: 0 }, { height, opacity: 1 }];
+      const effect = animate(target, expand ? frames : frames.reverse());
+      if (!effect) return finish();
+      target.style.overflow = 'hidden';
+      effect.oncancel = () => { target.style.overflow = ''; };
+      effect.onfinish = () => {
+        target.style.overflow = '';
+        finish();
+      };
+    }
+
+    function accordion(label, rows, open = false) {
+      const details = document.createElement('details');
+      details.open = open;
+      details.append(node('summary', label));
+      for (const [name, value] of rows) {
+        if (!value) continue;
+        const line = document.createElement('p');
+        line.append(node('strong', name + ' · '), value);
+        details.append(line);
+      }
+      return details;
+    }
+
+    function card(item, calendar, tab, now) {
+      const article = document.createElement('article');
+      const title = node(calendar ? 'h3' : 'h2', item.titulo);
+      title.tabIndex = -1;
+      const top = node('div', '', 'mp-actions mp-cardtop');
+      const badge = node('span', states.get(item.temporal), 'mp-state');
+      badge.dataset.status = item.temporal;
+      top.append(node('span', item.responsable, 'mp-meta'), badge);
+      article.append(top, title, node('p', item.principal, 'mp-section'));
+      const bottom = node('div', '', 'mp-bottom');
+      const date = item.temporal === 'abierto' || item.temporal === 'finalizado'
+        ? item.cierre || item.inicio : item.inicio || item.fechaPublicacion;
+      const prefix = item.temporal === 'finalizado' ? 'Cerró el ' : item.cierre === date ? 'Hasta el ' :
+        item.temporal === 'sin-fecha' ? 'Publicación · ' : 'Inicio · ';
+      const dateLabel = date ? prefix + shortDate.format(new Date(date)) : 'Sin fecha';
+      const toggle = node('button', 'Ver detalles');
+      toggle.type = 'button';
+      const info = node('div', '', 'mp-info');
+      info.id = 'mp-info-' + (item.sessionId || item.id);
+      info.hidden = true;
+      toggle.setAttribute('aria-controls', info.id);
+      toggle.setAttribute('aria-expanded', 'false');
+      toggle.setAttribute('aria-label', 'Ver detalles de ' + item.titulo);
+      toggle.addEventListener('click', () => {
+        const expand = toggle.getAttribute('aria-expanded') !== 'true';
+        toggle.setAttribute('aria-expanded', String(expand));
+        toggle.textContent = expand ? 'Ocultar detalles' : 'Ver detalles';
+        toggle.setAttribute('aria-label', toggle.textContent + ' de ' + item.titulo);
+        info.hidden = false;
+        disclose(info, expand, () => { info.hidden = !expand; });
+      });
+      bottom.append(node('span', dateLabel, 'mp-date'), toggle);
+      article.append(bottom);
+      info.append(node('p', item.descripcion), node('p', item.meta, 'mp-meta'));
+      if (item.temporal === 'abierto' && tab === 'todos') {
+        addLink(info, 'Participar', item.enlaceParticipacion, 'mp-cta');
+      }
+      info.append(accordion('Objetivo y alcance', [
+        ['Objetivo', item.objetivo], ['Alcance', item.alcance], ['Dirigido a', item.gruposValor.join(', ')],
+        ['Secciones', item.temas], ['Etiquetas', item.etiquetas?.join(', ')],
+        ['Publicación', format(item.fechaPublicacion)], ['Actualización', format(item.actualizacion)]
+      ]));
+      const exercise = item.ejercicio || item;
+      const channels = accordion('Participación y accesibilidad', [
+        ['Inicio', format(exercise.inicio)], ['Cierre', format(exercise.cierre)], ['Lugar', exercise.lugar],
+        ['Canales', item.canales?.join(', ')], ['Indicaciones', item.instrucciones],
+        ['Contacto', item.contactoPublico], ['Accesibilidad', item.accesibilidad]
+      ]);
+      if (channels.childElementCount > 1) info.append(channels);
+      if (item.eventos?.length) {
+        const events = accordion('Eventos', [], tab === 'eventos');
+        for (const event of item.eventos) {
+          const state = status(event, now);
+          const box = node('div', '', 'mp-event');
+          box.append(node('strong', event.titulo + ' · ' + states.get(state)),
+            node('p', format(event.inicio) + ' – ' + format(event.cierre)),
+            node('p', [event.modalidad, event.lugar].filter(Boolean).join(' · ')));
+          if (state === 'abierto' && status(exercise, now) === 'abierto') {
+            addLink(box, 'Entrar al evento', event.enlaceParticipacion);
+          }
+          events.append(box);
+        }
+        if (tab === 'eventos') info.prepend(events);
+        else info.append(events);
+      }
+      for (const [key, label] of [['documentos','Documentos'], ['publicaciones','Publicaciones'], ['resultados','Resultados y compromisos']]) {
+        const results = key === 'resultados';
+        if (!results && !item[key]?.length) continue;
+        const details = accordion(label, results ? [['Retroalimentación', feedback[item.retroalimentacion]]] : [], tab === key);
+        for (const resource of item[key] || []) {
+          const date = resource.fecha ? ' · ' + format(resource.fecha) : '';
+          addLink(details, resource.titulo + date, resource.url);
+        }
+        if (results) {
+          for (const text of item.compromisos || []) details.append(node('p', 'Compromiso · ' + text));
+        }
+        if (tab === key) info.prepend(details);
+        else info.append(details);
+      }
+      for (const details of info.querySelectorAll('details')) {
+        const body = node('div', '');
+        body.append(...Array.from(details.children).slice(1));
+        details.append(body);
+        details.querySelector('summary').addEventListener('click', event => {
+          if (motion.matches) return;
+          event.preventDefault();
+          const expand = !details.open;
+          details.open = true;
+          disclose(body, expand, () => { details.open = expand; });
+        });
+      }
+      article.append(info);
+      return article;
+    }
+
+    function init(data) {
+      const options = rows => new Map(rows.map(row => [row.id, row.nombre]));
+      const areas = options(data.dependencias);
+      const sections = options(data.secciones);
+      const types = options(data.tipos);
+      const centers = options(data.centrosZonales);
+      const initial = new URLSearchParams(location.search);
+      const originId = initial.get('origen') || initial.get('seccion');
+      const origin = sections.get(originId);
+      if (origin) {
+        find('.mp-context').textContent = 'Sección de origen · ' + origin;
+        find('.mp-context').hidden = false;
+      }
+      const years = [...new Set(data.ejercicios.map(item => item.vigencia).filter(Boolean))].sort().reverse();
+      const catalogs = { seccion: sections, tipo: types, estado: states,
+        vigencia: new Map(years.map(year => [String(year), String(year)])) };
+      const items = data.ejercicios.map(item => {
+        const secciones = [item.seccionPrincipal, ...(item.seccionesRelacionadas || [])];
+        const principal = sections.get(item.seccionPrincipal);
+        const temas = secciones.map(id => sections.get(id)).join(', ');
+        const meta = [labels[item.ambito], areas.get(item.dependencia), centers.get(item.centroZonal), types.get(item.tipo), item.vigencia]
+          .filter(Boolean).join(' · ');
+        const resources = ['eventos', 'documentos', 'publicaciones', 'resultados']
+          .flatMap(key => (item[key] || []).map(entry => entry.titulo));
+        const index = normalize([item.titulo, item.descripcion, item.lugar, item.objetivo, item.etiquetas, ...resources, temas, meta].join(' '));
+        return { ...item, responsable: areas.get(item.dependencia), principal, secciones, temas, meta, index };
+      });
+      const sessions = items.flatMap(item => (item.eventos || []).map(event => ({
+        ...item, sessionId: event.id, inicio: event.inicio, cierre: event.cierre, modalidad: event.modalidad,
+        titulo: event.titulo + ' · ' + item.titulo, eventos: [event], ejercicio: item
+      })));
+      const calendarYears = new Set([today().slice(0, 4)]);
+      for (const item of [...items, ...sessions]) {
+        const date = item.inicio || item.cierre;
+        if (date) calendarYears.add(date.slice(0, 4));
+      }
+      catalogs.anio = new Map([...calendarYears].sort().reverse().map(year => [year, year]));
+      catalogs.mes = new Map(Array.from({ length: 12 }, (_, i) => [
+        String(i + 1).padStart(2, '0'), new Intl.DateTimeFormat('es-CO', { month: 'long' }).format(new Date(2020, i, 1))
+      ]));
+
+      function chips() {
+        const group = find('.mp-chips');
+        group.replaceChildren();
+        for (const [key, name] of Object.entries(filterNames)) {
+          if (!params.get(key)) continue;
+          const value = params.get(key);
+          const label = (key === 'ambito' ? labels[value] : catalogs[key]?.get(value)) || value;
+          const remove = node('button', name + ' · ' + label + ' ×');
+          remove.type = 'button';
+          remove.setAttribute('aria-label', 'Quitar filtro ' + name + ' ' + label);
+          remove.addEventListener('click', () => {
+            if (key === 'q') search.value = '';
+            change(key, '');
+            (group.firstElementChild || search).focus();
+          });
+          group.append(remove);
+        }
+      }
+
+      let params;
+      let timer;
+      let transition;
+      const boundaries = items.flatMap(item => [item, ...(item.eventos || [])])
+        .flatMap(entry => [entry.inicio, entry.cierre]).filter(Boolean).map(Date.parse).sort((a,b) => a - b);
+      function render(added = false) {
+        clearTimeout(timer);
+        params = new URLSearchParams(location.search);
+        if (params.get('estado') === 'vigente') params.set('estado', 'abierto');
+        const tab = tabs.find(button => button.dataset.tab === params.get('consulta'))?.dataset.tab || 'todos';
+        for (const button of tabs) {
+          const active = button.dataset.tab === tab;
+          button.tabIndex = active ? 0 : -1;
+          button.setAttribute('aria-selected', String(active));
+          if (active) find('#mp-consulta').setAttribute('aria-labelledby', button.id);
+        }
+        const scope = params.get('ambito');
+        if (!Object.hasOwn(labels, scope)) params.delete('ambito');
+        catalogs.area = options(data.dependencias.filter(row => !params.has('ambito') || row.ambito === scope));
+        const calendar = params.get('vista') === 'calendario';
+        find('.mp-agenda').hidden = !calendar;
+        if (!calendar) dateKeys.forEach(key => params.delete(key));
+        if (!catalogs.area.has(params.get('area'))) params.delete('area');
+        catalogs.centro = options(data.centrosZonales.filter(row => row.dependencia === params.get('area')));
+        find('[data-center]').hidden = !catalogs.centro.size;
+        find('[data-area-label]').textContent = params.get('ambito') === 'regional' ? 'Regional'
+          : params.get('ambito') === 'misional' ? 'Área misional' : 'Dependencia';
+        for (const field of fields) {
+          const key = field.dataset.key;
+          if (key === 'q') {
+            field.value = (params.get(key) || '').slice(0, 150);
+            continue;
+          }
+          if (field.type === 'date') {
+            field.value = params.get(key) || '';
+            if (!field.value) params.delete(key);
+            continue;
+          }
+          const choices = catalogs[key];
+          if (!choices.has(params.get(key))) params.delete(key);
+          field.replaceChildren(new Option('Cualquiera', ''));
+          for (const [id, name] of choices) field.add(new Option(name, id));
+          field.value = params.get(key) || '';
+        }
+        chips();
+        for (const button of root.querySelectorAll('[data-scope], [data-view]')) {
+          const active = button.hasAttribute('data-scope')
+            ? button.dataset.scope === (params.get('ambito') || '')
+            : button.dataset.view === (calendar ? 'calendario' : 'lista');
+          button.setAttribute('aria-pressed', String(active));
+        }
+        const now = Date.now();
+        clearTimeout(transition);
+        const nextBoundary = boundaries.find(time => time > now);
+        if (nextBoundary) transition = setTimeout(() => render(), Math.min(nextBoundary - now + 10, 2147483647));
+        const query = normalize(search.value.trim());
+        const byEvent = tab === 'eventos' && calendar;
+        const matches = (byEvent ? sessions : items).filter(item => {
+          item.temporal = status(item, now);
+          if (calendar) {
+            const day = (item.inicio || item.cierre || '').slice(0, 10);
+            if (!day || (params.has('anio') && day.slice(0, 4) !== params.get('anio')) ||
+                (params.has('mes') && day.slice(5, 7) !== params.get('mes')) ||
+                (params.has('desde') && day < params.get('desde')) ||
+                (params.has('hasta') && day > params.get('hasta'))) return false;
+          }
+          return (tab === 'todos' || item[tab]?.length) && item.index.includes(query) &&
+            (!params.has('centro') || item.centroZonal === params.get('centro')) &&
+            (!params.has('seccion') || item.secciones?.includes(params.get('seccion'))) &&
+            (!params.has('area') || item.dependencia === params.get('area')) &&
+            (!params.has('ambito') || item.ambito === params.get('ambito')) &&
+            (!params.has('tipo') || item.tipo === params.get('tipo')) &&
+            (!params.has('estado') || item.temporal === params.get('estado')) &&
+            (!params.has('vigencia') || String(item.vigencia) === params.get('vigencia'));
+        });
+        const rank = { abierto: 0, proximo: 1, 'sin-fecha': 2, finalizado: 3 };
+        const activity = item => item.inicio || item.cierre;
+        matches.sort((a, b) => {
+          if (calendar) return Date.parse(activity(a)) - Date.parse(activity(b));
+          const difference = rank[a.temporal] - rank[b.temporal];
+          if (difference) return difference;
+          if (a.temporal === 'finalizado') return Date.parse(b.cierre) - Date.parse(a.cierre);
+          if (a.temporal === 'sin-fecha') return (b.fechaPublicacion || '').localeCompare(a.fechaPublicacion || '');
+          return Date.parse(activity(a)) - Date.parse(activity(b));
+        });
+        const page = Number(params.get('pagina'));
+        const limit = Number.isSafeInteger(page) && page > 0 ? page * pageSize : pageSize;
+        const visible = matches.slice(0, limit);
+        const unit = byEvent ? 'evento' : 'espacio';
+        count.textContent = matches.length + ' ' + unit + (matches.length === 1 ? '' : 's');
+        if (visible.length < matches.length) count.textContent += ' · ' + visible.length + ' visibles';
+        const offset = added && list.querySelectorAll('article').length < visible.length
+          ? list.querySelectorAll('article').length : 0;
+        if (!offset) list.replaceChildren();
+        let previous = calendar && offset ? month.format(new Date(activity(matches[offset - 1]))) : '';
+        for (const item of visible.slice(offset)) {
+          if (calendar) {
+            const group = month.format(new Date(activity(item)));
+            if (previous !== group) list.append(node('h2', group, 'mp-month'));
+            previous = group;
+          }
+          const entry = card(item, calendar, tab, now);
+          list.append(entry);
+          if (added) animate(entry, [{ opacity: .3, transform: 'translateY(4px)' }, { opacity: 1, transform: 'none' }]);
+        }
+        if (!matches.length) {
+          let message = 'Prueba con otros filtros o limpia la búsqueda.';
+          if (calendar) message = 'Sin actividades con fecha para esta selección. Consulta también el listado.';
+          if (params.has('desde') && params.has('hasta') && params.get('desde') > params.get('hasta')) {
+            message = 'La fecha inicial debe ser anterior o igual a la final.';
+          }
+          if (!items.length) message = 'Aún no hay espacios publicados. Vuelve a consultar esta página más adelante.';
+          list.append(node('p', message, 'mp-empty'));
+        }
+        more.hidden = visible.length >= matches.length;
+        if (offset) list.querySelectorAll('article')[offset]?.querySelector('h2,h3').focus();
+      }
+
+      function change(key, value) {
+        const url = new URL(location.href);
+        const next = url.searchParams;
+        if (origin && (key === 'seccion' || key === 'clear')) next.set('origen', originId);
+        const set = (name, text) => text ? next.set(name, text) : next.delete(name);
+        if (key === 'clear') {
+          for (const name of Object.keys(filterNames)) next.delete(name);
+        } else {
+          set('q', search.value.trim());
+          if (key === 'ambito') next.delete('area');
+          if (key === 'ambito' || key === 'area') next.delete('centro');
+          if (key === 'vista' && value === 'lista') dateKeys.forEach(name => next.delete(name));
+          if (key === 'periodo') {
+            dateKeys.forEach(name => next.delete(name));
+            next.delete('estado');
+            if (value === 'actual') {
+              next.set('anio', today().slice(0, 4));
+              next.set('mes', today().slice(5, 7));
+            } else if (value !== 'limpiar') next.set('estado', value);
+          } else if (key) set(key, value);
+        }
+        const append = key === 'pagina' && search.value.trim() === (params.get('q') || '');
+        if (!append) next.delete('pagina');
+        if (url.href !== location.href) history.pushState(history.state, '', url);
+        render(append);
+        if (!append) animate(count, [{ backgroundColor: '#b8e0b2' }, { backgroundColor: 'transparent' }]);
+      }
+
+      render();
+      find('.mp-panel').hidden = false;
+      find('.mp-tabs').hidden = false;
+      for (const button of root.querySelectorAll('[data-period]')) {
+        button.addEventListener('click', () => change('periodo', button.dataset.period));
+      }
+      filters.addEventListener('click', () => {
+        const panel = find('#mp-filtros');
+        const expand = filters.getAttribute('aria-expanded') !== 'true';
+        filters.setAttribute('aria-expanded', String(expand));
+        panel.hidden = false;
+        disclose(panel, expand, () => { panel.hidden = !expand; });
+      });
+      tabs.forEach((button, index) => {
+        button.addEventListener('click', () => change('consulta', button.dataset.tab === 'todos' ? '' : button.dataset.tab));
+        button.addEventListener('keydown', event => {
+          const targets = { ArrowLeft: index - 1, ArrowRight: index + 1, Home: 0, End: tabs.length - 1 };
+          if (!Object.hasOwn(targets, event.key)) return;
+          event.preventDefault();
+          const target = tabs[(targets[event.key] + tabs.length) % tabs.length];
+          target.focus();
+          target.click();
+        });
+      });
+      find('.mp-tools [role="group"]').hidden = false;
+      for (const field of fields) {
+        if (field !== search) field.addEventListener('change', () => change(field.dataset.key, field.value));
+      }
+      search.addEventListener('input', () => {
+        clearTimeout(timer);
+        timer = setTimeout(() => change(), 400);
+      });
+      search.addEventListener('keydown', event => {
+        if (event.key === 'Enter') {
+          event.preventDefault();
+          change();
+        }
+      });
+      for (const button of root.querySelectorAll('[data-scope]')) {
+        button.addEventListener('click', () => change('ambito', button.dataset.scope));
+      }
+      for (const button of root.querySelectorAll('[data-view]')) {
+        button.addEventListener('click', () => change('vista', button.dataset.view));
+      }
+      find('[data-action="clear"]').addEventListener('click', () => change('clear'));
+      find('[data-action="search"]').addEventListener('click', () => change());
+      more.addEventListener('click', () => change('pagina', String(list.querySelectorAll('article').length / pageSize + 1)));
+      window.addEventListener('popstate', () => { if (root.isConnected) render(); });
+    }
+
+    try {
+      init(readData());
+    } catch {
+      count.textContent = 'No se pudieron cargar los espacios de participación.';
+    }
+  })();
+  </script>
+</section>
