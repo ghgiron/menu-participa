@@ -1,0 +1,2165 @@
+{
+  "version": "0.3.0",
+  "registros": [
+    {
+      "id": "amazonas-leticia",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Leticia",
+      "ambito": "regional",
+      "superior": "amazonas",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-aburra-norte",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Aburrá Norte",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-aburra-sur",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Aburrá Sur",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-bajo-cauca",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Bajo Cauca",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-floresta",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Floresta (Esp. en Responsabilidad Penal para Adolescentes)",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-la-meseta",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal La Meseta",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-magdalena-medio",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Magdalena Medio",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-noroccidental",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Noroccidental",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-nororiental",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Nororiental",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-occidente",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Occidente",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-occidente-medio",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Occidente Medio",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-oriente",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Oriente",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-oriente-medio",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Oriente Medio",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-penderisco",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Penderisco",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-porce-nus",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Porce Nus",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-rosales",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Rosales",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-sur-oriente",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Sur Oriente",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-suroeste",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Suroeste",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia-uraba",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Urabá",
+      "ambito": "regional",
+      "superior": "antioquia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "arauca-arauca",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Arauca",
+      "ambito": "regional",
+      "superior": "arauca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "arauca-saravena",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Saravena",
+      "ambito": "regional",
+      "superior": "arauca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "arauca-tame",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Tame",
+      "ambito": "regional",
+      "superior": "arauca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "atlantico-baranoa",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Baranoa",
+      "ambito": "regional",
+      "superior": "atlantico",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "atlantico-hipodromo",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Hipódromo",
+      "ambito": "regional",
+      "superior": "atlantico",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "atlantico-norte-centro-historico",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Norte Centro Histórico",
+      "ambito": "regional",
+      "superior": "atlantico",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "atlantico-sabanagrande",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Sabanagrande",
+      "ambito": "regional",
+      "superior": "atlantico",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "atlantico-sabanalarga",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Sabanalarga",
+      "ambito": "regional",
+      "superior": "atlantico",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "atlantico-suroccidente",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Suroccidente",
+      "ambito": "regional",
+      "superior": "atlantico",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "atlantico-suroriente",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Suroriente",
+      "ambito": "regional",
+      "superior": "atlantico",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-barrios-unidos",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Barrios Unidos",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-bosa",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Bosa",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-ciudad-bolivar",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Ciudad Bolívar",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-creer",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Creer (Esp. En Protección)",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-engativa",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Engativá",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-fontibon",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Fontibón",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-kennedy",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Kennedy",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-kennedy-central",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Kennedy Central",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-martires",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Mártires",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-rafael-uribe",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Rafael Uribe",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-san-cristobal-sur",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal San Cristóbal Sur",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-santa-fe",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Santa Fe",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-suba",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Suba",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-tunjuelito",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Tunjuelito",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-usaquen",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Usaquén",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota-usme",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Usme",
+      "ambito": "regional",
+      "superior": "bogota",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bolivar-de-la-virgen-y-turistico",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal de la Virgen y Turístico",
+      "ambito": "regional",
+      "superior": "bolivar",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bolivar-el-carmen-de-bolivar",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal El Carmen de Bolívar",
+      "ambito": "regional",
+      "superior": "bolivar",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bolivar-historico-y-del-caribe-norte",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Histórico y del Caribe Norte",
+      "ambito": "regional",
+      "superior": "bolivar",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bolivar-industrial-de-la-bahia",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Industrial de la Bahia",
+      "ambito": "regional",
+      "superior": "bolivar",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bolivar-magangue",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Magangué",
+      "ambito": "regional",
+      "superior": "bolivar",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bolivar-mompox",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Mompox",
+      "ambito": "regional",
+      "superior": "bolivar",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bolivar-simiti",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Simití",
+      "ambito": "regional",
+      "superior": "bolivar",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bolivar-turbaco",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Turbaco",
+      "ambito": "regional",
+      "superior": "bolivar",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "boyaca-chiquinquira",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Chiquinquirá",
+      "ambito": "regional",
+      "superior": "boyaca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "boyaca-ciudad-del-sol",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Ciudad del Sol (Esp. en Prevención)",
+      "ambito": "regional",
+      "superior": "boyaca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "boyaca-duitama",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Duitama",
+      "ambito": "regional",
+      "superior": "boyaca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "boyaca-el-cocuy",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal El Cocuy",
+      "ambito": "regional",
+      "superior": "boyaca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "boyaca-garagoa",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Garagoa",
+      "ambito": "regional",
+      "superior": "boyaca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "boyaca-miraflores",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Miraflores",
+      "ambito": "regional",
+      "superior": "boyaca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "boyaca-moniquira",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Moniquirá",
+      "ambito": "regional",
+      "superior": "boyaca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "boyaca-otanche",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Otanche",
+      "ambito": "regional",
+      "superior": "boyaca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "boyaca-puerto-boyaca",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Puerto Boyacá",
+      "ambito": "regional",
+      "superior": "boyaca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "boyaca-soata",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Soatá",
+      "ambito": "regional",
+      "superior": "boyaca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "boyaca-tunja-1",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Tunja 1 (Esp. En Prevención)",
+      "ambito": "regional",
+      "superior": "boyaca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "boyaca-tunja-2",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Tunja 2 (Esp. En Protección)",
+      "ambito": "regional",
+      "superior": "boyaca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "caldas-del-cafe",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal del Café",
+      "ambito": "regional",
+      "superior": "caldas",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "caldas-manizales-1",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Manizales 1 (Esp. En Prevención)",
+      "ambito": "regional",
+      "superior": "caldas",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "caldas-manizales-2",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Manizales 2 (Esp. en Protección)",
+      "ambito": "regional",
+      "superior": "caldas",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "caldas-norte",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Norte",
+      "ambito": "regional",
+      "superior": "caldas",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "caldas-occidente",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Occidente",
+      "ambito": "regional",
+      "superior": "caldas",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "caldas-oriente",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Oriente",
+      "ambito": "regional",
+      "superior": "caldas",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "caldas-sur-oriente",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Sur Oriente",
+      "ambito": "regional",
+      "superior": "caldas",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "caqueta-belen-de-los-andaquies",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Belén De Los Andaquíes",
+      "ambito": "regional",
+      "superior": "caqueta",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "caqueta-florencia-1",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Florencia 1 (Esp. En Prevención)",
+      "ambito": "regional",
+      "superior": "caqueta",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "caqueta-florencia-2",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Florencia 2 (Esp. en Protección)",
+      "ambito": "regional",
+      "superior": "caqueta",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "caqueta-puerto-rico",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Puerto Rico",
+      "ambito": "regional",
+      "superior": "caqueta",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "casanare-paz-de-ariporo",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Paz de Ariporo",
+      "ambito": "regional",
+      "superior": "casanare",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "casanare-villanueva",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Villanueva",
+      "ambito": "regional",
+      "superior": "casanare",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "casanare-yopal-flor-amarillo",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Yopal Flor Amarillo (Esp. Promoción y Prevención)",
+      "ambito": "regional",
+      "superior": "casanare",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cauca-centro",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Centro",
+      "ambito": "regional",
+      "superior": "cauca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cauca-costa-pacifica",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Costa Pacífica",
+      "ambito": "regional",
+      "superior": "cauca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cauca-indigena",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Indígena",
+      "ambito": "regional",
+      "superior": "cauca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cauca-macizo-colombiano",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Macizo Colombiano",
+      "ambito": "regional",
+      "superior": "cauca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cauca-norte",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Norte",
+      "ambito": "regional",
+      "superior": "cauca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cauca-popayan",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Popayán",
+      "ambito": "regional",
+      "superior": "cauca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cauca-sur",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Sur",
+      "ambito": "regional",
+      "superior": "cauca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cesar-aguachica",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Aguachica",
+      "ambito": "regional",
+      "superior": "cesar",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cesar-agustin-codazzi",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Agustín Codazzi",
+      "ambito": "regional",
+      "superior": "cesar",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cesar-chiriguana",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Chiriguaná",
+      "ambito": "regional",
+      "superior": "cesar",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cesar-valledupar-dos",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Valledupar Dos (Esp. En Protección)",
+      "ambito": "regional",
+      "superior": "cesar",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cesar-valledupar-uno",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Valledupar Uno (Esp. En Prevención)",
+      "ambito": "regional",
+      "superior": "cesar",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "choco-bahia-solano",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Bahía Solano",
+      "ambito": "regional",
+      "superior": "choco",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "choco-baudo",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Baudó",
+      "ambito": "regional",
+      "superior": "choco",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "choco-istmina",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Istmina",
+      "ambito": "regional",
+      "superior": "choco",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "choco-quibdo",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Quibdó",
+      "ambito": "regional",
+      "superior": "choco",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "choco-riosucio",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Riosucio",
+      "ambito": "regional",
+      "superior": "choco",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "choco-tado",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Tadó",
+      "ambito": "regional",
+      "superior": "choco",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cordoba-cerete",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Cereté",
+      "ambito": "regional",
+      "superior": "cordoba",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cordoba-lorica",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Lorica",
+      "ambito": "regional",
+      "superior": "cordoba",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cordoba-montelibano",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Montelíbano",
+      "ambito": "regional",
+      "superior": "cordoba",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cordoba-monteria",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Montería",
+      "ambito": "regional",
+      "superior": "cordoba",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cordoba-planeta-rica",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Planeta Rica",
+      "ambito": "regional",
+      "superior": "cordoba",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cordoba-sahagun",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Sahagún",
+      "ambito": "regional",
+      "superior": "cordoba",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cordoba-san-andres-de-sotavento",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal San Andrés de Sotavento",
+      "ambito": "regional",
+      "superior": "cordoba",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cordoba-tierralta",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Tierralta",
+      "ambito": "regional",
+      "superior": "cordoba",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca-caqueza",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Cáqueza",
+      "ambito": "regional",
+      "superior": "cundinamarca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca-choconta",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Chocontá",
+      "ambito": "regional",
+      "superior": "cundinamarca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca-facatativa",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Facatativá",
+      "ambito": "regional",
+      "superior": "cundinamarca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca-fusagasuga",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Fusagasugá",
+      "ambito": "regional",
+      "superior": "cundinamarca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca-gacheta",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Gachetá",
+      "ambito": "regional",
+      "superior": "cundinamarca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca-girardot",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Girardot",
+      "ambito": "regional",
+      "superior": "cundinamarca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca-la-mesa",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal La Mesa",
+      "ambito": "regional",
+      "superior": "cundinamarca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca-pacho",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Pacho",
+      "ambito": "regional",
+      "superior": "cundinamarca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca-san-juan-de-rioseco",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal San Juan de Rioseco",
+      "ambito": "regional",
+      "superior": "cundinamarca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca-soacha",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Soacha",
+      "ambito": "regional",
+      "superior": "cundinamarca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca-soacha-centro",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Soacha Centro",
+      "ambito": "regional",
+      "superior": "cundinamarca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca-ubate",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Ubaté",
+      "ambito": "regional",
+      "superior": "cundinamarca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca-villeta",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Villeta",
+      "ambito": "regional",
+      "superior": "cundinamarca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca-zipaquira",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Zipaquirá",
+      "ambito": "regional",
+      "superior": "cundinamarca",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "guainia-inirida",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Inírida",
+      "ambito": "regional",
+      "superior": "guainia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "guaviare-san-jose-del-guaviare",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal San José del Guaviare",
+      "ambito": "regional",
+      "superior": "guaviare",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "huila-garzon",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Garzón",
+      "ambito": "regional",
+      "superior": "huila",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "huila-la-gaitana",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal La Gaitana",
+      "ambito": "regional",
+      "superior": "huila",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "huila-la-plata",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal La Plata",
+      "ambito": "regional",
+      "superior": "huila",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "huila-neiva",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Neiva",
+      "ambito": "regional",
+      "superior": "huila",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "huila-pitalito",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Pitalito",
+      "ambito": "regional",
+      "superior": "huila",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "la-guajira-fonseca",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Fonseca",
+      "ambito": "regional",
+      "superior": "la-guajira",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "la-guajira-ichitki-wayuuwaapule",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Ichitki Wayuuwaapule",
+      "ambito": "regional",
+      "superior": "la-guajira",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "la-guajira-maicao",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Maicao",
+      "ambito": "regional",
+      "superior": "la-guajira",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "la-guajira-manaure",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Manaure",
+      "ambito": "regional",
+      "superior": "la-guajira",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "la-guajira-nazareth",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Nazareth",
+      "ambito": "regional",
+      "superior": "la-guajira",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "la-guajira-riohacha-1",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Riohacha 1 (Esp. En Prevención)",
+      "ambito": "regional",
+      "superior": "la-guajira",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "la-guajira-riohacha-2",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Riohacha 2 (Esp. En Protección)",
+      "ambito": "regional",
+      "superior": "la-guajira",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "magdalena-cienaga",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Ciénaga",
+      "ambito": "regional",
+      "superior": "magdalena",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "magdalena-del-rio",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Del Río",
+      "ambito": "regional",
+      "superior": "magdalena",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "magdalena-el-banco",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal El Banco",
+      "ambito": "regional",
+      "superior": "magdalena",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "magdalena-fundacion",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Fundación",
+      "ambito": "regional",
+      "superior": "magdalena",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "magdalena-plato",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Plato",
+      "ambito": "regional",
+      "superior": "magdalena",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "magdalena-santa-ana",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Santa Ana",
+      "ambito": "regional",
+      "superior": "magdalena",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "magdalena-santa-marta-1",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Santa Marta 1",
+      "ambito": "regional",
+      "superior": "magdalena",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "magdalena-santa-marta-2",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Santa Marta 2",
+      "ambito": "regional",
+      "superior": "magdalena",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "meta-acacias",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Acacías",
+      "ambito": "regional",
+      "superior": "meta",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "meta-granada",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Granada",
+      "ambito": "regional",
+      "superior": "meta",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "meta-puerto-lopez",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Puerto López",
+      "ambito": "regional",
+      "superior": "meta",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "meta-villavicencio-dos",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Villavicencio Dos (Esp. En Protección)",
+      "ambito": "regional",
+      "superior": "meta",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "meta-villavicencio-uno",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Villavicencio Uno (Esp. En Prevención)",
+      "ambito": "regional",
+      "superior": "meta",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "narino-barbacoas",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Barbacoas",
+      "ambito": "regional",
+      "superior": "narino",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "narino-ipiales",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Ipiales",
+      "ambito": "regional",
+      "superior": "narino",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "narino-la-union",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal La Unión",
+      "ambito": "regional",
+      "superior": "narino",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "narino-pasto-1",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Pasto 1",
+      "ambito": "regional",
+      "superior": "narino",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "narino-pasto-2",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Pasto 2",
+      "ambito": "regional",
+      "superior": "narino",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "narino-remolino",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Remolino",
+      "ambito": "regional",
+      "superior": "narino",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "narino-tumaco",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Tumaco",
+      "ambito": "regional",
+      "superior": "narino",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "narino-tuquerres",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Túquerres",
+      "ambito": "regional",
+      "superior": "narino",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "norte-de-santander-cucuta-1",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Cúcuta 1",
+      "ambito": "regional",
+      "superior": "norte-de-santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "norte-de-santander-cucuta-2",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Cúcuta 2",
+      "ambito": "regional",
+      "superior": "norte-de-santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "norte-de-santander-cucuta-3",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Cúcuta 3",
+      "ambito": "regional",
+      "superior": "norte-de-santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "norte-de-santander-ocana",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Ocaña",
+      "ambito": "regional",
+      "superior": "norte-de-santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "norte-de-santander-pamplona",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Pamplona",
+      "ambito": "regional",
+      "superior": "norte-de-santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "norte-de-santander-tibu",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Tibú",
+      "ambito": "regional",
+      "superior": "norte-de-santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "putumayo-la-hormiga",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal La Hormiga",
+      "ambito": "regional",
+      "superior": "putumayo",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "putumayo-mocoa",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Mocoa",
+      "ambito": "regional",
+      "superior": "putumayo",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "putumayo-puerto-asis",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Puerto Asís",
+      "ambito": "regional",
+      "superior": "putumayo",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "putumayo-sibundoy",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Sibundoy",
+      "ambito": "regional",
+      "superior": "putumayo",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "quindio-armenia-norte",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Armenia Norte (Esp. En Promoción y Prevención)",
+      "ambito": "regional",
+      "superior": "quindio",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "quindio-armenia-sur",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Armenia Sur (Esp. En Protección)",
+      "ambito": "regional",
+      "superior": "quindio",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "quindio-calarca",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Calarcá",
+      "ambito": "regional",
+      "superior": "quindio",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "risaralda-belen-de-umbria",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Belén de Umbría",
+      "ambito": "regional",
+      "superior": "risaralda",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "risaralda-dosquebradas",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Dosquebradas",
+      "ambito": "regional",
+      "superior": "risaralda",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "risaralda-la-virginia",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal La Virginia",
+      "ambito": "regional",
+      "superior": "risaralda",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "risaralda-pereira",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Pereira",
+      "ambito": "regional",
+      "superior": "risaralda",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "risaralda-santa-rosa-de-cabal",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Santa Rosa de Cabal",
+      "ambito": "regional",
+      "superior": "risaralda",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "san-andres-los-almendros",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Los Almendros",
+      "ambito": "regional",
+      "superior": "san-andres",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "san-andres-old-providence",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Old Providence",
+      "ambito": "regional",
+      "superior": "san-andres",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "santander-antonia-santos",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Antonia Santos (Esp. En Prevención)",
+      "ambito": "regional",
+      "superior": "santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "santander-carlos-lleras-restrepo",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Carlos Lleras Restrepo",
+      "ambito": "regional",
+      "superior": "santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "santander-floridablanca",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Floridablanca",
+      "ambito": "regional",
+      "superior": "santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "santander-la-floresta",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal La Floresta (Esp. en Protección)",
+      "ambito": "regional",
+      "superior": "santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "santander-luis-carlos-galan-sarmiento",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Luis Carlos Galán Sarmiento (Esp. En Protección)",
+      "ambito": "regional",
+      "superior": "santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "santander-malaga",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Málaga",
+      "ambito": "regional",
+      "superior": "santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "santander-resurgir",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Resurgir (Esp. en Responsabilidad Penal para Adolescentes)",
+      "ambito": "regional",
+      "superior": "santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "santander-san-gil",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal San Gil",
+      "ambito": "regional",
+      "superior": "santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "santander-socorro",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Socorro",
+      "ambito": "regional",
+      "superior": "santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "santander-velez",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Vélez",
+      "ambito": "regional",
+      "superior": "santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "santander-yariguies",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Yariguíes (Esp. en Prevención)",
+      "ambito": "regional",
+      "superior": "santander",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sucre-boston",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Boston",
+      "ambito": "regional",
+      "superior": "sucre",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sucre-la-mojana",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal La Mojana",
+      "ambito": "regional",
+      "superior": "sucre",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sucre-norte",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Norte",
+      "ambito": "regional",
+      "superior": "sucre",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sucre-sincelejo",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Sincelejo",
+      "ambito": "regional",
+      "superior": "sucre",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "tolima-chaparral",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Chaparral",
+      "ambito": "regional",
+      "superior": "tolima",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "tolima-espinal",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Espinal",
+      "ambito": "regional",
+      "superior": "tolima",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "tolima-galan",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Galán (Esp. en Protección)",
+      "ambito": "regional",
+      "superior": "tolima",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "tolima-honda",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Honda",
+      "ambito": "regional",
+      "superior": "tolima",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "tolima-ibague",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Ibagué (Esp. En Prevención)",
+      "ambito": "regional",
+      "superior": "tolima",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "tolima-jordan",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Jordán (Esp. En Protección)",
+      "ambito": "regional",
+      "superior": "tolima",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "tolima-lerida",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Lérida",
+      "ambito": "regional",
+      "superior": "tolima",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "tolima-libano",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Líbano",
+      "ambito": "regional",
+      "superior": "tolima",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "tolima-melgar",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Melgar",
+      "ambito": "regional",
+      "superior": "tolima",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "tolima-purificacion",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Purificación",
+      "ambito": "regional",
+      "superior": "tolima",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-buenaventura",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Buenaventura",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-buga",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Buga",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-cartago",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Cartago",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-centro",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Centro (Esp. En Protección)",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-jamundi",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Jamundí",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-ladera",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Ladera (Esp. En Prevención)",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-nororiental",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Nororiental",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-palmira",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Palmira",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-restaurar",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Restaurar (Esp. Sistema de Responsabilidad Penal para Adolescentes)",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-roldanillo",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Roldanillo",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-sevilla",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Sevilla",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-sur",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Sur",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-suroriental",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Suroriental",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-tulua",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Tuluá",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle-yumbo",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Yumbo",
+      "ambito": "regional",
+      "superior": "valle",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1?page=1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "vaupes-mitu",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Mitú",
+      "ambito": "regional",
+      "superior": "vaupes",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "vichada-puerto-carreno",
+      "codigoOficial": null,
+      "nombre": "Centro Zonal Puerto Carreño",
+      "ambito": "regional",
+      "superior": "vichada",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    }
+  ]
+}

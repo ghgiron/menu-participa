@@ -14,6 +14,28 @@ DATA = ROOT / "04-datos/contenidos.json"
 SCHEMA = ROOT / "04-datos/schema.json"
 
 
+def catalogs():
+    """Proyecta únicamente los campos necesarios para los selectores públicos."""
+    dependencies = []
+    centers = []
+    ids = set()
+    for name in ("misionales", "regionales", "centros-zonales"):
+        path = DATA.parent / "catalogos" / (name + ".json")
+        catalog = json.loads(path.read_text(encoding="utf-8"))
+        for row in catalog["registros"]:
+            if row["id"] in ids or not row["fuente"].startswith("https://www.icbf.gov.co/"):
+                raise ValueError("Identificador repetido o fuente inválida")
+            ids.add(row["id"])
+            if not row["activo"]:
+                continue
+            option = dict(id=row["id"], nombre=row["nombre"])
+            if name == "centros-zonales":
+                centers.append(dict(**option, dependencia=row["superior"]))
+            else:
+                dependencies.append(dict(**option, ambito=row["ambito"]))
+    return dict(dependencias=dependencies, centrosZonales=centers)
+
+
 class Block(HTMLParser):
     def __init__(self, source):
         super().__init__()
@@ -127,10 +149,15 @@ if __name__ == "__main__":
     parser.add_argument("--actualizar", action="store_true")
     args = parser.parse_args()
     data = json.loads(DATA.read_text(encoding="utf-8"))
+    options = catalogs()
+    if not args.actualizar and any(data[key] != value for key, value in options.items()):
+        raise ValueError("Catálogos desactualizados")
+    data.update(options)
     source = HTML.read_bytes().decode("utf-8")
     block = Block(source)
     updated = block.replace(data)
     if args.actualizar:
+        DATA.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
         HTML.write_bytes(updated.encode("utf-8"))
     elif block.read() != data or "<" in source[block.start:block.end]:
         raise ValueError("Actualizar el fragmento con --actualizar")

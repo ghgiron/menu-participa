@@ -1,0 +1,335 @@
+{
+  "version": "0.3.0",
+  "registros": [
+    {
+      "id": "amazonas",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Amazonas",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "antioquia",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Antioquia",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "arauca",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Arauca",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "atlantico",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Atlántico",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bogota",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Bogotá",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "bolivar",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Bolívar",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "boyaca",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Boyacá",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "caldas",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Caldas",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "caqueta",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Caquetá",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "casanare",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Casanare",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cauca",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Cauca",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cesar",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Cesar",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "choco",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Chocó",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cordoba",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Córdoba",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "cundinamarca",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Cundinamarca",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "guainia",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Guainía",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "guaviare",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Guaviare",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "huila",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Huila",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "la-guajira",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional La Guajira",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "magdalena",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Magdalena",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "meta",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Meta",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "narino",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Nariño",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "norte-de-santander",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Norte de Santander",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "putumayo",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Putumayo",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "quindio",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Quindío",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "risaralda",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Risaralda",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "san-andres",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional San Andrés",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "santander",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Santander",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sucre",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Sucre",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "tolima",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Tolima",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "valle",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Valle",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "vaupes",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Vaupés",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "vichada",
+      "codigoOficial": null,
+      "nombre": "Dirección Regional Vichada",
+      "ambito": "regional",
+      "superior": null,
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
+      "actualizacion": "2026-12-14"
+    }
+  ]
+}

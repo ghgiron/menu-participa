@@ -1,0 +1,175 @@
+{
+  "version": "0.3.0",
+  "registros": [
+    {
+      "id": "primera-infancia",
+      "codigoOficial": null,
+      "nombre": "Dirección de Primera Infancia",
+      "ambito": "misional",
+      "superior": "Subdirección General",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sub-atencion-integral-institucional",
+      "codigoOficial": null,
+      "nombre": "Subdirección de Atención Integral Institucional",
+      "ambito": "misional",
+      "superior": "primera-infancia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sub-atencion-integral-familiar-comunitaria",
+      "codigoOficial": null,
+      "nombre": "Subdirección de Atención Integral Familiar Comunitaria",
+      "ambito": "misional",
+      "superior": "primera-infancia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sub-atencion-integral-propia-e-intercultural",
+      "codigoOficial": null,
+      "nombre": "Subdirección de Atención Integral Propia e Intercultural",
+      "ambito": "misional",
+      "superior": "primera-infancia",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "infancias-adolescencias",
+      "codigoOficial": null,
+      "nombre": "Dirección de Infancias y Adolescencias",
+      "ambito": "misional",
+      "superior": "Subdirección General",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sub-atencion-integral-a-ninos-ninas-y-adolescentes",
+      "codigoOficial": null,
+      "nombre": "Subdirección de Atención Integral a Niños, Niñas y Adolescentes",
+      "ambito": "misional",
+      "superior": "infancias-adolescencias",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sub-prevencion-integral-de-vulneraciones-a-ninos-ninas-y-adolescentes",
+      "codigoOficial": null,
+      "nombre": "Subdirección de Prevención Integral de Vulneraciones a Niños, Niñas y Adolescentes",
+      "ambito": "misional",
+      "superior": "infancias-adolescencias",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "familias-comunidades-pueblos",
+      "codigoOficial": null,
+      "nombre": "Dirección de Familias, Comunidades y Pueblos",
+      "ambito": "misional",
+      "superior": "Subdirección General",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sub-familias-y-comunidades",
+      "codigoOficial": null,
+      "nombre": "Subdirección de Familias y Comunidades",
+      "ambito": "misional",
+      "superior": "familias-comunidades-pueblos",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sub-pueblos-etnicos-y-campesinos",
+      "codigoOficial": null,
+      "nombre": "Subdirección de Pueblos Étnicos y Campesinos",
+      "ambito": "misional",
+      "superior": "familias-comunidades-pueblos",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "nutricion",
+      "codigoOficial": null,
+      "nombre": "Dirección de Nutrición",
+      "ambito": "misional",
+      "superior": "Subdirección General",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sub-gestion-estrategica-para-el-derecho-humano-a-la-alimentacion",
+      "codigoOficial": null,
+      "nombre": "Subdirección de Gestión Estratégica para el Derecho Humano a la Alimentación",
+      "ambito": "misional",
+      "superior": "nutricion",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sub-atencion-en-alimentacion-y-nutricion",
+      "codigoOficial": null,
+      "nombre": "Subdirección de Atención en Alimentación y Nutrición",
+      "ambito": "misional",
+      "superior": "nutricion",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "proteccion-especial",
+      "codigoOficial": null,
+      "nombre": "Dirección de Protección Especial",
+      "ambito": "misional",
+      "superior": "Subdirección General",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sub-restablecimiento-de-derechos",
+      "codigoOficial": null,
+      "nombre": "Subdirección de Restablecimiento de Derechos",
+      "ambito": "misional",
+      "superior": "proteccion-especial",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sub-responsabilidad-penal",
+      "codigoOficial": null,
+      "nombre": "Subdirección de Responsabilidad Penal",
+      "ambito": "misional",
+      "superior": "proteccion-especial",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    },
+    {
+      "id": "sub-adopciones",
+      "codigoOficial": null,
+      "nombre": "Subdirección de Adopciones",
+      "ambito": "misional",
+      "superior": "proteccion-especial",
+      "activo": true,
+      "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
+      "actualizacion": "2026-12-14"
+    }
+  ]
+}
