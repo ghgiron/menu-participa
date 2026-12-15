@@ -111,11 +111,11 @@ def sample(today):
     return data
 
 
-if __name__ == "__main__":
-    today = datetime.now(ZoneInfo("America/Bogota")).replace(hour=9, minute=0, second=0, microsecond=0)
-    fragment = Block(HTML.read_text(encoding="utf-8")).replace(sample(today))
+def generate(data):
+    fragment = Block(HTML.read_text(encoding="utf-8")).replace(data)
     fragment = '<p lang="es" style="text-align:center;color:#704900;font:14px system-ui">Demostración · Ejercicios y enlaces ficticios</p>\n' + fragment
     DRUPAL.write_text(fragment, encoding="utf-8")
+    fragment = fragment.replace("<h2>Espacios de participación</h2>", "<h1>Espacios de participación</h1>", 1)
     DEMO.write_text("""<!doctype html>
 <html lang="es">
 <head>
@@ -125,3 +125,8 @@ if __name__ == "__main__":
 </head>
 <body style="margin:0">
 """ + fragment + "</body>\n</html>\n", encoding="utf-8")
+
+
+if __name__ == "__main__":
+    today = datetime.now(ZoneInfo("America/Bogota")).replace(hour=9, minute=0, second=0, microsecond=0)
+    generate(sample(today))
