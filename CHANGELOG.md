@@ -2,6 +2,13 @@
 
 ## Sin publicar
 
+### Corrección visual 0.3.1
+
+- Escala tipográfica, espaciado, controles y puntos de quiebre independientes de la raíz de Drupal.
+- Encabezado explícito en cada fragmento y jerarquía de títulos adaptada al nivel elegido.
+- Pruebas en Chrome con cuatro tamaños de raíz, reglas globales simuladas y zoom del 100 % y 200 %.
+- Diagnóstico con mediciones y capturas antes y después bajo el tema institucional y en la demo local.
+
 ### Revisión funcional 0.3.0
 
 - Encabezado adaptado a Drupal, tarjetas compactas y transiciones compatibles con movimiento reducido.

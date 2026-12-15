@@ -15,13 +15,15 @@ El proyecto organiza el portal público de participación ciudadana y su gestor 
 
 Git conserva las carpetas vacías mediante archivos `.gitkeep`. El contenido de referencias, datos, respaldos y publicaciones se excluye por defecto. Para versionar material autorizado, revisa su contenido y agrega una excepción específica en `.gitignore`. El archivo preexistente `consulta-ciudadana.html` permanece en la copia de trabajo local.
 
-## Vista previa 0.3
+## Vista previa 0.3.1
 
-Abre la [demostración local](02-portal-publico/demo-espacios-participacion.html) en un navegador. Incluye 24 ejemplos ficticios. Los enlaces de ejemplo apuntan a example.org. El encabezado propio aparece cuando el tema carece de un título principal visible. [Escritorio](docs/capturas/escritorio.png) · [Móvil](docs/capturas/movil.png)
+Abre la [demostración local](02-portal-publico/demo-espacios-participacion.html) en un navegador. Incluye 24 ejemplos ficticios. Los enlaces de ejemplo apuntan a example.org. [Escritorio](docs/capturas/escritorio.png) · [Móvil](docs/capturas/movil.png)
+
+El título se configura directamente en el marcado de `.mp-heading`. La demo local utiliza `h1`. Los fragmentos Drupal utilizan `h2` bajo el título principal del tema. Si el tema ya muestra el mismo texto, añade el atributo `hidden` al `h2` del componente. Si el componente aporta el título principal, cambia ambas etiquetas del título a `h1`. Consulta las [mediciones, las capturas comparativas y el patrón de aislamiento](docs/aislamiento-v031.md).
 
 Prueba las pestañas con las flechas, Inicio y Fin. Selecciona ámbito, dependencia, centro zonal y vigencia. Abre Más filtros para elegir sección, tipo y estado. Quita cada filtro con su botón. Prueba `?seccion=6.2.3&ambito=regional&consulta=eventos`. En Eventos, cambia a Calendario para ver las sesiones por fecha. La pestaña Resultados abre la devolución y los compromisos.
 
-Para probar en un borrador Full HTML usa el [fragmento de demostración](02-portal-publico/demo-drupal.html). Consulta el [informe y checklist institucional](docs/pruebas-v03.md), el [diccionario de datos](docs/diccionario-de-datos.md) y la [solicitud de fase 3](docs/fase-3.md).
+Para probar en un borrador Full HTML usa el [fragmento de demostración](02-portal-publico/demo-drupal.html). Consulta la [regresión de aislamiento](docs/aislamiento-v031.md), el [checklist institucional](docs/pruebas-v03.md), el [diccionario de datos](docs/diccionario-de-datos.md) y la [solicitud de fase 3](docs/fase-3.md).
 
 ## Espacios de participación
 
