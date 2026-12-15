@@ -2,6 +2,11 @@
 
 ## Sin publicar
 
+### Acceso desde el home 0.4.1
+
+- Tarjeta adaptable y autocontenida para explorar Espacios de participación. Incluye un enlace único a la página temporal y referencias a eventos, publicaciones y resultados.
+- Demostración local, capturas de escritorio y móvil y ubicación recomendada entre la bienvenida y la cuadrícula del home.
+
 ### Revisión funcional 0.4.0
 
 - Búsqueda instantánea con borrado de texto y menús desplegables propios. Área misional, Regional y Dependencia responsable incluyen búsqueda interna.
