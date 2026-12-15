@@ -62,6 +62,10 @@ privado/
 !/04-datos/catalogos/regionales.json
 !/04-datos/catalogos/misionales.json
 !/04-datos/catalogos/centros-zonales.json
+!/04-datos/catalogos/dependencias.json
+!/04-datos/catalogos/modalidades.json
+!/04-datos/catalogos/secciones.json
+!/04-datos/catalogos/tipos.json
 /05-backups/*
 !/05-backups/.gitkeep
 /06-publicaciones/*

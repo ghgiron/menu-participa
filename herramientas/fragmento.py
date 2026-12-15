@@ -8,32 +8,15 @@ from urllib.parse import urlsplit
 
 from jsonschema import Draft202012Validator, FormatChecker
 
+if __package__:
+    from .catalogos import catalogs
+else:
+    from catalogos import catalogs
+
 ROOT = Path(__file__).resolve().parents[1]
 HTML = ROOT / "02-portal-publico/espacios-participacion.html"
 DATA = ROOT / "04-datos/contenidos.json"
 SCHEMA = ROOT / "04-datos/schema.json"
-
-
-def catalogs():
-    """Proyecta únicamente los campos necesarios para los selectores públicos."""
-    dependencies = []
-    centers = []
-    ids = set()
-    for name in ("misionales", "regionales", "centros-zonales"):
-        path = DATA.parent / "catalogos" / (name + ".json")
-        catalog = json.loads(path.read_text(encoding="utf-8"))
-        for row in catalog["registros"]:
-            if row["id"] in ids or not row["fuente"].startswith("https://www.icbf.gov.co/"):
-                raise ValueError("Identificador repetido o fuente inválida")
-            ids.add(row["id"])
-            if not row["activo"]:
-                continue
-            option = dict(id=row["id"], nombre=row["nombre"])
-            if name == "centros-zonales":
-                centers.append(dict(**option, dependencia=row["superior"]))
-            else:
-                dependencies.append(dict(**option, ambito=row["ambito"]))
-    return dict(dependencias=dependencies, centrosZonales=centers)
 
 
 class Block(HTMLParser):
@@ -109,21 +92,36 @@ def validate(data):
     schema = json.loads(SCHEMA.read_text(encoding="utf-8"))
     Draft202012Validator.check_schema(schema)
     Draft202012Validator(schema, format_checker=FormatChecker()).validate(data)
-    for key in ("ejercicios", "dependencias", "tipos", "centrosZonales"):
+    for key in schema["properties"].keys() - {"version"}:
         if len({row["id"] for row in data[key]}) != len(data[key]):
             raise ValueError("Identificadores duplicados en " + key)
-    areas = {row["id"]: row["ambito"] for row in data["dependencias"]}
+    owners = {row["id"]: row["ambito"] for row in data["dependencias"]}
+    areas = {row["id"] for row in data["areas"]}
+    regions = {row["id"] for row in data["regionales"]}
+    sections = {row["id"] for row in data["secciones"]}
+    modes = {row["id"]: row["requiereLugar"] for row in data["modalidades"]}
+    if areas & regions or sections != set(schema["$defs"]["ejercicio"]["properties"]["seccionPrincipal"]["enum"]):
+        raise ValueError("Catálogos territoriales o normativos inconsistentes")
     centers = {row["id"]: row["dependencia"] for row in data["centrosZonales"]}
-    if any(areas.get(area) != "regional" for area in centers.values()):
+    if any(area not in regions for area in centers.values()):
         raise ValueError("El centro zonal requiere una regional válida")
     ids = {row["id"] for row in data["ejercicios"]}
-    types = {row["id"] for row in data["tipos"]}
+    types = {row["id"] for row in data["tipos"] if row["grupo"] == "ejercicio"}
+    if any(t["id"] == "todos" for t in data["tipos"]):
+        raise ValueError("Identificador reservado para la pestaña general")
     for row in data["ejercicios"]:
-        if "dependencia" in row and areas.get(row["dependencia"]) != row.get("ambito", ""):
+        if "dependencia" in row and owners.get(row["dependencia"]) != row.get("ambito", ""):
             raise ValueError("Dependencia desconocida o ámbito incompatible")
         if "tipo" in row and row["tipo"] not in types:
             raise ValueError("Tipo desconocido")
-        if "centroZonal" in row and centers.get(row["centroZonal"]) != row["dependencia"]:
+        if not areas.issuperset(row["areas"]) or not regions.issuperset(row["regionales"]):
+            raise ValueError("Área o regional desconocida")
+        for activity in [row, *row.get("eventos", [])]:
+            if "modalidad" in activity:
+                mode = activity["modalidad"]
+                if mode not in modes or (modes[mode] and not activity.get("lugar")):
+                    raise ValueError("Modalidad desconocida o lugar obligatorio")
+        if any(centers.get(center) not in row["regionales"] for center in row["centrosZonales"]):
             raise ValueError("Centro zonal incompatible")
         if row["seccionPrincipal"] in row.get("seccionesRelacionadas", []):
             raise ValueError("Sección principal repetida")

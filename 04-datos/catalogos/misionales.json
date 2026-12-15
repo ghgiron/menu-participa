@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "registros": [
     {
       "id": "primera-infancia",
@@ -9,7 +9,8 @@
       "superior": "Subdirección General",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 10
     },
     {
       "id": "sub-atencion-integral-institucional",
@@ -19,7 +20,8 @@
       "superior": "primera-infancia",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 20
     },
     {
       "id": "sub-atencion-integral-familiar-comunitaria",
@@ -29,7 +31,8 @@
       "superior": "primera-infancia",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 30
     },
     {
       "id": "sub-atencion-integral-propia-e-intercultural",
@@ -39,7 +42,8 @@
       "superior": "primera-infancia",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 40
     },
     {
       "id": "infancias-adolescencias",
@@ -49,7 +53,8 @@
       "superior": "Subdirección General",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 50
     },
     {
       "id": "sub-atencion-integral-a-ninos-ninas-y-adolescentes",
@@ -59,7 +64,8 @@
       "superior": "infancias-adolescencias",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 60
     },
     {
       "id": "sub-prevencion-integral-de-vulneraciones-a-ninos-ninas-y-adolescentes",
@@ -69,7 +75,8 @@
       "superior": "infancias-adolescencias",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 70
     },
     {
       "id": "familias-comunidades-pueblos",
@@ -79,7 +86,8 @@
       "superior": "Subdirección General",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 80
     },
     {
       "id": "sub-familias-y-comunidades",
@@ -89,7 +97,8 @@
       "superior": "familias-comunidades-pueblos",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 90
     },
     {
       "id": "sub-pueblos-etnicos-y-campesinos",
@@ -99,7 +108,8 @@
       "superior": "familias-comunidades-pueblos",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 100
     },
     {
       "id": "nutricion",
@@ -109,7 +119,8 @@
       "superior": "Subdirección General",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 110
     },
     {
       "id": "sub-gestion-estrategica-para-el-derecho-humano-a-la-alimentacion",
@@ -119,7 +130,8 @@
       "superior": "nutricion",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 120
     },
     {
       "id": "sub-atencion-en-alimentacion-y-nutricion",
@@ -129,7 +141,8 @@
       "superior": "nutricion",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 130
     },
     {
       "id": "proteccion-especial",
@@ -139,7 +152,8 @@
       "superior": "Subdirección General",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 140
     },
     {
       "id": "sub-restablecimiento-de-derechos",
@@ -149,7 +163,8 @@
       "superior": "proteccion-especial",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 150
     },
     {
       "id": "sub-responsabilidad-penal",
@@ -159,7 +174,8 @@
       "superior": "proteccion-especial",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 160
     },
     {
       "id": "sub-adopciones",
@@ -169,7 +185,8 @@
       "superior": "proteccion-especial",
       "activo": true,
       "fuente": "https://www.icbf.gov.co/system/files/Organigrama%20DG%202026%20%281%29.pdf",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 170
     }
   ]
 }

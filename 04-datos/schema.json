@@ -5,41 +5,44 @@
   "additionalProperties": false,
   "properties": {
     "version": {
-      "const": "0.2.0"
+      "const": "0.4.0"
     },
     "secciones": {
-      "const": [
-        {
-          "id": "6.2.1",
-          "nombre": "Diagnóstico e identificación de problemas"
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "enum": [
+              "6.2.1",
+              "6.2.2",
+              "6.2.3",
+              "6.2.4",
+              "6.2.5",
+              "6.2.6"
+            ]
+          },
+          "nombre": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "activo": {
+            "type": "boolean"
+          }
         },
-        {
-          "id": "6.2.2",
-          "nombre": "Planeación y presupuesto participativo"
-        },
-        {
-          "id": "6.2.3",
-          "nombre": "Consulta ciudadana"
-        },
-        {
-          "id": "6.2.4",
-          "nombre": "Colaboración e innovación abierta"
-        },
-        {
-          "id": "6.2.5",
-          "nombre": "Rendición de cuentas"
-        },
-        {
-          "id": "6.2.6",
-          "nombre": "Control social"
-        }
-      ]
+        "required": [
+          "id",
+          "nombre",
+          "activo"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
     },
     "dependencias": {
       "type": "array",
       "items": {
         "type": "object",
-        "additionalProperties": false,
         "properties": {
           "id": {
             "type": "string",
@@ -48,6 +51,9 @@
           "nombre": {
             "type": "string",
             "pattern": "\\S"
+          },
+          "activo": {
+            "type": "boolean"
           },
           "ambito": {
             "enum": [
@@ -59,8 +65,10 @@
         "required": [
           "id",
           "nombre",
+          "activo",
           "ambito"
-        ]
+        ],
+        "additionalProperties": false
       },
       "uniqueItems": true
     },
@@ -68,7 +76,6 @@
       "type": "array",
       "items": {
         "type": "object",
-        "additionalProperties": false,
         "properties": {
           "id": {
             "type": "string",
@@ -77,12 +84,31 @@
           "nombre": {
             "type": "string",
             "pattern": "\\S"
+          },
+          "activo": {
+            "type": "boolean"
+          },
+          "grupo": {
+            "enum": [
+              "ejercicio",
+              "eventos",
+              "publicaciones",
+              "resultados",
+              "documentos"
+            ]
+          },
+          "pestana": {
+            "type": "boolean"
           }
         },
         "required": [
           "id",
-          "nombre"
-        ]
+          "nombre",
+          "activo",
+          "grupo",
+          "pestana"
+        ],
+        "additionalProperties": false
       },
       "uniqueItems": true
     },
@@ -97,12 +123,6 @@
       "type": "array",
       "items": {
         "type": "object",
-        "additionalProperties": false,
-        "required": [
-          "id",
-          "nombre",
-          "dependencia"
-        ],
         "properties": {
           "id": {
             "type": "string",
@@ -112,12 +132,105 @@
             "type": "string",
             "pattern": "\\S"
           },
+          "activo": {
+            "type": "boolean"
+          },
           "dependencia": {
             "type": "string",
             "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
           }
-        }
-      }
+        },
+        "required": [
+          "id",
+          "nombre",
+          "activo",
+          "dependencia"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "areas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "nombre": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "activo": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "nombre",
+          "activo"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "regionales": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "nombre": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "activo": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "nombre",
+          "activo"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
+    },
+    "modalidades": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "nombre": {
+            "type": "string",
+            "pattern": "\\S"
+          },
+          "activo": {
+            "type": "boolean"
+          },
+          "requiereLugar": {
+            "type": "boolean"
+          }
+        },
+        "required": [
+          "id",
+          "nombre",
+          "activo",
+          "requiereLugar"
+        ],
+        "additionalProperties": false
+      },
+      "uniqueItems": true
     }
   },
   "required": [
@@ -126,7 +239,10 @@
     "dependencias",
     "tipos",
     "ejercicios",
-    "centrosZonales"
+    "centrosZonales",
+    "areas",
+    "regionales",
+    "modalidades"
   ],
   "$defs": {
     "recurso": {
@@ -204,11 +320,8 @@
           "pattern": "-05:00$"
         },
         "modalidad": {
-          "enum": [
-            "Virtual",
-            "Presencial",
-            "Híbrida"
-          ]
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
         },
         "lugar": {
           "type": "string",
@@ -325,10 +438,6 @@
           "uniqueItems": true,
           "minItems": 1
         },
-        "centroZonal": {
-          "type": "string",
-          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
-        },
         "retroalimentacion": {
           "enum": [
             "pendiente",
@@ -343,6 +452,37 @@
           },
           "uniqueItems": true,
           "minItems": 1
+        },
+        "areas": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "uniqueItems": true
+        },
+        "regionales": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "uniqueItems": true
+        },
+        "centrosZonales": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
+          },
+          "uniqueItems": true
+        },
+        "cobertura": {
+          "enum": [
+            "nacional",
+            "territorial",
+            "sin-definir"
+          ]
         }
       },
       "required": [
@@ -357,29 +497,13 @@
         "objetivo",
         "alcance",
         "gruposValor",
-        "retroalimentacion"
+        "retroalimentacion",
+        "areas",
+        "regionales",
+        "centrosZonales",
+        "cobertura"
       ],
       "allOf": [
-        {
-          "if": {
-            "required": [
-              "modalidad"
-            ],
-            "properties": {
-              "modalidad": {
-                "enum": [
-                  "Presencial",
-                  "Híbrida"
-                ]
-              }
-            }
-          },
-          "then": {
-            "required": [
-              "lugar"
-            ]
-          }
-        },
         {
           "if": {
             "required": [
@@ -423,17 +547,26 @@
         },
         {
           "if": {
-            "required": [
-              "centroZonal"
-            ],
             "properties": {
-              "centroZonal": {}
+              "cobertura": {
+                "const": "territorial"
+              }
             }
           },
           "then": {
             "properties": {
-              "ambito": {
-                "const": "regional"
+              "regionales": {
+                "minItems": 1
+              }
+            }
+          },
+          "else": {
+            "properties": {
+              "regionales": {
+                "maxItems": 0
+              },
+              "centrosZonales": {
+                "maxItems": 0
               }
             }
           }
@@ -498,11 +631,8 @@
           "pattern": "-05:00$"
         },
         "modalidad": {
-          "enum": [
-            "Virtual",
-            "Presencial",
-            "Híbrida"
-          ]
+          "type": "string",
+          "pattern": "^[a-z0-9]+(-[a-z0-9]+)*$"
         },
         "lugar": {
           "type": "string",
@@ -513,29 +643,7 @@
           "pattern": "^https://[^\\s\\\\]+$",
           "format": "uri"
         }
-      },
-      "allOf": [
-        {
-          "if": {
-            "required": [
-              "modalidad"
-            ],
-            "properties": {
-              "modalidad": {
-                "enum": [
-                  "Presencial",
-                  "Híbrida"
-                ]
-              }
-            }
-          },
-          "then": {
-            "required": [
-              "lugar"
-            ]
-          }
-        }
-      ]
+      }
     }
   }
 }

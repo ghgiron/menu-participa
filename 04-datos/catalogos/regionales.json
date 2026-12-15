@@ -1,5 +1,5 @@
 {
-  "version": "0.3.0",
+  "version": "0.4.0",
   "registros": [
     {
       "id": "amazonas",
@@ -9,7 +9,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 10
     },
     {
       "id": "antioquia",
@@ -19,7 +20,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 20
     },
     {
       "id": "arauca",
@@ -29,7 +31,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 30
     },
     {
       "id": "atlantico",
@@ -39,7 +42,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 40
     },
     {
       "id": "bogota",
@@ -49,7 +53,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 50
     },
     {
       "id": "bolivar",
@@ -59,7 +64,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 60
     },
     {
       "id": "boyaca",
@@ -69,7 +75,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 70
     },
     {
       "id": "caldas",
@@ -79,7 +86,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 80
     },
     {
       "id": "caqueta",
@@ -89,7 +97,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 90
     },
     {
       "id": "casanare",
@@ -99,7 +108,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 100
     },
     {
       "id": "cauca",
@@ -109,7 +119,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 110
     },
     {
       "id": "cesar",
@@ -119,7 +130,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 120
     },
     {
       "id": "choco",
@@ -129,7 +141,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 130
     },
     {
       "id": "cordoba",
@@ -139,7 +152,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 140
     },
     {
       "id": "cundinamarca",
@@ -149,7 +163,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 150
     },
     {
       "id": "guainia",
@@ -159,7 +174,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 160
     },
     {
       "id": "guaviare",
@@ -169,7 +185,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 170
     },
     {
       "id": "huila",
@@ -179,7 +196,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 180
     },
     {
       "id": "la-guajira",
@@ -189,7 +207,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 190
     },
     {
       "id": "magdalena",
@@ -199,7 +218,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 200
     },
     {
       "id": "meta",
@@ -209,7 +229,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 210
     },
     {
       "id": "narino",
@@ -219,7 +240,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 220
     },
     {
       "id": "norte-de-santander",
@@ -229,7 +251,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 230
     },
     {
       "id": "putumayo",
@@ -239,7 +262,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 240
     },
     {
       "id": "quindio",
@@ -249,7 +273,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 250
     },
     {
       "id": "risaralda",
@@ -259,7 +284,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 260
     },
     {
       "id": "san-andres",
@@ -269,7 +295,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 270
     },
     {
       "id": "santander",
@@ -279,7 +306,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 280
     },
     {
       "id": "sucre",
@@ -289,7 +317,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 290
     },
     {
       "id": "tolima",
@@ -299,7 +328,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 300
     },
     {
       "id": "valle",
@@ -309,7 +339,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 310
     },
     {
       "id": "vaupes",
@@ -319,7 +350,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 320
     },
     {
       "id": "vichada",
@@ -329,7 +361,8 @@
       "superior": null,
       "activo": true,
       "fuente": "https://www.icbf.gov.co/puntos-de-atencion-icbf-1",
-      "actualizacion": "2026-12-14"
+      "actualizacion": "2026-12-14",
+      "orden": 330
     }
   ]
 }

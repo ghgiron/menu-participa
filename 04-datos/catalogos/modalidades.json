@@ -1,0 +1,32 @@
+{
+  "version": "0.4.0",
+  "registros": [
+    {
+      "id": "virtual",
+      "nombre": "Virtual",
+      "requiereLugar": false,
+      "orden": 10,
+      "codigoOficial": null,
+      "activo": true,
+      "superior": null
+    },
+    {
+      "id": "presencial",
+      "nombre": "Presencial",
+      "requiereLugar": true,
+      "orden": 20,
+      "codigoOficial": null,
+      "activo": true,
+      "superior": null
+    },
+    {
+      "id": "hibrida",
+      "nombre": "Híbrida",
+      "requiereLugar": true,
+      "orden": 30,
+      "codigoOficial": null,
+      "activo": true,
+      "superior": null
+    }
+  ]
+}

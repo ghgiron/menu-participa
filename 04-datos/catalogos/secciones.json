@@ -1,0 +1,53 @@
+{
+  "version": "0.4.0",
+  "registros": [
+    {
+      "id": "6.2.1",
+      "nombre": "Diagnóstico e identificación de problemas",
+      "codigoOficial": "6.2.1",
+      "orden": 10,
+      "activo": true,
+      "superior": null
+    },
+    {
+      "id": "6.2.2",
+      "nombre": "Planeación y presupuesto participativo",
+      "codigoOficial": "6.2.2",
+      "orden": 20,
+      "activo": true,
+      "superior": null
+    },
+    {
+      "id": "6.2.3",
+      "nombre": "Consulta ciudadana",
+      "codigoOficial": "6.2.3",
+      "orden": 30,
+      "activo": true,
+      "superior": null
+    },
+    {
+      "id": "6.2.4",
+      "nombre": "Colaboración e innovación abierta",
+      "codigoOficial": "6.2.4",
+      "orden": 40,
+      "activo": true,
+      "superior": null
+    },
+    {
+      "id": "6.2.5",
+      "nombre": "Rendición de cuentas",
+      "codigoOficial": "6.2.5",
+      "orden": 50,
+      "activo": true,
+      "superior": null
+    },
+    {
+      "id": "6.2.6",
+      "nombre": "Control social",
+      "codigoOficial": "6.2.6",
+      "orden": 60,
+      "activo": true,
+      "superior": null
+    }
+  ]
+}

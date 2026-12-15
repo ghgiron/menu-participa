@@ -1,0 +1,35 @@
+{
+  "version": "0.4.0",
+  "registros": [
+    {
+      "id": "eventos",
+      "nombre": "Eventos",
+      "grupo": "eventos",
+      "pestana": true,
+      "orden": 10,
+      "codigoOficial": null,
+      "activo": true,
+      "superior": null
+    },
+    {
+      "id": "publicaciones",
+      "nombre": "Publicaciones",
+      "grupo": "publicaciones",
+      "pestana": true,
+      "orden": 20,
+      "codigoOficial": null,
+      "activo": true,
+      "superior": null
+    },
+    {
+      "id": "resultados",
+      "nombre": "Resultados",
+      "grupo": "resultados",
+      "pestana": true,
+      "orden": 30,
+      "codigoOficial": null,
+      "activo": true,
+      "superior": null
+    }
+  ]
+}
