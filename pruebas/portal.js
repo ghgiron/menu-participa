@@ -23,7 +23,7 @@ function navigate(direction) {
 
 async function run() {
   const elapsed = performance.now() - start;
-  check(get('h1').hidden, 'Título principal externo');
+  check(!get('h1') && get('.mp-heading h2').offsetHeight > 0, 'Encabezado explícito en Drupal');
   check(elapsed < 1500, 'Tiempo de carga con 500 ejercicios');
   check(all('article').length === 1 && get('article').innerText.includes('Diálogo'), 'Contexto inicial');
   check(!get('img') && get('article').textContent.includes('<\/script>'), 'Texto escapado');
@@ -44,7 +44,7 @@ async function run() {
   check(all('.mp-state').slice(0, 3).map(el => el.textContent).join() === 'Abierto,Próximo,Sin fecha', 'Orden');
   check(all('.mp-cta').length === 1 && get('article .mp-cta').closest('article') === get('article'), 'CTA solo abierto');
   get('[data-action=more]').click();
-  check(all('article').length === 16 && document.activeElement === all('article')[8].querySelector('h2'), 'Foco y paginación');
+  check(all('article').length === 16 && document.activeElement === all('article')[8].querySelector('h3'), 'Foco y paginación');
   get('[data-view=calendario]').click();
   check(get('.mp-month') && get('[role=status]').textContent.includes('499'), 'Calendario');
   select('anio', '2098');

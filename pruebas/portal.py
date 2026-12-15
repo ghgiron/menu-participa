@@ -1,5 +1,6 @@
 """Pruebas locales con datos ficticios generados en un directorio temporal."""
 import json
+import math
 import os
 from pathlib import Path
 import subprocess
@@ -42,10 +43,10 @@ class Portal(unittest.TestCase):
     def test_demo(self):
         demo = DEMO.read_text(encoding="utf-8")
         drupal = DRUPAL.read_text(encoding="utf-8")
-        self.assertIn(drupal, demo)
+        self.assertIn(drupal.replace("<h2>Espacios de participación</h2>", "<h1>Espacios de participación</h1>"), demo)
         self.assertNotRegex(drupal, r"<(?:html|head|body)\b")
         data = Block(demo).read()
-        self.assertIn(Block(self.source).replace(data), demo)
+        self.assertIn(Block(self.source).replace(data), drupal)
         self.assertEqual(Block(self.source).read(), json.loads(DATA.read_text(encoding="utf-8")))
         self.assertFalse(any(row["id"].startswith("demo-") for row in Block(self.source).read()["ejercicios"]))
         self.assertGreaterEqual(len(data["ejercicios"]), 24)
@@ -80,6 +81,28 @@ class Portal(unittest.TestCase):
                       {"dependencia": "desconocida"}, {"enlaceParticipacion": "https://a@b.test"}]:
             with self.subTest(extra=extra), self.assertRaises((ValueError, ValidationError)):
                 validate({**self.data, "ejercicios": [{**self.row, **extra}, self.data["ejercicios"][1]]})
+
+    def test_aislamiento(self):
+        chrome = os.environ.get("CHROME", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
+        checks = Path(__file__).with_name("aislamiento.js").read_text(encoding="utf-8")
+        for zoom in (1, 2):
+            with self.subTest(zoom=zoom), tempfile.TemporaryDirectory() as folder:
+                profile = Path(folder) / "Default"
+                profile.mkdir()
+                preferences = {"partition": {"default_zoom_level": {"x": math.log(zoom, 1.2)}}}
+                (profile / "Preferences").write_text(json.dumps(preferences), encoding="utf-8")
+                page = Path(folder) / "aislamiento.html"
+                page.write_text('<!doctype html><meta charset="utf-8"><h1>Drupal</h1><div class="field">' +
+                                DRUPAL.read_text(encoding="utf-8") + '</div><script>' + checks + '</script>',
+                                encoding="utf-8")
+                result = subprocess.run([chrome, "--headless", "--disable-background-networking",
+                                         "--no-first-run", "--user-data-dir=" + folder,
+                                         "--force-device-scale-factor=1", "--window-size=1440,1000",
+                                         "--dump-dom", page.as_uri() + "?zoom=" + str(zoom)],
+                                        capture_output=True, text=True, timeout=40, check=True)
+                report = result.stdout.split("<output>")[-1].split("</output>")[0][:350]
+                self.assertTrue('data-isolation="ok"' in result.stdout, report)
+                print(report)
 
     def test_navegador(self):
         chrome = os.environ.get("CHROME", "/Applications/Google Chrome.app/Contents/MacOS/Google Chrome")
