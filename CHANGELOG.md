@@ -6,7 +6,7 @@
 
 - Búsqueda instantánea con borrado de texto y menús desplegables propios. Área misional, Regional y Dependencia responsable incluyen búsqueda interna.
 - Selección simultánea de área temática, regional, vigencia y sección, con filtros por responsable y modalidad. La consulta territorial llega hasta la regional. Las URL anteriores con centro zonal mantienen el contexto regional.
-- Siete catálogos versionados, opciones de catálogo en orden alfabético, pestañas configurables y avisos de opciones sin resultados.
+- Siete catálogos versionados, opciones de catálogo en orden alfabético y pestañas configurables. El recuento se muestra sobre el listado de resultados.
 - Esquema 0.4.0, migración del contrato 0.2.0 usado por V0.3.1 y conservación de las referencias históricas.
 - Demostraciones, documentación de integración y pruebas de aceptación actualizadas.
 

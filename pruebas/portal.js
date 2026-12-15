@@ -127,7 +127,13 @@ async function run() {
   select('tipo', 'Prueba');
   select('vigencia', '2000');
   select('estado', 'Finalizado');
-  check(openOptions('misional').querySelector('.mp-option-note')?.textContent === '0 resultados', 'Opciones sin coincidencias');
+  const options = [...openOptions('misional').querySelectorAll('[role=option]')];
+  check(options.length > 10 && options.every(option => option.textContent === option.firstChild.firstChild.textContent),
+    'Opciones completas con etiquetas sin recuentos');
+  const filteredYears = [...openOptions('vigencia').querySelectorAll('[role=option]')];
+  check(filteredYears.map(option => option.textContent).join(',') === 'Todas,2099,2000',
+    'Vigencias disponibles sin recuentos aunque alguna no coincida');
+  check(all('article').length === 1, 'Consulta combinada al abrir opciones');
   get('[data-key=q]').focus();
   get('[data-key=q]').value = 'zzzz';
   get('[data-key=q]').dispatchEvent(new Event('input'));

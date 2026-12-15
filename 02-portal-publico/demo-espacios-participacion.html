@@ -222,7 +222,6 @@
 .icbf-espacios-participacion-wrapper .mp-option[aria-selected=true] { font-weight: 700; color: var(--mp-blue); }
 .icbf-espacios-participacion-wrapper .mp-option[aria-selected=true]::after { content: "✓" / ""; }
 .icbf-espacios-participacion-wrapper .mp-option:is(:hover,[data-active]) { background: var(--mp-tint); outline: 1px solid currentColor; outline-offset: -1px; }
-.icbf-espacios-participacion-wrapper .mp-option-note { display: block; font-size: var(--mp-small); color: var(--mp-muted); }
 .icbf-espacios-participacion-wrapper .mp-options p { padding: var(--mp-xs) var(--mp-sm); font-size: var(--mp-small); }
 .icbf-espacios-participacion-wrapper .mp-options p:empty { padding: 0; }
 .icbf-espacios-participacion-wrapper .mp-searchbar { justify-content: flex-end; }
@@ -3963,9 +3962,7 @@
         visible = choices.filter(choice => normalize(choice.label).includes(term));
         listbox.replaceChildren(...visible.map((choice, index) => {
           const option = node('div', '', 'mp-option');
-          const text = node('span', choice.label);
-          if (choice.empty) text.append(node('small', '0 resultados', 'mp-option-note'));
-          option.append(text);
+          option.append(node('span', choice.label));
           option.id = id + '-' + index;
           option.dataset.index = String(index);
           option.setAttribute('role', 'option');
@@ -4355,7 +4352,6 @@
         if (nextBoundary) transition = setTimeout(() => render(), Math.min(nextBoundary - now + 10, 2147483647));
         const query = normalize(search.value.trim());
         const byEvent = selectedType?.grupo === 'eventos' && calendar;
-        const enabled = Object.fromEntries(Object.keys(catalogs).map(key => [key, new Set()]));
         const matches = (byEvent ? sessions : items).filter(item => {
           item.temporal = status(item, now);
           if (!item.index.includes(query) || (scope && params.has('ambito') && item.ambito !== scope)) return false;
@@ -4371,15 +4367,8 @@
             estado: [item.temporal], tipo: [item.tipo], modalidad: [item.modalidad],
             anio: [day.slice(0, 4)], mes: [day.slice(5, 7)]
           };
-          const keys = Object.keys(dimensions);
-          const misses = keys.filter(key => params.has(key) && !dimensions[key].includes(params.get(key)));
-          // Cada faceta se calcula manteniendo los demás filtros.
-          if (misses.length <= 1) {
-            for (const key of misses.length ? misses : keys) {
-              for (const value of dimensions[key]) enabled[key].add(value);
-            }
-          }
-          return misses.length === 0;
+          return Object.entries(dimensions).every(([key, values]) =>
+            !params.has(key) || values.includes(params.get(key)));
         });
         for (const field of fields) {
           const key = field.dataset.key;
@@ -4387,7 +4376,7 @@
           const masculine = ['anio', 'mes', 'tipo', 'estado'].includes(key);
           const choices = [{ id: '', label: masculine ? 'Todos' : 'Todas' }];
           for (const [id, label] of catalogs[key]) {
-            choices.push({ id, label, empty: !enabled[key].has(id) });
+            choices.push({ id, label });
           }
           dropdowns.get(key).update(choices, params.get(key) || '');
           field.toggleAttribute('data-selected', params.has(key));

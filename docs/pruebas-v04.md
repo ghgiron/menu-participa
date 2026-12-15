@@ -30,3 +30,5 @@ La simulación local reproduce interferencias de Drupal y Bootstrap. La aprobaci
 La consulta pública llega hasta Regional. Las pruebas de navegador cubren las URL anteriores con centro zonal, el orden alfabético, la búsqueda interna sin tildes, el estado sin coincidencias y el manejo con flechas, Intro y Escape. Los catálogos y registros mantienen sus asociaciones originales.
 
 La inspección visual comprobó la apertura con ratón a 1440 px y con toque a 390 y 320 px. A 390 px se comprobó que buscar «amazo» y tocar Amazonas aplica el filtro regional. Consulta el desplegable de [Dependencia responsable en escritorio](capturas/desplegable-escritorio.png) y el de [Regional en móvil](capturas/desplegable-movil.png).
+
+La prueba de Vigencia confirma que las opciones muestran solo sus etiquetas y siguen disponibles cuando la combinación activa produce un único resultado.
